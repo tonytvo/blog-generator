@@ -1,1573 +1,1401 @@
 ---
-title: study group patterns summary
+title: Learning Together
 date: "2021-12-27T22:12:03.284Z"
-description: "study group patterns summary"
+description: "How a group learns: study groups, retrospectives, ensemble working, learning hours and activities for teaching"
 tags: ["productivity", "learning"]
 ---
 
-# The theory and practice of teaching and learning
-## Learning outcomes and objectives
-- when people return to their desk, will they be able to apply what they've learnt in a useful way
-- have a fair idea who will come and what's the production code and tests look like at present
-- discuss with attendee what they're interested in learning and what they are currently struggling with.
-- bloom's taxonomy, thinking skills can be described in terms of six broad categories
-  - remembering, understanding, applying, analyzing, evaluating, creating
-  - help you plan exercises and teaching materials at an appropriate level
-  - start with materials to build remembering, understanding and applying
-  - when those thinking skills are in place, you can do more analyzing, evaluating and creating
-  - find a long lists of good **verbs** to describe thinking skills in each category. These words are useful as a prompt or start of a sentence.
+# Where to look
 
-## the '4C' learning model
-- each person who comes to your learning hour has a unique background, and what they're going to learn needs to be integrated with what they already know for it to stick.
-- 4C's:
-  - connect: get people in the right head-space for learning about the topic together
-  - concept: introduce the new skills or ideas or information you want the participants to learn
-  - concrete: hands-on exercises to practice skills or figure out how things work
-  - conclusions: an opportunity for people to consolidate and internalize what they've learnt.
-- you want to help people to be present mentally, fuel their curiosity, let them work out what they need to do, and to come to their own understanding of the topic.
-## Design learning experiences that fit with how the brain works
-- useful rules about how the brain works
-  - **movement trump sitting**
-    - you want people to move out of a sitting position at least every 10-15 minutes
-    - arrange the chairs so people physically stand up and move a chair to the right every time you change typist
-    - when you gather observations in retrospective, people can each walk up to the whiteboard and stick their notes onto it.
-    - when reviewing code, you can stick printouts to the walls and have people move around to look at them.
-    - if you're working together remotely, get people to take breaks and leave their desks from time to time.
-  - **talking trumps listening**
-    - when you talk about what you just heard it reinforces your memory of it.
-    - talking also gives opportunities for feedback from others about how well you seem to understand the topic.
-    - ask people to pair up to discuss a topic or share experiences.
-  - **images trumps words**
-    - if the picture and associated story evokes an emotion, it would make it easier to pay attention and recall it later.
-    - long-term memories often comprise of images and associated emotions.
-  - **writing trumps reading**
-    - when you read, it's easier for your mind to wander.
-    - writing also makes the information multi-sensory, you physically move a pen on some paper as well as see the text on the page.
-    - draw lines and boxes to situate the information in space and relate it to other information.
-    - provide handouts, notes and quizzes that people can annotate. Ask people to write conclusions and observations on sticky notes
-  - **shorter trumps longer**
-    - student's minds tend to drift after about 10 minutes of traditional lecture.
-    - to keep people's attention, divide your presentations into 10-20 minute chunks and in between spend at least 1-2 minutes on some other activity.
-    - perhaps ask people to review or discuss the material presented so far
-    - break off occasionally for Q&A, or to ask people to note down what they observed so far.
-  - **different trumps same**
-    - anything new or unexpected will catch people's attention.
-    - games and simulations an exercises can contain built-in surprises.
-    - suddenly change requirement mid-exercise. Keep it fun.
-- One example learning objectives
-  - describe some characteristics of approval testing -> remembering
-  - compare approval testing with assertion-based testing -> understanding
-  - use the approvals framework to write test cases -> applying
-## Deliberate practice
-- in order to use red-green-refactor cycle competently, you need to
-  - identify the next test case that will incrementally improve your solution
-  - design the specifics of that test case and see it fail
-  - implement a solution design which is testable
-  - refactor to improve your design.
-  - if you're weak in any one of those component skills, you will struggle to do TDD.
-- the great advantage of practice exercises is we can find ones that let us work on those component skills individually
-- as a teacher, I want to plan a series of learning hours that will be at just hte right level so people don't get bored and don't get overwhelmed or frustrated.
-# Sample Learning Hour
-## incremental working, driven by tests
-- try to get people comfortable with one another and feel safe to work in pairs.
-### learning goals
-- the learning hour is in the "small steps" theme
-- describe the read-green-refactor cycle
-- explain why you write the tests first and not all at once
-- design a pure function that takes an integer and returns a boolean using TDD
+- **Why learn together?** [make learning deliberate, or it won't happen](#make-learning-deliberate-or-it-wont-happen), [improve the teamwork, not the people](#improve-the-teamwork-not-the-people), [talk less, so that people learn more](#talk-less-so-that-people-learn-more), [expect to get slower before you get faster](#expect-to-get-slower-before-you-get-faster), [coach the whole team, not one person](#coach-the-whole-team-not-one-person), [pick the format that fits the need](#pick-the-format-that-fits-the-need)
+- **How do we start a study group and keep it alive?** Spirit patterns: [knowledge hydrant](#knowledge-hydrant), [pool of insight](#pool-of-insight), [safe place](#safe-place), [enduring energy](#enduring-energy), [kindred collaborators](#kindred-collaborators)
+- **Where should we meet?** Atmosphere patterns: [common ground](#common-ground), [public living room](#public-living-room), [intimate circle](#intimate-circle), [virtual space](#virtual-space)
+- **Who does what?** Roles patterns: [enthusiastic leader](#enthusiastic-leader), [motivated moderator](#motivated-moderator), [active participant](#active-participant), [prepared participant](#prepared-participant), [distinguished participant](#distinguished-participant)
+- **How do we run the sessions?** Customs patterns: [opening question](#opening-question), [sequential study](#sequential-study), [agenda](#agenda), [subgroup](#subgroup), [study cycle](#study-cycle), [distributed diary](#distributed-diary), [afterhours](#afterhours)
+- **How does a team learn while it works?** [learning repository](#learning-repository-write-down-what-you-learn), [potent smells](#potent-smells-make-known-problems-visible), [iteration retrospective](#iteration-retrospective-learn-every-iteration-not-once-per-project), [micro-retro](#micro-retro-improve-in-one-to-five-minutes), [working agreements](#working-agreements-turn-insights-into-visible-rules), [design collaboration like a good game](#design-collaboration-like-a-good-game), [the coach learns first](#the-coach-learns-first)
+- **How do we write code together?** [ensemble working](#ensemble-working-one-task-one-computer-the-whole-team), [ensemble ground rules](#ensemble-ground-rules), [navigate with intention, location, details](#navigate-with-intention-location-details), [what to say when an ensemble gets stuck](#what-to-say-when-an-ensemble-gets-stuck), [coach with the lightest help that works](#coach-with-the-lightest-help-that-works), [session retrospective](#session-retrospective-fifteen-minutes-to-notice-what-happened), [remote ensembles](#remote-ensembles)
+- **How do I teach a skill to a group?** [learning goals](#learning-goals-decide-what-people-will-be-able-to-do), [teach only what they need to know](#teach-only-what-they-need-to-know), [the 4 Cs](#the-4-cs-shape-a-session-so-it-sticks), [open with a connection, not an agenda](#open-with-a-connection-not-an-agenda), [close with the learners talking](#close-with-the-learners-talking), [six brain rules for holding attention](#six-brain-rules-for-holding-attention), [real practice](#real-practice-everyone-does-it), [deliberate practice](#deliberate-practice-train-one-component-at-a-time), [learning hour](#learning-hour-a-short-session-held-often), [sample learning hour](#sample-learning-hour-tdd-in-55-minutes), [nine more learning hours to run](#nine-more-learning-hours-to-run), [coderetreat](#coderetreat-practice-for-a-whole-day), [The World Cafe](#the-world-cafe-think-together-when-there-is-no-set-answer), [teaching online](#teaching-online), [children and adults learn in much the same way](#children-and-adults-learn-in-much-the-same-way), [five questions to check a learning space](#five-questions-to-check-a-learning-space)
+- **Which activity can I use?** [how to run any activity](#how-to-run-any-activity), [warm-ups](#warm-ups-one-or-two-weeks-before), [fast openers](#fast-openers-the-first-minute-or-two), [longer openers](#longer-openers-five-to-ten-minutes), [concept maps](#concept-maps-notes-that-show-structure), [short reviews during a talk](#short-reviews-during-a-talk), [jigsaws](#jigsaws-learners-teach-new-content), [learning stations](#learning-stations), [teach-backs](#teach-backs-learners-explain-what-they-learned), [skill practice](#skill-practice-do-the-real-thing), [review games that learners make](#review-games-that-learners-make), [summaries led by the learners](#summaries-led-by-the-learners), [ways to evaluate your own learning](#ways-to-evaluate-your-own-learning), [celebrations to end on](#celebrations-to-end-on)
+- **How do I bring this to a new team?** [start by listening](#start-by-listening), [when a team doesn't want it](#when-a-team-doesnt-want-it), [set it up so that it works](#set-it-up-so-that-it-works)
+- **What do I do when it goes wrong?** [fix a struggling study group](#fix-a-struggling-study-group), [fix a team that has stopped improving](#fix-a-team-that-has-stopped-improving), [fix a session that isn't working](#fix-a-session-that-isnt-working)
 
-### session outline
-- 10 min connect: divide into pairs, 3 benefits of TDD
-- 15 min concept: demo leap years
-- 20 min concrete: do leap years in pairs
-- 10 min conclusions: summary of main idea
+# Why learn together?
 
-### connect
-- ask people to form pairs and introduce themselves if they don't know each other.
-- ask them to discuss the question "what are some of the main benefits of doing TDD?"
-- after 3 mins ask each pair to report one thing they came up with the group
+## Make learning deliberate, or it won't happen
 
-### concept
-- starting at a whiteboard, explain the purpose of the kata
-- write up all 4 examples given in the kata description on a whiteboard. Note that these will turn into tests
-- make it clear you interleave designing tests and writing code.
+**The idea:** Teams assume learning happens by itself because they pair, test and get feedback. Some does, but it is slow and haphazard. Naming it as a practice and giving it time is what speeds it up.
 
-### concrete
-- ask people to work in pairs or an ensemble to do the same thing
-- start from problem description and an empty editor, and complete the Leapyear function using TDD
-- every 3-4 minutes, remind them to swap the person who has the keyboard
-- coach them to write the tests before the implementation, working incrementally and iteratively.
+**Why it works:** Refactoring went the same way. Once it was named and emphasized, teams did it continuously. Learning also has the same economics: it slows you down briefly and speeds you up overall.
 
-### conclusions
-- think about what we did today. If you had to explain the main idea of TDD to someone else, what would you say?
-- write your explanation in a sentence or two on a post-it.
-- put up a flipchart with the question "what is the main idea of TDD?" Ask people to stick their post-it notes on it.
-- read some notes out to the group before you partway.
-- hang the poster somewhere prominent afterwards, perhaps in the team area or coffee room.
-- if working remotely, they can each write their sentence or two in a shared online document.
+**What gets in the way**
+- A bias for action: everyone codes, and nobody makes time to improve.
+- Fear of losing programming time. The benefit is indirect, so it is easy to cut.
+- Mistaking occasional training courses for a learning culture.
+- Using the daily stand-up for it. A stand-up is a quick status update, while learning needs reflection and dialogue.
+- Depending on one keen learner. That helps, but it is fragile.
 
-# Continuous learning
-- [industrial logic continous learning](https://www.industriallogic.com/img/blog/2005/09/ContinuousLearning.pdf)
-- XP teams are very code-centric and focused on making functional software. When reflection and learning happen, it's often in a watered down, haphazard way.
-- someone has to decide to make learning not just an individual experience but a collective experience. When that happens, learning isn't just something that occurs naturally, it is something that the company uses to drive the future of business.
-- "what is the simplest, most cost-effective way to share learnings?"
-- a group of people who functioned together in an extraordinary way, who trusted one another, who complemented each others' strengths and compensated for each others' limitations, who had common goals were larger than individual goals, and who produced extraordinary results.
-  - the team that became great didn't start off great - it **learned** how to produce extraordinary results.
-  - **a programmer's study group will meet regularly in a comfortable place to delve into important technical topics. These topics can come from group's learning repository, from books or articles, or even from a guest participant.**
+**Start with three tools:** a [learning repository](#learning-repository-write-down-what-you-learn), a regular study group, and an [iteration retrospective](#iteration-retrospective-learn-every-iteration-not-once-per-project).
 
-## a learning repository
-- a simple, security-free, browser-based learning repository, such as Ward Cunningham's Wiki
-- just install it and asking folks to use it isn't enough. Teams need to establish usage convention
-  - developers will quickly jot down learnings on index cards, as they work, and when they integrate their code, they can integrate significant learnings as well.
-- atlassian confluence provides similar functionality but how can we organize and maintain the group knowledge effectively?
+**Remember:** great teams didn't start great. They learned how to produce great results.
+
+*Source: Kerievsky, Continuous Learning*
+
+## Improve the teamwork, not the people
+
+**The idea:** Being good at learning alone doesn't make a group good at learning. When a team struggles, change how it works together instead of trying to fix individuals.
+
+**How to do it**
+- Assume everyone on the team is excellent. That is why they were hired.
+- Assume colleagues want each other to succeed. Don't guess at motives.
+- Leave personal growth to the person. They know best what they need to learn.
+- Look at the system: tools, interactions, environment and process.
+
+**Why it works:** People take more risks and learn more when they aren't the thing being fixed. Many personality conflicts fade as the work starts to flow.
+
+**The limit:** harassment, discrimination and crime are not teamwork problems. They go to HR or the police.
+
+*Source: Larsen, Awesome Team Learning*
+
+## Talk less, so that people learn more
+
+**The idea:** People learn little by sitting and listening. They learn by talking, practicing and teaching each other. So the hardest job for a teacher is to step aside.
+
+**Three questions to ask yourself**
+- What do people spend most of their time doing in my sessions?
+- Do I want them to **hear** it, or **learn** it?
+- Who is doing most of the talking?
+
+**Why lecturing survives:** people expect it, it gives the teacher control, and it is quick, cheap and easy to tick off. None of those is learning.
+
+**The change that matters:** drop the belief that "trainers talk, learners listen". Replace it with "when learners talk and teach, they learn". Without that, new techniques don't last.
+
+*Source: Bowman, Training from the Back of the Room*
+
+## Expect to get slower before you get faster
+
+**The idea:** A better technique makes you worse at first. That dip is where most people give up.
+
+**Example:** a beginner skis with a snowplow, skis in a V. It works well on gentle slopes. Going fast in the mountains takes parallel turns, and on the first day of those you mostly fall over. When you are tired or embarrassed, you go back to the snowplow, because it still works.
+
+**It is the same with TDD.** A simple exercise can take ten times as long as before. Trying it first in production code is like learning parallel turns on a steep slope.
+
+**What to do**
+- Tell people about the dip before you start.
+- Learn on an easy slope: a small exercise, with a guide and friends.
+- Agree on when you will judge the new way, so nobody quits in the middle.
+
+*Source: Bache, Technical Agile Coaching*
+
+## Coach the whole team, not one person
+
+**The idea:** One person's good habits don't survive in a team that doesn't share them.
+
+**Example:** Emily Bache learned TDD and continuous integration in one team, then moved to another. Her new colleagues ignored or deleted her tests, and complained about her refactorings. Everyone was unhappy, and she left.
+
+**The gap to close:** people learn a technique on an exercise, but don't carry it into real code. So do both, close together:
+- a [learning hour](#learning-hour-a-short-session-held-often), to learn it on something small
+- an [ensemble](#ensemble-working-one-task-one-computer-the-whole-team) session, to use it on the team's own code
+
+**What changes first:** attitude, then skill, then results. In Bache's experience, awareness and ambition take about ten to twenty coaching days.
+
+*Source: Bache, Technical Agile Coaching*
+
+## Pick the format that fits the need
+
+- **Understand a hard book or technical topic:** a study group, one to two hours. Regular meetings matter more than perfect attendance.
+- **Fix how the team works:** an iteration retrospective, at the end of every iteration.
+- **Make small improvements all day:** a micro-retro, one to five minutes after each block of work.
+- **Teach a specific skill:** a learning hour, about an hour with hands-on practice.
+- **Practice a craft without delivery pressure:** a coderetreat, a whole day.
+- **Use a new technique on real code:** an ensemble session, about two hours.
+- **Find new ideas together:** a World Cafe, 90 minutes or more.
+
+**Rule of thumb:** technical learning belongs in a study group. Learning about people, team and process belongs in a retrospective.
 
 # A pattern language for study groups
-- [a pattern language for study groups](https://www.industriallogic.com/img/blog/2012/03/khdraft1.pdf)
-- a study group can make a difficult book easier to understand, it can succeed where an unsatisfying class fails, and it can support you if your environment doesn't support your ongoing learning and growth.
-- once teams produce enough learning content they will need to reflect on and discuss it. 
-- there are 2 good places to do this: for technical matters, the best place is a programmer's study group; and for team, people or process maters, the best place is in an iteration retrospective.
-- **every programmer on the team needed to at least be aware of the system's potent smells. This would enable them all to pay attention to these smells and consider how to refactor them out of existence**.
-  - look into process of documenting these potent smells (index cards, wiki, etc...). This would eventually led to direct action
-- recommend that groups meet for 2 hours if they want to delve deeply into a subject, though one-hour meetings are fine for covering topics quickly
-- absolutely no one should play the role of lecturer or teacher in a study group.
-  - the group meets to conduct group learning.
-  - if someone is expert in a certain technical area, that individual ought to help others learn, not show off or talk down to participants.
-- continuously learning coach
-  - the coach is the leader of the team. If the coach doesn't value learning, the team won't either.
-  - the coach must lead by example. This means that the coach will seek out and obtain coaching and mentoring from the best sources available.
-  - coaches must strive to learn about their customer's needs, team or personality conflicts, new technologies, and the latest wisdom about XP and other lightweight methods.
-- patterns are grouped into 4 secions
-  - spirit
-    - after identifying a great source knowledge in a subject, work to create a rewarding, intellectually safe environment for hte study of that subject. 
-    - contains [knowledge hydrant](#knowledge-hydrant), [pool of insight](#pool-of-insight), [safe place](#safe-place), [enduring energy](#enduring-energy), and [kindred collaborator](#kindred-collaborators)
-  - atmosphere
-    - establish a home for the study group that is centrally located, comfortable, aesthetically pleasing and conductive a dialogue
-    - contains [common ground](#common-ground), [public living room](#public-living-room), [intimate circle](#intimate-circle) and [virtual space](#virtual-space)
-  - roles
-    - lead and energize the group, come prepared and help guide dialogues so that they are insightful and productive
-    - contains [enthusiastic leader](#enthusiastic-leader), [motivated moderator](#motivated-moderator), [active participant](#active-participant), [prepared participant](#prepared-participant), and [distinguished participant](#distinguished-participant)
-  - customs
-    - follow customs that will re-enforce the spirit of the group, piquing participant's interest in dialogues, accomodating different learning levels, making the study of literature easier, recording group experiences, and drawing people closer together.
-    - contains [opening question](#opening-question), [sequential study](#sequential-study), [agenda](#agenda), [subgroup](#subgroup), [distributed diary](#distinguished-diary) and [after hours](#after-hours)
-
-## retrospectives
-- the continuous learning approach to retrospectives means they come not at the end of a project, but at the end of every iteration.
-  - conducting iteration retrospectives will enable teams to quickly adjust and improve their performance, because they will be continuously revisiting these questions:
-    - what worked well?
-    - what did we learn?
-    - what should we do differently next time?
-    - what still puzzles us?
-    - what happened?
-- people have a fear of retrospectives, because they have a fear of being attacked, of being made to look foolish, of getting a poor performance review or of hurting someone's feelings.
-- it's detrimental to retrospectives if people are afraid, or if there is an atmosphere of blame, criticism, sarcasm, or even humor at other people's expense.
-- "regardless of what we discover, we understand and truly believe that everyone did the best job they could, given what they knew at the time, their skills, and abilities, the resources available, and the situation at hand."
-- it's vital that the facilitator be an outsider and not a member of the team involved in the retrospective.
-- participants take the lessons learned during the retrospective and turn them into concrete ideas for improving their development process.
-  - the key to retrospective is to make sure you're solving the correct problem.
-
-## knowledge hydrant
-- where can one obtain knowledge in its fullest unfiltered, unsimplified form.
-- great literature tends to be hard to study and understand. Many people either aren't prepared to do this hard work or simply don't want to
-- authors of great literature commonly reference, extend, or refute ideas communicated by their ancestors or peers. This can make it doubly hard to understand their writings, since one may need to understand referenced works in order to understand author's own work.
-- as great literature ages, people don't believe it will contain the "modern" knowledge they need. So even if some great book written 30 years ago contains the exact knowledge they seek, people won't find it, for they are unaware of the abundance of knowledge contained in older works of literature.
-- the hard work put into the study of great literature is worthwhile because it ensures that people retain the knowledge they wish to obtain
-- great literature is much easier to understand when it is studied in an intelligent sequence [sequential study](#sequential-study)
-- it is easier and more rewarding to study great literature with other people [pool of insight](#pool-of-insight)
-- discover the great literature in your profession or area of interest - the finest books, articles, and speeches ever written, and then begin an earnest study of these works.
-- how do you find the great literature worthy of study? Ask people. Ask knowledgeable people which authors they like, what are their favorite books, what profoundly influenced them?
-- after identifying the works, form or join a study group, [pool of insight](#pool-of-insight), order the works to be studied [sequential study](#sequential-study) and compose an [agenda](#agenda)
-
-## pool of insight
-- once you've discovered your [knowledge hydrant](#knowledge-hydrant), it can be overshelming to drink from it. This pattern suggests how to make the study of great literature easier and more rewarding
-- there's nothing wrong with reading and studying literature on one's own. But great literature is worth knowing well, and individual study pales in comparison with teh study of literature in a group dialogue.
-- in communicating how they understand something, people may
-  - clarify what confused others
-  - expose their own misunderstandings
-  - reveal new ideas
-  - articulate that which they didn't know they knew
-- in a dialogue, nobody is trying to win. Everybody wins if anybody wins.
-  - whenever any mistake is discovered on the part of anybody, everybody gains.
-  - there is a spirit present in dialogues that one doesn't find in many other learning environments
-  - many groups sustain a group's spirit by meeting weekly or biweekly
-- read and study literature on one's own, but discuss it with others in a regular study group. Aim to ask questions about you don't know and explain what you do know. Your exchanges with colleagues will enrich your understanding immensely.
-- the best study groups are those in which individuals feel comfortable learning with others [safe place](#safe-place)
-- some environments promote dialogues, [common ground](#common-ground) and [public living room](#public-living-room)
-- the most enriching study happens when a group has a [motivated moderator](#motivated-moderator) and [prepared participants](#prepared-participants)
-## safe place
-- a good physical environment [common ground](#common-ground), [public living room](#public-living-room) is vital for any study group. Equally vital, is the intellectual environment.
-- **loud-mouths, show-offs, know-it-alls, and people who are overly competitive, adversarial or confrontational, can make other uncomfortable or insecure, and create an environment that is not conductive to learning, sharing or the building of ideas**.
-- when places of learning have highly critical or judgemental natures, an individual's ability to learn can easily be compromised.
-- treat each other as colleagues with respect, despite differences in opinion, acknowledges the mutual risk and establishes the sense of safety in facing the risk.
-- generally, as long as the people arguing are remaining civil (treat each other with kindness, consideration and respect) and as long as the argument isn't too far off the subject being studied, it can be quite instructive for a group to listen and learn.
-- Usually, it is best for someone who is intimate with the group's customs to approach the individual during a short break or [after hours](#after-hours)
-- establish a warm, tolerant, polite and focused environment in which individuals help each other where everyone is comfortable to ask questions and make mistakes.
-- in practice, there will always be some level of personality conflicts or discord within a group. It can help if people get together after a session, [after hours](#after-hours), to talk about the issues.
-## enduring energy
-- this pattern identifies what is needed in a study group to bring it to life, and sustain it over time.
-- **it's fairly easy to start a study group. But keeping it going, so that members are active, dialogues are insightful, and the group is long-lived, is another matter altogether.**
-- a study group's energy initially comes from its founder. If the founder is genuinely interested in creating thriving, long-lasting [pool of insight](#pool-of-insight), to improve himself/herself and his community, the group will start life with a powerful energy. But if founder is merely interested in short-term gains, or personal recognition, the group will be short-lived.
-- In considering the long-term vitality of the group, there are many decisions to make
-  - when will the group meet?
-  - how long will its meetings be?
-  - what will be studied?
-  - if poor or uninformed decisions are made about these issues, a group may be never take root or be long-lived.
-- frequent meetings
-  - it's difficult to maintain any sort of low or continuous energy. A month between meetings is usually far too long for people to maintain focus and enthusiasm. Therefore, have the group meet weekly or bi-weekly
-  - these frequent meetings will allow a group to study effectively and may lead some members to become [kindred collaborators](#kindred-collaborators)
-  - hour meetings
-    - a one hour meeting is typically not enough time for a group to have an insightful dialogue on a piece of literature. But three hours is too much time, since most participants can't actively engage in dialogue for that long
-    - therefore, limit dialogues to a maximum of 2 hours, and if energy has waned significantly before that time, finish the meeting early
-  - short breaks
-    - at a certain time in a dialogue, a group's intensity focus and effectiveness will begin to diminish. If the group doesn't take a break at this time, the quality of the dialogue may begin to deteriorate and people will become uncomfortable.
-    - therefore, allow for a short (10 or 15 minute) break in the middle of a study group session, to let members reflect, chat, use the restrooms, and prepare for the next half of the dialogue.
-  - avoid group meetings in dull, stuffy, maybe windowless, conference room since the location and space will play a huge role in sustaining a group's energy.
-    - places that attract people is usually, spacious, comfortable, energetic. It helps creating bonding and bring life to the dialogues.
-  - **create study groups out of genuine enthusiasm to study a subject in-depth. Meet weekly or bi-weekly for 2 hours, and have a short-break in the middle. Choose a meeting location where people will enjoy passing time, and study only those writings which are worthy of group's attention**
-  - ![enduring energy](./enduring-energy.png)
-  - for ideal meeting environment, look for [common ground](#common-ground) and [public living room](#public-living-room)
-  - create [subgroups](#subgroup) and [study cycle](#study-cycle) to let people place their energy where they best see fit. And when group energy is low, have a [distinguished participant](#distinguished-participant) join the group for an evening
-  - it is a custom of some groups to go out after meetings [after hours](#after-hours) to partake in food and drink. This social time can go far towards sustaining relationships and adding energy back to a group...
-## kindred collaborators
-- when a study group has an enduring energy, people get to know each other, a community forms, and there is a lasting possibility for collaborations and working relationships
-- **so many people dislike networking. They want to grow professionally, and they think that networking can help, but they don't know how, where and with whom to network effectively.**
-- many people feel isolated in their jobs. So much of their time is spent working that there is little time left to pursue genuinely interests them.
-  - some try to organize study groups within their own companies, but if often fails due to lack of interest, or because many people prefer to be outside of work when they have any free time.
-  - some people go to conferences lectures, user groups and parties in the hope of advancing their careers and themselves. Often, they end up frustrated in reality, they don't grow professionally at these meetings and their networking is ineffective. The trouble often results from what may be described as weak connections that develop between people who meet in large groups.
-  - In frequently meeting study group, people get to know each other over time. They learn what they like and dislike, what they excel at and where they are weak, where they are in their careers and where they'd like to go. This level of familiarity forms the foundation for a rich network that can yield very real career and collaboration possibilities.
-  - As one gets to know others within a group, one can get a very good idea of who would be good for a specific projects
-- ![kindred collaborator](./kindred-collaborator.png)
-- quality networking happens best when a study group is a [safe place](#safe-place) composed of diverse individuals and true peers. The best time for networking is either before study groups meets or [after hours](#after-hours)
-
-## common ground
-- people lack a place where they can have regular, meaning ful dialogues with other people in a casual, social setting. Work and home don't provide it, and many clubs or groups also don't provide it because they meet in lifeless environments that feel like someone else's turf
-- people need informal public places where they can gather, put aside the concerns of work and home, relax and talk. Germany's beer gardens, English's pubs, and French and Viennese cafes created this outlet in people's lives, providing a neutral ground where all are equal and conversation is the main activity.
-- without such places, the urban area fails to nourish the kinds of relationships and the diversity of human contact that are essence of the city. Deprived of these settings, people remain lonely within their crowds.
-- it's naturally to choose one of the company's conference rooms as a meeting location as it is spacious quiet, filled with white boards, available after hours, and free. However, it's not a good choice, since both employees and visitors to the company, generally don't like to spend their free time in stuffy, stale, office environments.
-- **hold public study groups where diverse individuals will all be on common ground. The best locations are easy for people to get to, but not too close to their offices or homes.**
-- once common ground has been selected, a group must find a [public living room](#public-living-room), a comfortable, relaxing, dialogue-friendly place.
-## public living room
-- **inhospitable physical locations - stale, lifeless, badly lit, and uninviting - stifle individuals and thereby hinder lively, engaging dialogues.**
-- allow traffic to flow with minimum disruptions since members often arrive late, leave early, get up for snacks or use the restrooms.
-- sitting circle
-  - place each sitting space in a position which is protected, not cut by paths or movements, roughly circular, made so that the room itself helps suggest the circle, not too strongly, with pats and activities around it, so that people naturally gravitate toward the chairs when they get into the mood to sit.
-- different chairs
-  - helps people understand that the seating preferences of diverse people differ and that a group will be most comfortable if a space is outfitted with "a variety of different chairs, some big, some small, some softer than others, some rockers, some very old, some new, with arms, without arms, some wicker, some wool, some cloth."
-- pool of light
-  - place the lights low, and apart, to form individual pools of light which encompass chairs and tables, like bubbles to reinforce the social character of the spaces which they form.
-- choose a warm, spacious establishment where people will enjoy mingling before and after study session, where there is comfortable, rearrangable furniture, plenty of warm lighting, and a variety of foods and drinks.
-- some groups may choose to reserve space or arrange to meet at a location when it closes to the public to avoid noises at certain times of day.
-- ![public living room layout](./public-living-room.png)
-
 
-## **The Intimate Circle: Fostering Meaningful Dialogue and Deep Learning in Study Groups**
-
-In study groups, **creating an "Intimate Circle" is essential to fostering rich discussions, inclusivity, and engagement**. The structure of a study group plays a vital role in **encouraging participation, enhancing comprehension, and deepening connections between members**. Without a thoughtfully designed space, **discussions can become fragmented, participation uneven, and learning less effective**.
+A study group can make a hard book easier to understand, work where a class has failed, and support you when your workplace doesn't. *Knowledge Hydrant* describes 21 patterns for starting one or improving one, in four groups:
 
-This guide explores the **significance of an Intimate Circle**, its **key elements**, **best practices for implementation**, and **examples of successful setups**.
+- **Spirit:** [Knowledge hydrant](#knowledge-hydrant), [Pool of insight](#pool-of-insight), [Safe place](#safe-place), [Enduring energy](#enduring-energy), [Kindred collaborators](#kindred-collaborators)
+- **Atmosphere:** [Common ground](#common-ground), [Public living room](#public-living-room), [Intimate circle](#intimate-circle), [Virtual space](#virtual-space)
+- **Roles:** [Enthusiastic leader](#enthusiastic-leader), [Motivated moderator](#motivated-moderator), [Active participant](#active-participant), [Prepared participant](#prepared-participant), [Distinguished participant](#distinguished-participant)
+- **Customs:** [Opening question](#opening-question), [Sequential study](#sequential-study), [Agenda](#agenda), [Subgroup](#subgroup), [Study cycle](#study-cycle), [Distributed diary](#distributed-diary), [Afterhours](#afterhours)
 
----
+**How to use them:** each pattern gives a problem, what to do about it, and the patterns it goes with. Read one when you need it. The later groups support the Spirit patterns, so start there if you are starting a group.
 
-### **🌟 Why an Intimate Circle is Essential for Effective Learning**
-An **Intimate Circle** is more than just a seating arrangement; it is **a psychological and social construct that encourages open communication, trust, and collaboration**.
+## Spirit
 
-- **"An Intimate Circle ensures that each participant is fully engaged, seen, and heard, eliminating hierarchies and fostering a sense of shared responsibility."**
-- **"Poor seating arrangements—like a long table or lecture-style rows—discourage interaction and create a passive learning environment."**
-
-Studies have shown that **small-group settings (typically 4-8 people) create the most effective balance between comfort, social interaction, and focus**. A survey conducted among **workers at the Berkeley City Hall** revealed that **groups larger than eight tend to dilute participation**, whereas **smaller groups facilitate more meaningful exchanges**.
+**How do we start a study group and keep it alive?** Find a great source of knowledge, and make a rewarding, safe place to study it.
 
-✅ **Key Benefits of an Intimate Circle**
-- Encourages **active participation** rather than passive listening.
-- Fosters **deep dialogue and critical thinking**.
-- Strengthens **peer-to-peer learning and collaboration**.
-- **Eliminates social barriers**, making every member feel valued.
+### Knowledge hydrant
 
----
+*Study the best works in your field*
 
-### **🔹 Key Elements of an Intimate Circle**
-The **effectiveness** of an Intimate Circle depends on several crucial factors:
+**The problem:** People want deep knowledge but skip the great books, articles and talks that hold it. Those works are hard, they refer to each other, and their age makes people assume they are out of date.
 
-#### **1️⃣ Circular or Semi-Circular Seating Arrangement**
-- **"The most effective study groups position themselves in a circle or an oval, ensuring that all members maintain eye contact and are fully engaged."**
-- The **worst layouts** include:
-  - **Rows facing forward** (like a traditional classroom setting) ❌
-  - **Long rectangular tables** where members at opposite ends struggle to interact ❌
-  - **Fixed seating in public spaces** where people cannot adjust their positions ❌
+**What to do:** Find the finest works in your field and study them seriously.
 
-**Example**: Imagine a literature study group discussing *The Great Gatsby*. In a **circular arrangement**, members can make eye contact, read passages aloud, and react to each other's insights. In contrast, in a **linear row or lecture-style setting**, participants struggle to interact naturally, limiting discussion depth.
+**In practice**
+- Ask knowledgeable people which authors they like and what influenced them most.
+- Don't dismiss a work because it is 30 years old. It may contain exactly what you need.
+- Expect hard work. The effort is also what makes the knowledge stay.
+- Make it easier with [good order](#sequential-study) and [good company](#pool-of-insight).
 
----
+**For programmers:** many have never read *Refactoring*, including its catalog, or studied design patterns and domain modeling. Pairing alone spreads that knowledge slowly.
 
-#### **2️⃣ Group Size and Adaptability**
-- **"The ideal study group consists of 4-8 people, ensuring that every voice is heard while maintaining an intimate and focused setting."**
-- If the group expands beyond **eight people**, subgroups can be created to **maintain intimacy and engagement**.
+*Source: Kerievsky, Knowledge Hydrant; Continuous Learning*
 
-**Example**: A coding study group preparing for technical interviews may split into **two smaller circles**—one focusing on algorithms and the other on system design. **This keeps conversations manageable and interactive.**
+### Pool of insight
 
-**Best Practices:**
-✅ **Use modular furniture** (movable chairs, small round tables).
-✅ **Allow for expansion and contraction**—arrange furniture so that people can **join or leave without disrupting the circle**.
-✅ **For virtual study groups**, **arrange Zoom tiles in a circular view (gallery mode)** rather than a speaker-focused layout.
+*Read alone, discuss together*
 
----
+**The problem:** Studying alone only gets you so far. You can't see your own misunderstandings.
 
-#### **3️⃣ Comfortable and Inclusive Environment**
-- **"A successful Intimate Circle makes people feel physically comfortable and intellectually safe to share their thoughts without judgment."**
-- **Comfort affects focus and engagement.** People struggling with **uncomfortable seating, poor lighting, or noisy environments will disengage quickly.**
+**What to do:** Read on your own, then discuss it in a group that meets regularly. Ask about what you don't know and explain what you do.
 
-**Best Practices:**
-✅ **Choose venues with soft, adjustable lighting** (avoid harsh fluorescent lights).
-✅ **Ensure chairs and tables are comfortable and adjustable**.
-✅ **Use whiteboards or digital boards** where everyone can **contribute ideas collectively**.
+**Why it works:** when people explain how they understand something, they
+- clear up what confused others
+- expose their own misunderstandings
+- come up with new ideas
+- put into words things they didn't know they knew
 
-**Example**: In a philosophy study group debating **Socrates’ concept of justice**, a dimly lit café with soft lighting and cushioned seats encourages **deep discussion and focus**. In contrast, a **noisy cafeteria with stiff chairs** discourages engagement.
+**Dialogue is not debate.** Nobody is trying to win. When a mistake is found, everyone gains.
 
----
+**No lecturers.** The group meets to learn together. An expert helps others learn, without showing off or talking down.
 
-#### **4️⃣ Equal Participation and Role Rotation**
-- **"An Intimate Circle thrives when all members feel they can contribute equally, without dominant voices overshadowing others."**
-- **Without role rotation, one or two individuals may control the conversation, discouraging quieter members from speaking up.**
+**Goes with:** [safe place](#safe-place), [motivated moderator](#motivated-moderator), [prepared participant](#prepared-participant)
 
-**Best Practices:**
-✅ **Rotate the role of discussion leader or moderator** each session.
-✅ **Encourage members to ask follow-up questions to quieter participants**.
-✅ **Use a "talking token" system**—only the person holding the token (a small object) speaks, ensuring balanced dialogue.
+*Source: Kerievsky, Knowledge Hydrant; Continuous Learning*
 
-**Example**: In a psychology study group analyzing *Carl Jung’s theories*, members take turns leading discussions on different archetypes (e.g., one week focuses on **The Shadow**, another on **The Anima/Animus**). This ensures everyone contributes.
+### Safe place
 
----
+*Make it fine to ask and be wrong*
 
-### **📌 Challenges and Solutions in Implementing an Intimate Circle**
-While the **Intimate Circle** model offers numerous benefits, certain challenges may arise.
+**The problem:** Show-offs, bullies and harsh critics make people feel insecure, and insecure people stop asking questions.
 
-#### **🔺 Common Issues and Fixes**
-| **Issue**                                        | **Solution**                                                                                   |
-| ------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
-| **Overcrowding in small spaces**                 | Use **stackable or foldable chairs** to allow for easy reconfiguration.                        |
-| **Uneven participation (some members dominate)** | Assign **rotating facilitators** and use a **time-tracking system** to ensure fairness.        |
-| **Fixed furniture in public spaces**             | Choose **cafés with flexible seating** or **parks with movable benches**.                      |
-| **Online study groups feel impersonal**          | Use **breakout rooms** for small discussions, **Zoom whiteboards** for interactive engagement. |
+**What to do:** Build a warm, polite, focused environment where people help each other, ask freely and make mistakes.
 
----
+**In practice**
+- Treat each other as colleagues, even when you disagree.
+- Let civil arguments run while they stay close to the subject. They are often instructive to listen to.
+- When someone is disruptive, speak to them privately, in a break or [afterhours](#afterhours). It is best done by someone who knows the group's customs well.
+- Expect some friction in any group, and talk it through after the session.
 
-### **📌 Real-Life Applications of the Intimate Circle**
-Here are **three real-world examples** demonstrating the **impact of the Intimate Circle**:
+**Goes with:** [motivated moderator](#motivated-moderator), [afterhours](#afterhours)
 
-#### **📖 Case Study 1: The Socratic Seminar Approach**
-In **elite law schools**, professors use **Socratic questioning** in **small, circular study groups** to challenge students' legal reasoning. **Each member must defend their stance while engaging in deep, structured debate.** This model is widely used in **Harvard Law School’s study groups**.
+*Source: Kerievsky, Knowledge Hydrant*
 
-#### **💻 Case Study 2: Tech Startup Innovation Teams**
-At **Google**, small engineering teams sit in **circular or semi-circular formations** to **brainstorm and solve coding problems together**. This arrangement **removes traditional power structures** and encourages a **flat, collaborative dynamic**.
+### Enduring energy
 
-#### **🎭 Case Study 3: Actor's Rehearsal Circles**
-Broadway actors frequently **sit in circles** while **analyzing scripts together**. This **physical proximity enhances emotional connection** and **ensures everyone can see and react to each other’s expressions**.
+*Keep the group alive*
 
----
+**The problem:** Starting a study group is easy. Keeping it lively for years is hard.
 
-### **✨ Final Thoughts: The Power of an Intimate Circle**
-The **Intimate Circle is a foundational element of any effective study group**. It **ensures engagement, fosters meaningful dialogue, and creates a collaborative learning environment**.
+**What to do:** Start from genuine enthusiasm for the subject, meet often, and only study things worth the group's attention.
 
-#### **📌 Summary of Best Practices**
-- **🪑 Seating Matters** → Use a **circular or semi-circular layout**.
-- **👥 Keep Groups Small** → **4-8 members** per group.
-- **🏡 Create a Comfortable Space** → Good lighting, **comfortable chairs**, minimal noise.
-- **🎤 Encourage Equal Participation** → Rotate discussion leaders, use **"talking tokens"**.
-- **🌍 Adapt to Digital Spaces** → Use **breakout rooms, interactive whiteboards, and face-visible gallery mode**.
+**In practice**
+- **Meet weekly or every two weeks.** A month apart is too long to hold focus.
+- **Stop at two hours.** One hour is usually too short for a deep dialogue, though it is fine for covering a topic quickly. Three hours is too long. Finish early if energy drops.
+- **Take a 10–15 minute break** in the middle.
+- **Avoid dull, windowless rooms.** The place has a big effect on energy.
+- **When energy is low,** invite a [distinguished participant](#distinguished-participant), or let people form a [subgroup](#subgroup) around what interests them.
 
-An **Intimate Circle transforms an ordinary study group into a thriving hub of ideas, learning, and deep engagement.** By **thoughtfully designing** the group’s environment, **learning becomes immersive, participatory, and deeply fulfilling**. 🚀
+**Watch the founder's motive.** A founder looking for recognition or short-term gain produces a short-lived group.
 
+![Enduring energy](./enduring-energy.png)
 
-## **Virtual Space: Expanding Study Groups Beyond Physical Boundaries**
+*Source: Kerievsky, Knowledge Hydrant; Continuous Learning*
 
-In the modern age, study groups are no longer confined to **physical locations**. The **Virtual Space** is a **powerful extension** of any study group, providing a **centralized digital hub** where members can **collaborate, learn asynchronously, and engage globally**. 
+### Kindred collaborators
 
-A well-structured Virtual Space **removes geographic barriers**, **accommodates different schedules**, and **ensures knowledge preservation** beyond in-person meetings. **Without an online presence, a study group will lack a cost-effective way of advertising its existence, organizing events, staying connected, and attracting new members.**
+*Build real connections*
 
-- [virtual space](./virtual-space.png)
+**The problem:** Many professionals feel isolated and dislike networking. Large events mostly produce weak connections.
 
----
+**What to do:** Join or start a small group that meets regularly, and let relationships grow out of studying together.
 
-### **🌍 The Power of Virtual Spaces in Study Groups**
-#### **Why Every Study Group Needs a Virtual Space**
-A **Virtual Space** **does not replace** the physical study group but instead **complements and enhances** it. Some of the most critical reasons for implementing one include:
+**Why it works:** over time you learn what people enjoy, what they are good at, and where they want to go. That familiarity leads to real collaborations, and you know who would suit a project.
 
-#### **🟢 1. Breaking Geographic Barriers**
-- **"A virtual space allows participation from members across the globe, making it possible to connect with diverse perspectives and expertise."**
-- Groups are no longer **limited by city, country, or time zone**, making it **easier to include subject-matter experts and specialists**.
+**In practice**
+- Groups inside one company often fail, from lack of interest or because people want to be elsewhere in their free time. Consider a public group.
+- Connect before the session or [afterhours](#afterhours), not during it.
 
-#### **🟢 2. Accommodating Busy Schedules**
-- **"Virtual spaces enable asynchronous learning, meaning members can contribute at their convenience without needing to attend every live session."**
-- Members **can access notes, discussions, and assignments whenever they have time**.
+![Kindred collaborators](./kindred-collaborator.png)
 
-#### **🟢 3. Enhancing Engagement Between Meetings**
-- **"Many discussions fade away once a physical meeting ends, but a virtual space keeps the dialogue alive and ongoing."**
-- Members can **post follow-up questions, share insights, and explore additional resources** after the session.
+*Source: Kerievsky, Knowledge Hydrant*
 
-#### **🟢 4. Storing and Organizing Study Materials**
-- **"A virtual library eliminates the need to manually distribute documents, making everything accessible with a single click."**
-- A **shared knowledge repository** ensures that:
-  - **New members can quickly catch up**.
-  - **All materials are archived** for future reference.
+## Atmosphere
 
-#### **🟢 5. Encouraging Collaboration and Peer Support**
-- **"Study groups thrive when members can interact continuously, helping each other beyond scheduled meetings."**
-- Virtual platforms **support real-time communication, collaborative projects, and shared note-taking**.
+**Where should we meet?** Give the group a home that is central, comfortable and good for dialogue.
 
----
+### Common ground
 
-### **🔹 Essential Components of a Virtual Space**
-A successful Virtual Space consists of **several key elements** that work together to create an **engaging and organized** digital learning environment.
+*Meet on neutral territory*
 
-#### **1️⃣ Centralized Online Hub**
-A **well-structured home base** ensures that all members know where to find study materials, discussions, and meeting details.
+**The problem:** Between work and home, people lack a casual place for good conversation. Company meeting rooms are free and convenient, but they feel stale and like someone else's turf.
 
-- **"A good site will define what a group is about, who is part of the group, what the group is studying, and when and where the group meets."**
-- This **can be a website, a Notion workspace, or a collaborative cloud folder**.
+**What to do:** Hold the group in a public place where everyone is equal. Pick somewhere central and easy to reach, but not too close to anyone's home or office.
 
-✅ **Recommended Platforms:**
-| **Platform**     | **Best Use Case**                                |
-| ---------------- | ------------------------------------------------ |
-| **Google Sites** | Free and simple site for study group pages.      |
-| **Notion**       | All-in-one workspace for collaborative learning. |
-| **WordPress**    | Customizable with forums and blogs.              |
-| **Moodle**       | Academic-style structured learning platform.     |
+**Think of:** the pub, the beer garden, the café. They are neutral ground where conversation is the main activity.
 
-**Example:**  
-A **literature study group** uses **Google Sites** to create a **central hub** where members can find **reading schedules, discussion prompts, and meeting recordings**.
+**Example:** the New York design patterns study group (DPSG) moved from a small apartment to a café.
 
----
+**Goes with:** [public living room](#public-living-room)
 
-#### **2️⃣ Discussion Forums and Chat Platforms**
-A **discussion forum** allows study groups to **engage in ongoing conversations, post questions, and clarify doubts**.
+*Source: Kerievsky, Knowledge Hydrant*
 
-- **"For conducting online discussions, a simple group email server or service (such as Google Groups) is useful."**
-- However, more interactive tools like **Slack or Discord** enable **faster and more engaging communication**.
+### Public living room
 
-✅ **Best Platforms for Discussion & Chat:**
-| **Platform**               | **Key Features**                                                       |
-| -------------------------- | ---------------------------------------------------------------------- |
-| **Slack**                  | Channels for structured conversations, integrations with Google Drive. |
-| **Discord**                | Voice channels, organized chat categories.                             |
-| **Reddit (Private Group)** | Ideal for long-form discussions and topic-based threads.               |
-| **WhatsApp / Telegram**    | Quick mobile communication for daily updates.                          |
+*Pick a place people want to stay in*
 
-**Example:**  
-A **science study group** discussing **quantum mechanics** creates **Slack channels** for each topic—one for **equations**, another for **applications**, and one for **book recommendations**.
+**The problem:** Badly lit, lifeless places stifle conversation.
 
----
+**What to do:** Choose a warm, spacious place where people enjoy lingering before and after the session.
 
-#### **3️⃣ Digital Libraries and Knowledge Repositories**
-- **"A study group's knowledge should not disappear after meetings—everything should be stored in an organized, easily accessible location."**
-- A **centralized digital library** ensures that **all learning materials, PDFs, presentations, and notes** are always available.
+**Look for**
+- **Movable furniture,** with different kinds of chairs, because people like to sit differently.
+- **A sitting circle** that is out of the way of foot traffic.
+- **Pools of light:** low, separate lamps that draw people together around a table.
+- **Food and drink.**
+- **Easy movement,** so people can arrive late, leave early or get a snack without disrupting anyone.
 
-✅ **Best Cloud Storage Solutions:**
-| **Platform**     | **Best Use**                                             |
-| ---------------- | -------------------------------------------------------- |
-| **Google Drive** | Storing PDFs, recorded sessions, and slides.             |
-| **Notion**       | Organizing study resources into structured pages.        |
-| **Dropbox**      | Cloud storage with easy sharing.                         |
-| **OneDrive**     | Microsoft-integrated storage and document collaboration. |
+**If it gets noisy,** reserve a space or ask to meet after closing time.
 
-**Example:**  
-A **law study group** keeps **case studies, legal documents, and legislative summaries** in **Google Drive**, categorized by **jurisdiction and topic**.
+![Public living room layout](./public-living-room.png)
 
----
+*Source: Kerievsky, Knowledge Hydrant, drawing on Christopher Alexander*
 
-#### **4️⃣ Virtual Meeting Coordination & Scheduling**
-Scheduling is **one of the biggest challenges** for study groups. **A shared scheduling system eliminates confusion and ensures maximum attendance.**
+### Intimate circle
 
-- **"AGENDAs (17) are particularly helpful for members and non-members of a group and are therefore best placed on the site."**
+*Sit so everyone can see and hear*
 
-✅ **Top Scheduling Tools:**
-| **Tool**               | **Best Features**                             |
-| ---------------------- | --------------------------------------------- |
-| **Google Calendar**    | Shared events, RSVP tracking, notifications.  |
-| **Doodle**             | Poll-based scheduling for best meeting times. |
-| **Calendly**           | Auto-scheduling based on availability.        |
-| **Zoom / Google Meet** | For online study sessions.                    |
+**The problem:** Rows, long tables and fixed seating cut people off from each other.
 
-**Example:**  
-A **medical students' study group** uses **Google Calendar** for **weekly review sessions** and **Doodle polls** to determine the best time for extra practice meetings.
+**What to do:** Sit in a rough circle or oval where everyone can see and hear everyone else.
 
----
+**In practice**
+- Use movable tables and chairs, so the circle can grow and shrink.
+- Aim for up to eight people. In a survey Alexander cites, people preferred groups of two to eight; beyond that, it stops feeling like a group.
+- With more than that, make a second circle or a [subgroup](#subgroup).
+- Online, use gallery view so all faces are visible, and breakout rooms when the group is large.
 
-#### **5️⃣ Distributed Diary – Documenting Key Learnings**
-- **"A Distributed Diary captures the key takeaways from each session and makes them available for future review."**
-- Every session’s **summary, main insights, and unresolved questions** are **recorded and stored**.
+**Avoid**
+- rows that all face forward
+- long tables, where the two ends can't talk to each other
+- fixed seats that people can't move
 
-✅ **Best Note-Sharing Tools:**
-| **Tool**          | **Use Case**                         |
-| ----------------- | ------------------------------------ |
-| **Google Docs**   | Collaborative note-taking.           |
-| **Evernote**      | Personal and group note collections. |
-| **Roam Research** | Linking related concepts and notes.  |
-| **OneNote**       | Organized digital notebooks.         |
+*Source: Kerievsky, Knowledge Hydrant; the online tip is beyond the paper*
 
-**Example:**  
-A **history study group** maintains a **Notion page** that logs **session notes, key historical events, and discussion highlights**.
+### Virtual space
 
----
+*Give the group a home online*
 
-### **📌 Overcoming Challenges in Virtual Study Groups**
-| **Challenge**                        | **Solution**                                                   |
-| ------------------------------------ | -------------------------------------------------------------- |
-| **Low Engagement**                   | Use **notifications, weekly prompts, gamification**.           |
-| **Too Many Platforms**               | Stick to **one or two main tools**.                            |
-| **Difficulty Coordinating Meetings** | Use **Google Calendar and Doodle polls**.                      |
-| **Time Zone Differences**            | Encourage **asynchronous participation** in discussion forums. |
+**The problem:** Without an online home, a group can't easily advertise, organize, stay in touch or attract new members.
 
----
+**What to do:** Keep a cheap, fast, simple site, plus one channel for conversation.
 
-### **✨ Final Thoughts: The Future of Study Groups is Hybrid**
-#### **"A virtual space transforms a study group into a thriving, knowledge-sharing community, where learning never stops."** 🚀
+**Put on it**
+- what the group is about, who is in it, and when and where it meets
+- the [agenda](#agenda) and reading lists
+- the [distributed diary](#distributed-diary) from past sessions
+- useful links
 
-#### **📌 Best Practices for a Successful Virtual Study Space**
-- **🌐 Centralize information** → Use **Notion or a website**.
-- **💬 Keep discussions active** → Utilize **Slack, Discord, or WhatsApp**.
-- **📚 Organize materials** → Store in **Google Drive or Notion**.
-- **📝 Capture knowledge** → Maintain a **Distributed Diary**.
+**In practice**
+- One or two tools are enough, such as a shared workspace and a chat channel. More than that scatters people.
+- Use it for follow-up questions between meetings, and so that people in other time zones can join in.
+- It supports the meetings. It doesn't replace them.
 
-By implementing a **strong Virtual Space**, study groups can **break barriers, enhance collaboration, and create a dynamic, interactive learning experience for all members.** 🎯
+**Tools to consider (beyond the paper)**
+- **Group site:** Google Sites, Notion, WordPress, or Moodle for a course-like setup
+- **Conversation:** Slack, Discord, Google Groups, WhatsApp or Telegram
+- **Files:** Google Drive, Dropbox or OneDrive
+- **Scheduling:** Google Calendar, Doodle or Calendly
+- **Online sessions:** Zoom or Google Meet
+- **Shared notes:** Google Docs, OneNote or Notion
 
+**If it goes quiet:** post a weekly question, and let people in other time zones answer when it suits them.
 
-## **Enthusiastic Leader: The Driving Force Behind a Thriving Study Group**
+![Virtual space](./virtual-space.png)
 
-### **"When a group doesn't have a leader who is passionate about the subject and determined to nourish and maintain its energy and culture, a group can languish, and possibly not survive."**
+*Source: Kerievsky, Knowledge Hydrant*
 
-An **Enthusiastic Leader** is **the heart of a study group**. They **set the tone, cultivate motivation, and ensure that the group remains focused and engaged** over time. Without an effective leader, even the most promising study groups risk **losing momentum, falling into disorganization, or failing to inspire their members**.
+## Roles
 
-This guide explores the **role, characteristics, best practices, and real-world examples** of an **Enthusiastic Leader** who **energizes, nurtures, and sustains** a study group.
+**Who does what?** Lead and energize the group, come prepared, and help guide the dialogue.
 
----
+### Enthusiastic leader
 
-### **🌟 Why Every Study Group Needs an Enthusiastic Leader**
-#### **The Leader as the Group’s Foundation**
-A **study group without strong leadership often lacks direction and cohesion**. Leaders serve as:
-- **"The guiding force that ensures the group remains productive, engaged, and aligned with its mission."**
-- **"A source of inspiration, encouraging members to actively contribute and stay committed to the learning process."**
-- **"A problem solver, ensuring smooth operations, resolving conflicts, and adapting to changing group dynamics."**
+*Someone has to care*
 
-✅ **Key Responsibilities of an Enthusiastic Leader**
-- **Maintaining group energy and engagement** 🏆
-- **Encouraging participation and inclusivity** 💡
-- **Organizing structured and meaningful discussions** 📚
-- **Ensuring continuity and long-term sustainability** 🔄
-- **Building an environment where learning thrives** 🎯
+**The problem:** Without a leader who is passionate about the subject, a group languishes and may not survive.
 
-A well-led group fosters **deep learning, intellectual curiosity, and collaboration**, while a leaderless or poorly led group may struggle with **low participation, lack of direction, and disinterest**.
+**What to do:** Lead by example and with enthusiasm. Make it a place people want to be.
 
----
+**The leader's jobs**
+- welcome newcomers
+- keep the agenda current and the readings worthwhile
+- invite special guests
+- look after the website
+- find a new venue when the old one stops working
+- protect the group if another one tries to absorb it, or bring the idea to the group to discuss
 
-### **🔹 Key Traits of an Enthusiastic Leader**
-An Enthusiastic Leader is **more than just an organizer**—they **ignite passion, create a welcoming atmosphere, and lead by example**.
+**Keep people motivated (beyond the paper)**
+- Thank people for what they contribute.
+- Share out jobs, such as moderating and compiling the diary.
+- Ask for feedback and act on it.
+- Celebrate milestones, such as finishing a book.
 
-#### **1️⃣ Passion for Learning**
-- **"The best leaders are those who are genuinely enthusiastic about a group's mission."**
-- They **inspire others through their love for the subject**, making learning contagious.
+**Vary the format (beyond the paper)**
+- **Socratic seminar:** to analyze a text closely
+- **Case study:** to apply an idea to a real problem
+- **Debate:** to explore opposing views
+- **Round-robin:** to hear from everyone
 
-**Example:**  
-In a philosophy study group, an enthusiastic leader **shares insightful articles, introduces provocative questions, and brings in guest speakers to enhance discussion.**
+**Goes with:** [agenda](#agenda), [virtual space](#virtual-space), [distinguished participant](#distinguished-participant)
 
----
+*Source: Kerievsky, Knowledge Hydrant*
 
-#### **2️⃣ Ability to Motivate Others**
-- **"An effective leader ensures that all members feel valued and motivated to contribute."**
-- Leaders **encourage participation by fostering a sense of ownership and accountability**.
+### Motivated moderator
 
-✅ **Ways to Keep Members Motivated:**
-- Recognizing contributions 🌟
-- Assigning discussion roles (rotating moderators, note-takers) 📖
-- Encouraging feedback and adaptation 🔄
-- Keeping discussions engaging with **diverse formats (debates, case studies, Q&A sessions)** 🎭
+*Guide with a light touch*
 
----
+**The problem:** Unmoderated dialogues wander, get stuck on trivia, and let loud or unprepared people dominate.
 
-#### **3️⃣ Strong Organizational Skills**
-- **"Leaders will help ensure that AGENDAs are kept up to date, and that the readings being selected are worthy of the group's attention."**
-- They **coordinate schedules, select discussion materials, and ensure smooth operations**.
+**What to do:** Steer only when needed. Keep the dialogue focused, balance the personalities and help the group understand more.
 
-✅ **Essential Tools for Study Group Organization:**
-| **Tool**                  | **Purpose**                                       |
-| ------------------------- | ------------------------------------------------- |
-| **Google Calendar**       | Scheduling meetings and reminders.                |
-| **Notion / Trello**       | Managing discussion topics and progress tracking. |
-| **Google Docs / OneNote** | Collaborative note-taking.                        |
-| **Slack / Discord**       | Real-time discussions and announcements.          |
+**In practice**
+- **Prepare well,** and bring important questions for the start and the middle.
+- **Bring quiet people in.** Give them an opening to speak.
+- **Postpone side conversations** politely.
+- **Refocus** by reading a key passage aloud.
+- **Challenge vague criticism.** After "I just didn't like it", ask what exactly, and for an example.
+- **Let passionate arguments run** while people are learning from them.
+- **Help someone who is far behind** by politely suggesting earlier reading or a [subgroup](#subgroup).
+- **Rotate the role.** Everyone gets a chance, but people choose when.
 
-**Example:**  
-A coding study group leader **organizes a weekly agenda, assigns algorithm challenges, and sets up a shared GitHub repository for collaboration**.
+**Follow-up questions to keep ready (beyond the paper)**
+- Why do you think that?
+- What are we assuming here?
+- Can you think of a real example?
+- How does this compare with what we read before?
 
----
+**Growing new moderators:** let experienced members coach newer ones.
 
-#### **4️⃣ Adaptability and Problem-Solving**
-- **"Should other groups attempt to subsume the group, the leader will step in to either prevent a take-over or to explore the idea with the group."**
-- Leaders must **handle conflicts, address declining engagement, and adapt to members’ evolving needs**.
+*Source: Kerievsky, Knowledge Hydrant*
 
-✅ **Common Study Group Challenges & Solutions**
-| **Challenge**               | **Leader’s Solution**                                                      |
-| --------------------------- | -------------------------------------------------------------------------- |
-| **Low participation**       | Rotate facilitators, introduce interactive activities.                     |
-| **Scheduling conflicts**    | Use Doodle polls to find the best times.                                   |
-| **Uneven knowledge levels** | Create subgroups for beginner vs. advanced discussions.                    |
-| **Lack of focus**           | Implement structured discussion formats (Socratic seminars, case studies). |
+### Active participant
 
-**Example:**  
-In a history study group, some members **preferred in-depth readings, while others needed summaries**. The leader **formed two subgroups**, ensuring both learning styles were accommodated.
+*Shape the group you want*
 
----
+**The problem:** Members often feel they can't change a group, so they sit quietly or leave.
 
-### **🔹 Best Practices for an Enthusiastic Leader**
-#### **1️⃣ Lead by Example**
-- **"A good leader demonstrates commitment by being the most prepared and engaged member."**
-- **Show enthusiasm through active participation, curiosity, and initiative.**
-- **Encourage deeper discussions by asking insightful questions**.
+**What to do:** Make the group work for you, and help it work for others.
 
-**Example:**  
-In a literature study group, a leader **prepares detailed reading notes, highlights significant themes, and shares related articles** to enrich discussions.
+**In practice**
+- Tell the leader what you need and help change it.
+- Start a [subgroup](#subgroup) if the pace or topic doesn't suit you.
+- Suggest readings, including ones that disagree with the group.
+- Help newcomers follow the discussion and become contributors.
+- Moderate when it is needed.
+- Challenge ideas, not people.
+- Leave room for others. Eager people can dominate too.
 
----
+**During the session (beyond the paper)**
+- Listen, rather than waiting for your turn.
+- Ask why, how and what if.
+- Back up your view with the text or a real example.
+- Invite in someone who hasn't spoken.
 
-#### **2️⃣ Create a Safe and Inclusive Environment**
-- **"A group must be a SAFE PLACE where individuals feel comfortable sharing ideas without fear of judgment."**
-- Foster **respect, openness, and intellectual curiosity**.
+**After the session (beyond the paper)**
+- Note what you learned and what you now wonder about.
+- Carry on the conversation online or in person.
+- Offer help to anyone who struggled.
 
-✅ **Ways to Build an Inclusive Study Group:**
-- Establish a **no-interruption rule** 🛑
-- Encourage **shy members to share** 🌱
-- Maintain **civil and constructive debates** 🗣️
-- Promote **a diversity of perspectives** 🌍
+**Goes with:** [prepared participant](#prepared-participant), [motivated moderator](#motivated-moderator)
 
-**Example:**  
-In a debate-driven study group, a leader **ensures that all perspectives are heard and encourages quieter members to contribute**.
+*Source: Kerievsky, Knowledge Hydrant*
 
----
+### Prepared participant
 
-#### **3️⃣ Keep the Group Energized**
-- **"Enduring energy is vital—without it, a study group will fizzle out over time."**
-- Leaders must **sustain enthusiasm by making each session engaging and dynamic**.
+*Study before you come*
 
-✅ **Strategies to Maintain Energy Levels**
-- **Mix up discussion formats** (case studies, role-playing, simulations) 🎭
-- **Invite guest speakers or experts** 🏅
-- **Incorporate interactive activities** (quizzes, polls, breakout groups) 🎲
-- **Celebrate milestones** (completion of books, successful debates) 🎉
+**The problem:** People who haven't done the reading add nothing, or add too much by pulling the dialogue back to basics.
 
-**Example:**  
-A law study group leader **brings in a practicing attorney to discuss real-world applications of case law**, making sessions more engaging.
+**What to do:** Study the reading thoroughly before each session.
 
----
+**Write down as you read**
+- what confused you
+- the key points, in your own words
+- where you disagree
+- how it connects to earlier readings or your own work
+- what could be improved
 
-#### **4️⃣ Facilitate Structured, Meaningful Discussions**
-- **"A leader ensures that dialogues remain focused, insightful, and productive."**
-- Without structure, **conversations can become repetitive or unproductive**.
+**For the group:** keep the reading load manageable. Too much and people stop preparing.
 
-✅ **Discussion Formats for Maximum Engagement**
-| **Format**              | **Best For**                            |
-| ----------------------- | --------------------------------------- |
-| **Socratic Seminars**   | Critical thinking and textual analysis. |
-| **Case Studies**        | Problem-solving and application.        |
-| **Debates**             | Exploring multiple perspectives.        |
-| **Round-Robin Sharing** | Encouraging equal participation.        |
+**What happens otherwise:** two prepared members found that most of their group hadn't read. They spent sessions answering basic questions, so they left within months and started their own group closer to home.
 
-**Example:**  
-In an economics study group, a leader **assigns members to debate different economic theories**, ensuring an engaging and educational experience.
+**Goes with:** [How to Read](/how-to-read), [agenda](#agenda)
 
----
+*Source: Kerievsky, Knowledge Hydrant*
 
-### **📌 Real-World Examples of Enthusiastic Leaders**
-#### **📖 Case Study 1: The Oxford Socratic Leader**
-Oxford’s philosophy groups are led by students who **rotate facilitation roles, ensuring dynamic, thought-provoking discussions**.
+### Distinguished participant
 
-#### **💻 Case Study 2: Google’s Tech Study Groups**
-At Google, leaders **assign coding challenges, facilitate peer reviews, and invite senior engineers to mentor study sessions**.
+*Invite experts as equals*
 
-#### **🎭 Case Study 3: Theater Study Group Leadership**
-A theater director **organizes script analysis sessions, arranges guest talks with playwrights, and leads live script readings**.
+**The problem:** We assume important people should lecture and everyone else should listen. But people learn less from a lecture than from a dialogue.
 
----
+**What to do:** Invite distinguished people to join the discussion as participants, not speakers.
 
-### **✨ Final Thoughts: The Enthusiastic Leader as the Catalyst for Success**
-#### **"Lead study groups by example and with enthusiasm. Make them places where people want to be, and invite the greater community to participate."**
+**In practice**
+- Agree beforehand that it is a dialogue, not a talk with Q&A.
+- Allow for a larger circle, or hold more than one session.
+- Invite them [afterhours](#afterhours) too.
+- Use a visit to lift a group whose energy is low.
 
-A study group is **only as strong as its leadership**. An **Enthusiastic Leader** creates **an engaging, structured, and inspiring learning environment** where members **feel motivated, valued, and intellectually stimulated**.
+**Example:** the DPSG hosted the patterns author John Vlissides without announcing him. He took part like anyone else, and the leader revealed who he was afterwards.
 
-#### **📌 Summary of Best Practices for Enthusiastic Leaders**
-- **🔥 Be passionate** → **Inspire others through enthusiasm.**
-- **🎯 Keep discussions structured** → **Use engaging formats and maintain focus.**
-- **🤝 Create an inclusive space** → **Encourage all members to contribute.**
-- **🔄 Adapt and evolve** → **Continuously refine the study group experience.**
+*Source: Kerievsky, Knowledge Hydrant*
 
-By leading with **energy, vision, and inclusivity**, **an Enthusiastic Leader transforms a study group into a thriving intellectual community.** 🚀
+## Customs
 
+**How do we run the sessions?** Use habits that keep dialogues interesting, handle different levels, record what was learned and bring people closer.
 
-## **Motivated Moderator: The Role of a Skilled Facilitator in Study Groups**
+### Opening question
 
-A **Motivated Moderator** plays a critical role in ensuring balanced participation, maintaining focus, and keeping discussions on track in study groups. Without a moderator, discussions may become **directionless, filled with tangential conversations, or dominated by a few outspoken individuals**, preventing a meaningful and insightful exchange of ideas.
+*Start with something worth arguing about*
 
----
+**The problem:** A dialogue needs a spark.
 
-### **Key Responsibilities of a Motivated Moderator**
-1. **Guide Without Controlling**
-   - Effective moderation is done **"with a light touch"**—the moderator **steers discussions** when needed but refrains from unnecessary intervention.
-   - Even passionate arguments are left to unfold if they contribute to the group’s learning, but the moderator steps in if the discussion turns unproductive.
+**What to do:** Open every session with one penetrating, open-ended question.
 
-2. **Ensure Equal Participation**
-   - Some members may dominate discussions, leaving quieter or newer participants struggling to contribute.
-   - A good moderator **"must step in and give these individuals opportunities to be heard."** They balance personalities and ensure everyone has a chance to speak.
+**A good opening question**
+- raises an issue, and leads to more questions once it is answered
+- can't be settled with yes or no
+- may be hypothetical, so the group has to work out the consequences
+- shows people what they don't yet understand
 
-3. **Ask Thought-Provoking Questions**
-   - Moderators must **"discover important questions and ask them at the beginning and throughout a session."**
-   - This prevents discussions from devolving into shallow conversations and ensures deep engagement with the material.
+**In practice**
+- Write it beforehand and refine it until it is short and clear.
+- Ideally the asker knows the subject well, but everyone should get a turn. The asker often moderates too.
+- Record good questions, so you can reuse them in a [study cycle](#study-cycle).
 
-4. **Maintain Focus and Handle Disruptions**
-   - Study groups often veer off-topic due to side conversations or unrelated discussions.
-   - A skilled moderator promptly **"quiets or politely postpones"** these side conversations, keeping the discussion aligned with the group's purpose.
-   - **Reading key passages aloud** can help refocus discussions when participants lose sight of the main topic.
+**Example:** a St. John's College student had read *The Iliad* without seeing much in it. A question about fate and free will, and a passage about a shepherd watching the war from a hillside, showed him how much he had missed.
 
-5. **Challenge Vague or Unsupported Criticism**
-   - Generic statements like *"I just didn’t like it"* add little value.
-   - Moderators **"must challenge groundless criticism"** by asking follow-up questions like, *"What exactly did you dislike?"* or *"Can you provide a specific example?"*.
+**Try for a technical book:** "When would following this advice make our code worse?"
 
-6. **Manage Background Knowledge Gaps**
-   - If a participant lacks foundational knowledge and is **"dragging the group down with unrelated or unnecessary questions,"** the moderator **politely suggests additional reading** or **directs them to a subgroup for foundational study**.
+**More examples (beyond the paper)**
+- *Hamlet:* is his hesitation a sign of wisdom or weakness?
+- *1984:* is controlling language the most effective way to control a society?
+- *The Great Gatsby:* does Gatsby love Daisy, or his idea of her?
+- *Plato's Republic:* is justice defined by those in power, or does it exist independently?
+- *Descartes' Meditations:* can we ever be certain of anything?
+- *AI and ethics:* should artificial intelligence have rights?
 
-7. **Rotate Moderators for Fresh Perspectives**
-   - A **rotating moderator system** is beneficial, particularly when members are experts in different readings.
-   - This keeps discussions fresh and allows multiple individuals to develop facilitation skills.
+*Source: Kerievsky, Knowledge Hydrant, drawing on Mortimer Adler; the technical question is beyond the paper*
 
-8. **Encourage a Safe and Respectful Environment**
-   - Study groups thrive in a **"Safe Place"** where participants feel comfortable expressing ideas without fear of judgment.
-   - The moderator ensures that **"all members respect each other, regardless of disagreements."** Any **rude behavior must be promptly addressed**.
+### Sequential study
 
-9. Moderate dialogues by asking penetrating questions, keeping dialogues focused, balancing diverse personalities, and helping group's increase their understanding. Give all members a chance to moderate, but let them choose when they want to play the role.
+*Read in the order it was written*
 
-### **Building an Effective Moderator Culture**
-- **Training and Mentorship:** 
-  - Experienced members should **train newer members** on how to moderate, ensuring a pipeline of capable facilitators.
-- **Voluntary Role:** 
-  - Moderators should **volunteer** rather than be forced into the role to ensure they bring enthusiasm and commitment.
-- **Preparation is Essential:** 
-  - A moderator **must study the material thoroughly** before sessions to guide discussions effectively.
+**The problem:** Authors refute, extend and quietly refer to each other. Read them out of order and you miss or misread the connections.
 
+**What to do:** Study the literature chronologically, earlier authors first.
 
-## **Active Participant: The Essential Role of Engagement, Contribution, and Critical Thinking in Study Groups**
+**In practice**
+- Find the foundational works in the field and who built on whom.
+- Group them by era or theme so that each block is manageable.
+- Ask how each work answers the ones before it.
+- Give newcomers a way into the early works through a [study cycle](#study-cycle).
 
-An **Active Participant** plays a pivotal role in making a study group successful. While the **Enthusiastic Leader** (who organizes and inspires) and the **Motivated Moderator** (who keeps discussions on track) are crucial, it is ultimately the **Active Participants** who **shape the depth and quality of discussions** through **engagement, insightful contributions, and critical thinking**.
+**Examples**
+- St. John's College runs a four-year Great Books program in this order.
+- Adler's example: it is hard to follow *The Federalist Papers* without first reading the Articles of Confederation and the Constitution.
 
----
+**Sample reading order: how democracy evolved (beyond the paper)**
+1. **Ancient foundations:** Plato's *Republic*, Aristotle's *Politics*
+2. **Renaissance to Enlightenment:** Machiavelli's *The Prince*, Hobbes' *Leviathan*, Locke's *Two Treatises of Government*, Montesquieu's *The Spirit of the Laws*
+3. **Revolutions:** *The Federalist Papers*, *Declaration of the Rights of Man and of the Citizen*
+4. **Modern thought:** Marx and Engels' *The Communist Manifesto*, Mill's *On Liberty*
 
-### **1. The Role of an Active Participant**
-A study group is **not a passive experience**, and those who merely show up without contributing are **missing the true value of the experience**. The most effective participants:
-- **Challenge ideas thoughtfully** rather than just absorbing information.
-- **Encourage deeper exploration** by asking insightful questions.
-- **Apply critical thinking** to evaluate texts and discussions rather than just agreeing or disagreeing superficially.
-- **Respectfully challenge views** with supporting evidence.
+**Goes with:** [knowledge hydrant](#knowledge-hydrant), [agenda](#agenda)
 
-**"Being active in a group means making the group work for you."**  
-Too many participants fail to realize that **they have the power to shape the group**—to influence what is discussed, how the group is structured, and the customs it follows.
+*Source: Kerievsky, Knowledge Hydrant*
 
-### **2. The Characteristics of an Active Participant**
-#### **A. Comes Prepared**
-Active Participants **thoroughly study** the assigned material before a session. This includes:
-- **Identifying key points and arguments** within the reading.
-- **Noting areas of confusion or disagreement** for discussion.
-- **Connecting ideas from the reading to broader concepts** to deepen the dialogue.
-  
-**“When people come to a study group and have not studied the reading prior to a session, everyone loses.”**  
-An unprepared participant **can derail discussions** by asking basic questions that **hold the group back** instead of contributing to an advanced dialogue.
+### Agenda
 
-#### **B. Engages with the Discussion**
-An engaged participant:
-- Listens actively and responds thoughtfully.
-- Asks **challenging, well-framed questions** that push the group toward deeper understanding.
-- Makes connections between different readings or real-world examples.
+*Publish the next three to six weeks*
 
-#### **C. Helps Others Learn**
-**An Active Participant doesn’t just seek personal growth but also helps others succeed.**  
-This includes:
-- **Helping newer members** understand the discussion instead of alienating them.
-- **Encouraging quieter members** to participate.
-- **Acting as a Motivated Moderator** when necessary to keep conversations balanced.
+**The problem:** Without a plan, people can't arrange their time or prepare, and the group feels lost.
 
-**“Active participants are normally Prepared Participants who routinely play the role of Motivated Moderator.”**  
-This means they don’t just participate but **help facilitate meaningful discussion**.
+**What to do:** Publish an agenda covering at least the next three to six weeks. Several months is better.
 
-#### **D. Shapes the Group’s Direction**
-If a study group is not meeting a participant’s needs, they **don’t just leave**—they help make changes.  
-For example:
-- **Forming a Subgroup**: If the main group is moving too fast or too slow, an Active Participant might **start a new subgroup** to explore a topic in greater depth.
-- **Proposing new readings**: They can suggest additional materials that expand the scope of study.
-- **Encouraging different perspectives**: They push the group to **avoid echo chambers** by introducing alternative viewpoints.
+**In practice**
+- List the date and the reading for each session.
+- Put it where members and non-members can see it.
+- Change it when there is a good reason, such as a guest or a hard text that needs two sessions, and give notice.
+- Split long works over several sessions.
 
-### **3. The Challenges of Being an Active Participant**
-#### **A. Navigating a Group with Many Passive Members**
-In some groups, only a handful of people actively engage, while the rest **passively absorb** the discussion. This can lead to **a lopsided conversation where only a few voices dominate**.  
-**Solution:** Active Participants should **encourage quieter members to speak** by asking their opinions directly.
+**Example (DPSG):** seven weekly sessions from September 21 to November 2, one pattern paper each. Martin Fowler's *Inventory and Accounting* was split over the last two.
 
-#### **B. Avoiding Over-Domination**
-Some Active Participants, in their eagerness, may **overshadow others** in discussions.  
-**Solution:** A strong participant must **balance engagement with listening** and ensure that **everyone gets a chance to contribute**.
+**How to build one (beyond the paper)**
+1. Decide the goal: one book, a series of texts, or a subject.
+2. Split it into sessions with a reasonable amount of reading.
+3. Name a moderator, someone to ask the opening question, and a diary compiler for each session.
+4. Put it in a shared document that everyone can comment on.
+5. Adjust it as you go.
 
-#### **C. Handling Disagreements**
-Debate and disagreement are **healthy and necessary** but must be **constructive rather than confrontational**.  
-**Solution:** Active Participants **challenge ideas, not people**, using **logic, evidence, and respectful dialogue**.
+**Shape of one session (beyond the paper):** a short review of last time, the main dialogue, then a wrap-up that sets up the next one.
 
-### **4. How to Become a More Effective Active Participant**
-**A. Before the Session**
-1. **Read the assigned material carefully**—take notes, underline key points, and write down questions.
-2. **Anticipate possible discussion topics**—prepare thoughts on both **what you agree with and what you challenge**.
-3. **Consider broader connections**—relate the reading to past discussions or real-world applications.
+**Goes with:** [virtual space](#virtual-space), [prepared participant](#prepared-participant)
 
-**B. During the Session**
-1. **Listen attentively**—Don’t just wait for your turn to speak.
-2. **Ask probing questions**—Avoid yes/no or surface-level questions; instead, **ask why, how, and what if**.
-3. **Support your arguments**—Use evidence from the reading or real-world examples.
-4. **Encourage participation from others**—If someone hasn’t spoken, invite them into the discussion.
+*Source: Kerievsky, Knowledge Hydrant*
 
-**C. After the Session**
-1. **Reflect on what was discussed**—What did you learn? What new questions emerged?
-2. **Engage outside the session**—Continue discussions informally or in online study forums.
-3. **Offer to help new members**—If someone struggled, offer them additional resources or guidance.
+### Subgroup
 
-### **5. The Impact of an Active Participant**
-#### **A. Strengthens Group Learning**
-A study group with many active participants **generates richer, deeper discussions** that lead to more substantial learning.  
-**“An active participant doesn’t just absorb knowledge—they help shape it, refine it, and challenge it.”**  
-They transform the group into **a true community of learning**.
+*Split when size, level or interest diverges*
 
-#### **B. Fosters a Culture of Intellectual Curiosity**
-Active participants **set a tone of curiosity and inquiry** that encourages others to engage.  
-A group with **highly engaged members** is far more **energized and effective** than one where only a few people drive the discussion.
+**The problem:** Groups grow too large to talk well, and members end up at different levels or wanting different topics.
 
-#### **C. Creates Lasting Personal and Professional Growth**
-Those who take **an active role in learning** develop **better communication, analytical, and leadership skills**.  
-The habits formed in study groups—**critical thinking, questioning, and collaborative learning**—carry over into professional and academic success.
+**What to do:** Form subgroups, each with its own agenda, moderator and space.
 
-### **Conclusion: The Power of Being an Active Participant**
-Actively and patiently shape a study group by seeing to it that the group meets your needs. Work with the group's leader to introduce change, and create customs, like. SUBGROUPs, (18) to make it easier for the group to accomodate diverse needs. Actively help others, particularly newer members of a group, so that the group meets their needs and so that they become valuable participants in the larger group.
+**Split when**
+- there are more than about ten people, and usually talkative members go quiet
+- veterans want advanced works while newcomers need the basics
+- someone wants to study a topic the group isn't covering
 
-Being an **Active Participant** is not just about being present in a study group; it is about **engaging, questioning, challenging, and contributing**.  
-A **thriving study group depends on engaged members** who bring curiosity, effort, and respect for the learning process.
+**In practice**
+- Run subgroups at the same time in separate areas, or on different days.
+- Announce them on the group's site so others can join.
+- Bring everyone back together [afterhours](#afterhours), so the group doesn't fragment.
 
-To maximize your learning:
-- **Be prepared**
-- **Engage deeply**
-- **Challenge ideas critically**
-- **Support and encourage others**
-- **Shape the group’s growth and direction**
+**Example:** the DPSG formed its first subgroup after about a year of weekly meetings.
 
-By doing so, you don’t just learn—you **help create an environment where everyone learns more effectively**.
+*Source: Kerievsky, Knowledge Hydrant*
 
+### Study cycle
 
-## **Prepared Participant: The Key to Meaningful and Productive Study Groups**
+*Repeat the foundations for newcomers*
 
-A **Prepared Participant** is a foundational element of any successful study group. Without preparation, discussions **lack depth, become unfocused, and fail to produce meaningful learning experiences**. Being prepared means **engaging with the material beforehand, thinking critically about key ideas, and arriving ready to contribute**.
+**The problem:** A mature group studies advanced works, and newcomers can't catch up on the foundations.
 
-### **1. The Role of a Prepared Participant**
-In study groups, the level of **engagement and depth of discussion** directly depends on whether participants have done their homework. A participant who has not prepared:
-- **Cannot contribute meaningfully** and either remains silent or disrupts discussions with uninformed comments.
-- **May rely on others to explain basic concepts**, slowing down the conversation.
-- **Fails to engage in critical thinking**, offering only superficial insights.
+**What to do:** Package the foundational readings into a cycle that repeats, usually in a subgroup. Newcomers join at the start of the next round.
 
-Conversely, a **Prepared Participant enhances** the group dynamic by:
-- **Driving discussions forward with informed perspectives.**
-- **Posing insightful questions** that challenge assumptions and deepen understanding.
-- **Making connections between readings**, past discussions, and real-world applications.
+**In practice**
+- Choose readings that fit together, and keep them in order.
+- Save a good opening question for each reading, so the next round is easier to run.
+- Leave a break between rounds so new people can join.
+- Building a good cycle takes time. It pays off each time you repeat it.
 
-**“When individuals don’t study prior to a dialogue, they either add nothing to the dialogue or add too much.”**  
-This means they either stay silent or contribute in ways that derail the conversation with **irrelevant or elementary questions**.
+**Example:** the DPSG ran a cycle of 23 readings over about 23 weeks, took two to three weeks off, then started again.
 
-### **2. The Characteristics of a Prepared Participant**
-#### **A. Reads and Analyzes the Material Beforehand**
-Being prepared is not just about skimming the reading—it means **actively engaging with the material**.  
-A **thoroughly prepared participant will:**
-- Identify **key points and central arguments** in the text.
-- Note **areas of confusion or ambiguity** to discuss with the group.
-- Consider **how the reading connects to previous discussions** or broader concepts.
-- Develop **questions** that stimulate discussion and deeper analysis.
+**Goes with:** [subgroup](#subgroup), [sequential study](#sequential-study), [opening question](#opening-question)
 
-Mortimer J. Adler, in *How to Read a Book*, emphasized that **deep reading requires active effort**:  
-**“They read every word three ways; they read between the lines, in the margins; they read the whole in terms of the parts, and each part in terms of the whole.”**  
-This level of engagement ensures that a participant **truly absorbs and understands** the material.
+*Source: Kerievsky, Knowledge Hydrant*
 
-#### **B. Takes Notes and Forms Opinions**
-Good preparation includes:
-- **Jotting down key themes** from the reading.
-- **Summarizing** the main arguments in one’s own words.
-- **Highlighting disagreements or counterpoints** to bring up in discussion.
+### Distributed diary
 
-A well-prepared participant **does not just accept the text at face value**. They **critically analyze it**, identifying strengths, weaknesses, and broader implications.
+*Everyone records two or three sentences*
 
-#### **C. Contributes Meaningfully to the Discussion**
-A **Prepared Participant does not simply consume information—they engage with it.**  
-**They actively listen, respond thoughtfully, and challenge ideas constructively.**
+**The problem:** Good insights are lost after the session, and a single note-taker misses things.
 
-- They do not monopolize the discussion but **build on others’ points**.
-- They help **keep the conversation focused**, ensuring that the group does not get sidetracked.
-- They recognize when **others are struggling** and step in to clarify difficult concepts.
+**What to do:** Share the note-taking across the whole group.
 
-#### **D. Helps Set the Standard for the Group**
-One of the biggest issues in study groups is when **most members do not prepare, leaving a handful to carry the discussion**.  
-**A study group without prepared participants quickly loses value.**  
-Those who prepare set the expectation that **engagement is required, not optional**.
+**How it works**
+1. Hand out small index cards at the start.
+2. Each person writes two or three sentences on the most important ideas.
+3. One volunteer collects the cards.
+4. Within a day or two, the volunteer turns them into one diary entry, including the opening question, and posts it online.
 
-### **3. The Consequences of Unprepared Participants**
-When study groups contain **too many unprepared participants**, they become ineffective.  
-This can lead to:
-- **Repeated explanations of basic concepts** instead of meaningful discussion.
-- **Frustration among prepared members**, who feel they are **teaching instead of engaging in dialogue**.
-- **A lack of intellectual challenge**, as the group struggles to move beyond surface-level discussions.
+**Why it works:** it captures several viewpoints, summarizing helps people remember, and anyone who missed the session can catch up.
 
-#### **A Real-World Example: Why Two Members Left**
-Two regular members of a study group **found themselves repeatedly answering basic questions from unprepared participants**.  
-- They felt they were **teaching rather than participating in meaningful, mutually insightful dialogue**.
-- Over time, they grew frustrated and eventually **left the group** to form their own, consisting only of **prepared participants**.
+**Tip:** keep spare cards for [afterhours](#afterhours). Good ideas turn up there too.
 
-**“When people come to a study group and have not studied the reading prior to a session, everyone loses.”**  
-This highlights how **unprepared participants can drag down the experience for everyone else**.
+*Source: Kerievsky, Knowledge Hydrant*
 
-### **4. Strategies for Becoming a More Prepared Participant**
-#### **A. Before the Session**
-1. **Read actively**—Do not just skim. Highlight key ideas and take notes.
-2. **Prepare discussion points**—Identify sections that stood out or caused confusion.
-3. **Write down questions**—What aspects of the reading do you want to explore further?
-4. **Form opinions**—Do you agree or disagree with the author? Why?
+### Afterhours
 
-#### **B. During the Session**
-1. **Listen attentively**—Focus on the discussion and contribute meaningfully.
-2. **Ask thought-provoking questions**—Encourage deeper analysis.
-3. **Connect ideas**—Relate the reading to past discussions or real-world events.
-4. **Help guide the discussion**—Keep it on track by steering conversations toward key themes.
+*Go somewhere together afterwards*
 
-#### **C. After the Session**
-1. **Reflect on key takeaways**—What did you learn? How has your thinking evolved?
-2. **Engage outside the group**—Continue discussions informally or online.
-3. **Support new members**—Help others improve their preparation habits.
+**The problem:** Without social time, both the relationships and the conversation fade.
 
-### **5. Study Group Customs That Encourage Preparation**
-#### **A. Subgroups for Different Experience Levels**
-To prevent **prepared participants from being held back**, groups can establish **Subgroups**:
-- **Beginner-level** groups for those who need more foundational study.
-- **Advanced subgroups** for participants who have mastered the basics.
+**What to do:** After the session, go somewhere fun within walking distance, with food and drink.
 
-#### **B. Moderators Who Enforce Preparation**
-A **Motivated Moderator** ensures that **unprepared participants do not dominate discussions**.  
-- They politely **redirect basic questions** and encourage outside study.
-- They **foster a culture of accountability**, where preparation is expected.
+**What it is good for**
+- carrying on the dialogue in a relaxed way
+- getting to know each other, which holds the group together
+- including people who missed the session, and newcomers
+- sorting out tension from the session
 
-#### **C. Choosing Manageable Readings**
-A group must find a **balance in reading length**:  
-- **Too little material** results in shallow discussions.
-- **Too much material** discourages preparation.  
+**In practice:** pick a place that can fit the whole group at one table, and change it now and then. Some groups switch twice a year.
 
-Study groups should carefully **monitor and adjust** reading assignments **based on members’ engagement levels**.
+**Example:** a recruiter wanted to attend the DPSG's meetings. They kept the sessions for study and invited him to join them afterwards instead. Members found him quite different to talk to socially.
 
-### **6. The Impact of a Well-Prepared Group**
-When all participants **come prepared**, the study group becomes:
-- **A rich intellectual environment** where deep learning takes place.
-- **A dynamic space for collaboration**, where participants challenge and refine each other’s thinking.
-- **A rewarding experience** that motivates members to keep coming back.
+*Source: Kerievsky, Knowledge Hydrant*
 
-A **Prepared Participant is not just an attendee—they are a contributor, a thinker, and a leader**.  
-By coming prepared, they **elevate the entire group’s learning experience**.
+# How does a team learn while it works?
 
-### **7. Conclusion: Be the Participant Who Strengthens the Group**
-A study group is **only as strong as its participants**.  
-To **maximize your impact**, commit to being a **Prepared Participant**:
-- **Read actively and take notes.**
-- **Think critically and form opinions.**
-- **Ask insightful questions.**
-- **Help keep the discussion focused and meaningful.**
+## Learning repository: write down what you learn
 
-By doing so, you **don’t just learn—you help create a learning culture** that benefits everyone.
+**The problem:** What one person or pair learns stays with them.
 
+**What to do:** Keep one simple place, such as a wiki, where the team records what it learns. If the tool is a burden, nobody will use it.
 
-## distinguished participant
+**Installing it isn't enough. Agree how you will use it:**
+- Jot learnings on index cards while you work.
+- When you integrate code, record the significant ones too.
+- Use the entries as topics for the next study group or retrospective.
 
+**What an entry can look like**
+- Technical: we moved XML handling out of the database layer, because it had taken on the wrong job.
+- People: tap on the line of code instead of criticizing your pair partner.
+- Process: we asked the coach for help, and the customer ended up suggesting a simpler design.
 
-A **Distinguished Participant** in a study group is someone who brings **deep expertise, insight, and intellectual rigor** into discussions, significantly enriching the learning experience for all members. Instead of merely lecturing, this participant **engages as an equal in the dialogue**, fostering an interactive and dynamic learning environment.
+**My open question:** in Confluence, how do we keep the team's knowledge organized and up to date?
 
-### **The Power of Dialogue Over Lectures**
-> **"It is rather amazing that the world has fallen into the trap of thinking that important people are supposed to lecture at large audiences, while less important people listen."**  
-> — *Knowledge Hydrant, Pattern Language for Study Groups*
+*Source: Kerievsky, Continuous Learning*
 
-One of the **core principles** behind the Distinguished Participant is **dialogue over monologue**. Traditional lectures often result in passive learning, where information moves from **the lecturer’s notes to the student’s notes without passing through the brain of either one**. By contrast, the Distinguished Participant **joins the conversation** and **helps uncover insights through discussion**.
+## Potent smells: make known problems visible
 
-A notable example occurred when a **celebrity expert** was invited to a study group incognito. At first, the person participated as a regular member, but as the discussion progressed, their exceptional knowledge became apparent. This **spontaneous learning experience** proved far more enriching than a typical keynote speech.
+**The problem:** Someone on the team may already know about a serious design problem, and nobody else does.
 
-### **Enriching Study Groups with Expertise**
-A Distinguished Participant:
-- **Energizes the group** by bringing unique insights and elevating the depth of discussion.
-- **Acts as a knowledge catalyst**, **guiding** but not dictating conversations.
-- **Encourages intellectual curiosity** and challenges superficial understanding.
-- **Fosters a culture of critical thinking** and **deep inquiry**.
+**What to do:** Write each serious ("potent") code smell on an index card and keep the stack where everyone sees it.
 
-Rather than leading from the front, this participant thrives in a setting where **questions and discussions flow freely**. **The best learning happens when participants contribute equally**.
+**Why it works:** once every programmer knows the worst smells, they notice them and look for chances to refactor them away.
 
-### **Optimizing Engagement with a Distinguished Participant**
-To maximize their impact:
-1. **Keep Sessions Interactive**: Ensure discussions allow for open-ended dialogue rather than a passive Q&A.
-2. **Schedule Multiple Sessions**: This helps maintain **continuity and depth** rather than having a one-time guest appearance.
-3. **Facilitate Smaller Groups**: Large groups tend to limit interaction; **intimate circles** lead to **more meaningful engagement**.
-4. **Encourage After-Session Engagement**: Taking the conversation **beyond the formal meeting** allows for **more organic and candid discussions**.
+**Example:** a team had bumpy iterations and growing code smells. It turned out one programmer had known about a serious design smell for months. Writing the smells on cards led directly to action.
 
-> **"Invite distinguished people to attend a study group and participate in dialogue. Such individuals will energize the group and help foster great dialogues."**  
-> — *Knowledge Hydrant, Pattern Language for Study Groups*
+**Two gaps to watch for**
+- People can't see the smell.
+- People see it but don't know the fix. One team generated HTML inside Java, and nobody knew the technology (XSLT) that could have simplified it.
 
-By embracing this **immersive approach**, study groups become **vibrant intellectual communities**, where **insights are exchanged, refined, and deepened through meaningful engagement**.
+Both are good [study group](#pool-of-insight) topics.
 
+*Source: Kerievsky, Continuous Learning*
 
-## **Subgroup Formation and Purpose**
-**"Study groups can reach a size where they are no longer effective. In addition, not everyone within a study group is at the same level of knowledge or interested in studying the same subjects."** 
+## Iteration retrospective: learn every iteration, not once per project
 
-A subgroup is a part of a study group created to allow individuals to **concentrate on specific readings, subjects, or study cycles**. This ensures that the core study group remains effective while catering to diverse learning needs.
+**The problem:** Planning meetings plan. They don't ask what you learned, so problems go unaddressed.
 
-### **When to Form Subgroups**
-Subgroups should be formed under the following circumstances:
-1. **Too Many Participants**  
-   - If a group exceeds **ten members**, discussions may become chaotic. People who are usually comfortable speaking may become shy, and **large group sizes hinder active participation**.
-   - **Solution:** Form impromptu subgroups to allow better engagement.
+**What to do:** Hold a retrospective at the end of every iteration.
 
-2. **Diverse Study Interests**  
-   - As groups **mature**, experienced members may want to explore advanced literature, whereas **newer members require foundational learning**.
-   - **Solution:** Create subgroups focusing on different levels of study to maintain engagement for all.
+**Ask**
+- What happened?
+- What worked well?
+- What did we learn?
+- What should we do differently next time?
+- What still puzzles us?
 
-3. **Niche Study Interests**  
-   - A single participant may want to study a **specific topic** that no one else is currently engaged in.
-   - **Solution:** Encourage them to form a subgroup, **publicize the subgroup’s agenda** using the group’s communication channels (e.g., **virtual space**) and allow others to join when interested.
+**Make it safe first.** People fear blame and looking foolish. Start from Norm Kerth's Prime Directive: everyone did their best with what they knew and had at the time.
 
-4. **To Attract New Members**  
-   - A mature study group might have difficulty integrating **new participants**, especially if the group is already discussing advanced topics.
-   - **Solution:** Establish entry-level subgroups to **bridge the gap between new and veteran members**, fostering inclusivity.
+**One way to run it**
+1. Put a long paper timeline on the wall, divided into weeks.
+2. Everyone marks the key events.
+3. Look through the timeline for stories and goals.
+4. Turn the lessons into concrete changes. This is the most important step.
 
-### **How to Organize Subgroups**
-Each subgroup should have:
-- **A Clear Agenda**: Helps guide discussions and keep meetings structured.
-- **A Motivated Moderator**: Ensures the subgroup remains focused and productive.
-- **A Defined Meeting Structure**: Meetings can be scheduled concurrently (if space allows) or at separate times.
-- **Space Considerations**: If subgroups meet at the same time, they should be in **separate discussion areas** (e.g., different tables in a café or different rooms in a library).
-- **Social Integration**: Subgroups should **reconnect** with the larger study group for networking and social bonding (e.g., group outings or discussion sessions AFTERHOURS).
+**Check you are solving the right problem.** A practice that seems not to work may just be done badly.
 
-### **Implementation Example**
-A study group called **DPSG (Design Patterns Study Group)** successfully implemented subgroups by:
-- Publicizing the **new subgroup on their website**.
-- Creating **structured study cycles** for different levels of participants.
-- Allowing new members to join **cyclical subgroup sessions**, ensuring that foundational knowledge was accessible at regular intervals.
+**Facilitator:** Kerth recommends an outsider.
 
-### **Key Takeaways**
-1. **Subgroups maintain engagement** by allowing members to focus on topics relevant to their level of expertise and interest.
-2. **Moderators play a critical role** in facilitating discussions and ensuring that each subgroup remains productive.
-3. **Publicizing and organizing subgroup meetings effectively** ensures their success, particularly in attracting new members.
-4. **Balancing separate study paths with group cohesion** is essential. Social activities can help prevent fragmentation.
+**Time:** Kerth would give the first one, for a three-week iteration, two and a half days. With practice it drops to about half a day. If even that is too much, use [micro-retros](#micro-retro-improve-in-one-to-five-minutes).
 
-By implementing these best practices, study groups can **remain effective, inclusive, and engaging** over time.
+*Source: Kerievsky, Continuous Learning*
 
+## Micro-retro: improve in one to five minutes
 
-## Distributed Diary 
+**The problem:** Many teams find retrospectives too big, long and formal, so they hold them too rarely.
 
-The **Distributed Diary** approach ensures that study group discussions are captured comprehensively by distributing the task of recording important ideas among all participants. Here’s how it works:
+**What to do:** Make learning tiny and frequent. Stop briefly at the end of every day, half-day, hour or even half-hour.
 
-### **The Process of Distributed Diary**
-1. **Communal Card Writing**  
-   - At the beginning of a study session, each participant receives small index cards.
-   - Each person writes **2-3 sentences** summarizing what they believe are the most important insights or questions raised during the session.
+**How it works**
+1. Work for 25 minutes (one Pomodoro).
+2. Spend one to five minutes on what you noticed.
+3. Pick one small improvement in **Tools, Interactions, Environment or Process**.
+4. Go straight back to work. No planning, no extra activities.
 
-2. **Card Compiler**  
-   - One person volunteers to be the **Card Compiler** for the session.
-   - This individual also writes 2-3 sentences and collects all the index cards at the end of the session.
+**Why it works:** improvement is a habit, and small gains compound.
 
-3. **Diary Composition**  
-   - Within a day or two, the Card Compiler **compiles all contributions** into a single diary entry that represents the collective reflections of the group.
+**Big retrospectives still help** at the end of a project, but frequent small ones add up to more.
 
-### **Why This Method Works**
-- **Captures diverse perspectives**: Instead of relying on one note-taker who might miss key points, everyone contributes, ensuring a broader capture of ideas.
-- **Enhances learning**: The act of summarizing key takeaways helps reinforce learning for participants.
-- **Provides a resource for absent members**: Those who missed the session can access the diary to stay updated.
-- **Builds a communal knowledge base**: These diary entries can be stored in a **Virtual Space** where they remain accessible to both current and future participants.
+**Goes with:** [working agreements](#working-agreements-turn-insights-into-visible-rules)
 
-### **Additional Considerations**
-- If the group follows the **Opening Question** format, this initial query should also be recorded in the diary.
-- **After-hours Discussions**: Sometimes important insights emerge after the official session, during informal discussions. Keep extra index cards handy for capturing these ideas.
+*Source: Larsen, Awesome Team Learning*
 
-By implementing a **Distributed Diary**, study groups create a **rich, shared repository** of knowledge that strengthens engagement, reflection, and long-term retention.
+## Working agreements: turn insights into visible rules
 
+**The problem:** Teams have good insights and then forget them.
 
-## **Study Cycle: Establish a Rhythm of Study, Discussion, and Review to Reinforce Learning**  
+**What to do:** Turn each improvement into a working agreement, and keep it where everyone can see it while they work.
 
-A **study cycle** is a structured approach to **progressively building knowledge**, ensuring both new and veteran members of a study group can engage at the right level and reinforce their learning effectively. 
+**In practice**
+- Keep about five to seven active agreements.
+- Review them regularly.
+- When one has become a habit, move it to a separate history. That frees a slot for the next one.
 
-### **Why Study Cycles Are Essential**
-> **"Veteran members of a mature group tend to study advanced pieces of literature. This can be a problem for new or prospective members, who need to study earlier, foundational works before they may contribute meaningfully in dialogues on advanced topics."**
+**Think of them as** the rules of a game that the team keeps improving.
 
-- **Study cycles address knowledge gaps** by allowing newer members to start at the **appropriate level** while advanced members continue progressing.
-- Without structured cycles, **newcomers may feel lost**, and discussions may become **disjointed and ineffective**.
-- A well-designed **study cycle** allows **continuous participation**, preventing long breaks from hindering engagement.
+**For instance:** "We swap the keyboard every four minutes."
 
-### **Structure of a Study Cycle**
-1. **Thematic Focus**
-   - A study cycle should be **organized around a specific theme** or **body of knowledge**.
-   - Example: A philosophy study group may create a cycle on **Greek philosophy**, beginning with **Plato** and **Aristotle** before advancing to **modern interpretations**.
+*Source: Larsen, Awesome Team Learning*
 
-2. **Sequential Learning**
-   - **"Newer members need to study literature in the same chronological order as veteran members."**
-   - Ensures that foundational concepts are understood **before tackling more advanced materials**.
-   - Example: In a coding study group, **HTML basics** should be covered before **JavaScript frameworks**.
+## Design collaboration like a good game
 
-3. **Repetition and Reinforcement**
-   - Study cycles allow **review and iteration**, ensuring that key ideas are not **forgotten over time**.
-   - Participants can repeat a **study cycle** if they need **deeper comprehension** or **missed previous discussions**.
+**The idea:** Good games and good collaboration share the same design. If teamwork feels heavy, borrow from games.
 
-### **How Study Cycles Are Implemented**
-> **"Good study cycles take time and care to create. The trick is to choose readings that fit together nicely and to formulate and record good opening questions for each reading."**
+**What to borrow**
+- **A clear space,** marked with tape or chalk, like the lanes on a kanban board.
+- **Cards or tokens that show the state** and are easy to change, like index cards on a wall.
+- **Turn-taking,** like the driver and navigator roles in mob programming.
+- **Colorful, engaging materials.**
 
-1. **Assign Readings and Questions**
-   - Each cycle should have a **planned reading list**.
-   - **Critical thinking questions** should be prepared in advance to **facilitate discussion**.
+**Try:** the Mob Programming Role Playing Game, or a retrospective activity from Retromat.
 
-2. **Subgroups for Study Cycles**
-   - **Subgroups** (smaller discussion groups) can help tackle different **cycles simultaneously**.
-   - Example: One group focuses on **beginner-level material**, while another advances to **expert discussions**.
+**Aim for flow, not obligation.** Stop praising "working hard" and "being a team player", and build an experience people enjoy together.
 
-3. **Set Timelines**
-   - Define a **clear start and end date** for each study cycle.
-   - Example: A **23-week book study cycle** where **new groups form every six months**.
+*Source: Larsen, Awesome Team Learning*
 
-4. **Document Key Learnings**
-   - Encourage participants to **keep notes** or maintain a **shared study diary**.
-   - Helps **future groups** build upon previous discussions.
+## The coach learns first
 
-### **Example of a Study Cycle in Action**
-#### **The Design Patterns Study Group (DPSG) Approach**
-- DPSG structured a **23-session study cycle** on a **classic book**.
-- **Breaks of 2-3 weeks** between cycles allowed **new members** to join.
-- This ensured **consistent learning opportunities** for both new and senior participants.
+**The idea:** If the coach doesn't value learning, the team won't either.
 
-> **"After that, there is a 2-3 week break, and then new members may join the subgroup, and begin the study cycle."**
+**What a coach does**
+- Gets the best coaching and mentoring available.
+- Makes sure learning happens regularly.
+- Has the courage not to cancel the study group before a release.
+- Keeps learning about customers, team conflicts, new technology and methods.
+- Stays close to the work. One coach, Rob Mee, spent about half his time programming to learn the system his team was building.
 
-This system ensured that **new members could seamlessly integrate** without disrupting ongoing discussions.
+*Source: Kerievsky, Continuous Learning*
 
-### **Benefits of Study Cycles**
-✔ **Ensures structured, sequential learning**  
-✔ **Encourages ongoing engagement for new and veteran members**  
-✔ **Facilitates better retention through repetition**  
-✔ **Allows multiple levels of study within the same group**  
-✔ **Improves accessibility for members who join later**  
+# How do we write code together?
 
+## Ensemble working: one task, one computer, the whole team
 
-**"Opening Question: Start Each Session with a Thought-Provoking Question to Stimulate Discussion"**  
+**The idea:** The whole team works on one thing at one computer. It is also called mob programming. Everyone owns the result.
 
-### **The Power of the Opening Question**  
-The tradition of using an **opening question** to start a discussion has deep historical roots, seen in **the Socratic method, Oxford University tutorials, and the St. John’s College seminar model**. An effective opening question sets the tone for a dialogue, challenging participants to think deeply and explore the underlying ideas of a topic.  
+**The roles**
+- **Typist:** operates the computer, but doesn't decide what to write. Asks when something is unclear.
+- **Navigator:** speaks for the group, and says in words what to do next.
+- **Everyone else:** supports both, and picks the right moment to speak.
+- **Facilitator:** keeps to the agreements and makes sure roles rotate.
+- **When needed:** a **researcher** looks things up on another machine, and an **archivist** writes down decisions and the current goal.
 
-As stated in *Knowledge Hydrant: A Pattern Language for Study Groups*, the **opening question is essential for engaging participants at an intellectual level**, ensuring that discussions start with purpose and direction.  
+**Rotate often,** with a timer. Many groups have the navigator become the typist, so that someone else has to lead.
 
-A powerful example comes from a St. John’s College student, who initially dismissed **Homer’s Iliad** as “just a war novel.” However, the **opening question** asked by the professor, which centered on the **theme of fate vs. free will**, completely transformed his perspective. By examining **a shepherd watching the war from a distance**, he was able to recognize deeper philosophical themes and **realized that he had only scratched the surface of the text**.  
+**Why it works**
+- Ideas are spoken before they are typed, so everyone hears the reason and sees the code.
+- When one person knows how to do something, soon everyone does.
+- Newcomers contribute much sooner.
 
-### **Why Use an Opening Question?**  
+**Discussions:** pause the roles, use a whiteboard, then get back to code soon.
 
-A well-crafted **opening question** serves multiple purposes:  
-1. **Unites the group intellectually** – It establishes a shared focus for the discussion.  
-2. **Challenges assumptions** – Encourages participants to **reconsider their initial understanding** of a text or concept.  
-3. **Encourages deeper analysis** – Guides individuals to explore complexities and contradictions.  
-4. **Prepares participants for an active dialogue** – Rather than passively receiving information, they are engaged from the beginning.  
+*Source: Bache, Technical Agile Coaching*
 
-**"A dialogue is set in motion by an opening question. When the question is good—when it reveals subtle meanings, inherent contradictions, or far-reaching consequences—people within a group can become aware of what they don't understand, thereby paving the way for learning."**  
+## Ensemble ground rules
 
-### **Characteristics of a Great Opening Question**  
+- **Treat everyone with kindness, consideration and respect.**
+- **Respect the old code.** You don't know what its author had to work with. If people laugh at it, everyone worries that theirs is next.
+- **Say "yes, and".** Build on what the last navigator did. Refactor, don't rewrite.
+- **The typist listens.** Typing your own idea takes away everyone else's chance to learn.
+- **Hear the quiet people.** Say "I think she has a good idea we should listen to."
+- **If someone drifts to their phone,** rotate faster or give them something to look up. Don't scold.
+- **If tempers rise,** take fifteen minutes, and start again with those who are calm.
+- **If someone is insulting,** say "we don't do that here", politely and firmly.
 
-Mortimer Adler, the renowned educator and editor of *Great Books of the Western World*, emphasized that opening questions must be designed to **provoke deeper thought rather than elicit simple answers**:  
-- **"They should be questions that raise issues; questions that raise further questions when first answers are given to them; questions that can seldom be answered simply by Yes or No; hypothetical questions that present suppositions the implications or consequences of which are to be examined."**  
+**Goes with:** [safe place](#safe-place)
 
-A great **opening question** should:  
-✅ **Raise fundamental issues** – e.g., *What does it mean to be truly free?*  
-✅ **Encourage multiple perspectives** – e.g., *Is justice always fair?*  
-✅ **Be open-ended and thought-provoking** – e.g., *How do societies determine what is morally acceptable?*  
-✅ **Connect to real-world applications** – e.g., *How does Plato’s “Allegory of the Cave” apply to modern media and misinformation?*  
+*Source: Bache, who credits Woody Zuill for several of these*
 
-### **Who Should Ask the Opening Question?**  
+## Navigate with intention, location, details
 
-The person who asks the **opening question** plays a vital role in shaping the discussion. Ideally, this individual should:  
-- Have experience with the topic or text.  
-- Be skilled at formulating compelling questions.  
-- Be ready to **rephrase or clarify** if needed.  
-- Be prepared to **moderate the conversation and steer it back on track if it strays too far**.  
+**The problem:** Navigators either stay too vague or dictate every character.
 
-Since formulating an **opening question** is an important intellectual exercise, *all members of a study group should be encouraged to take turns in this role*.  
+**What to do:** Go down one level at a time, and only if the typist needs it.
+1. **Intention:** what you want to achieve. "Let's handle duplicate customers."
+2. **Location:** where on the screen. "In the test file, after the last test."
+3. **Details:** the exact code. This is the last resort.
 
-### **How to Implement an Opening Question in a Study Group**  
+**Two habits that help**
+- **Use it before you write it.** Add the call first, then create the function. The next navigator can see what it is for, and the compiler error shows the next step.
+- **List the scenarios first.** Take five to fifteen minutes to turn the story into examples on a whiteboard. They become your tests, and give direction when the group is lost.
 
-1. **Preparation Before the Meeting**  
-   - Identify a central theme or key idea in the reading.  
-   - Formulate a **question that highlights a conflict, paradox, or fundamental issue**.  
-   - Refine the question to make it more **succinct, engaging, and challenging**.  
+*Source: Bache, Technical Agile Coaching*
 
-2. **Asking the Opening Question**  
-   - Read the question **clearly and deliberately** at the beginning of the discussion.  
-   - If necessary, provide context or an example to help clarify the question.  
-   - Encourage **initial reactions and interpretations** from participants.  
+## What to say when an ensemble gets stuck
 
-3. **Facilitating the Discussion**  
-   - If the conversation drifts too far from the **core issue**, gently steer it back.  
-   - **Encourage diverse perspectives** – ask follow-up questions like:  
-     - *How does this compare to another philosopher’s view?*  
-     - *Can you think of a real-world example?*  
-   - If responses are superficial, **probe deeper**:  
-     - *Why do you think that?*  
-     - *What assumptions are we making here?*  
+- **The navigator has gone quiet:** "What should we do now?" If they are lost, ask which step of the cycle you are in.
+- **They still don't know:** "Team, can you help your navigator?" Let someone else navigate for a few minutes, then hand it back.
+- **People are arguing about options:** "Can we try both?" In one team, measuring a build at 35 and 32 seconds ended the debate.
+- **Someone starts with code, not a test:** "What do you want to achieve? Can you write a failing test for it?"
+- **There has been no feedback for a while:** "Can we get it compiling first?"
+- **A step is finished:** "Is it a good time to commit?"
+- **The typist is slow:** "Is there a shortcut for that?" Undo it, and do it again with the shortcut.
+- **Only one person understands it:** don't let them type. Have them navigate, so they must explain.
+- **Nobody understands it:** call someone who does, and invite them for half an hour.
 
-### **Examples of Strong Opening Questions**  
+*Source: Bache, Technical Agile Coaching*
 
-#### **For Literature Discussions:**  
-📖 *Shakespeare’s Hamlet:*  
-- **Is Hamlet’s hesitation to act a sign of wisdom or weakness?**  
+## Coach with the lightest help that works
 
-📖 *1984 by George Orwell:*  
-- **Is control over language the most effective way to control society?**  
+**The idea:** The coach's goal is to stop being needed.
 
-📖 *The Great Gatsby:*  
-- **Does Gatsby truly love Daisy, or does he love the idea of her?**  
+**From lightest to heaviest**
+- **Observe:** when it is going well, say nothing. Notice who isn't being heard.
+- **Coach:** ask a question that helps them find the answer. It only works if they already have the skill.
+- **Mentor:** lead them through it, then hand back quickly.
+- **Teach:** explain a technique at the moment they need it, and use it straight away.
 
-#### **For Philosophy Discussions:**  
-⚖️ *Plato’s Republic:*  
-- **Is justice defined by those in power, or does it exist independently?**  
+**Or facilitate:** when you have no strong opinion, run a fair process. For example, give two designs the same amount of time, then compare them.
 
-⚖️ *Descartes’ Meditations:*  
-- **Can we ever be certain of anything?**  
+**Test yourself:** leave the room for a few minutes. How are they doing when you come back?
 
-⚖️ *Nietzsche’s Beyond Good and Evil:*  
-- **Does morality limit human potential?**  
+**Goes with:** [the coach learns first](#the-coach-learns-first)
 
-#### **For Science & Ethics Discussions:**  
-🧬 *AI and Ethics:*  
-- **Should artificial intelligence have rights?**  
+*Source: Bache, Technical Agile Coaching*
 
-🧬 *Medical Ethics:*  
-- **Is it ethical to edit human DNA to prevent diseases?**  
+## Session retrospective: fifteen minutes to notice what happened
 
-🧬 *Environmental Science:*  
-- **Do we have a moral responsibility to future generations when it comes to climate change?**  
+**The problem:** People do something well together, then go back to their desks and work as before, because they never noticed it.
 
-### **Conclusion: The Opening Question as a Catalyst for Deep Learning**  
+**What to do:** Stop 15–25 minutes before the end of a two-hour session, just after a commit.
 
-**A well-crafted opening question has the power to ignite meaningful discussion, challenge preconceptions, and create an engaging learning experience.** As the first spark of a dialogue, it sets the tone for critical thinking and intellectual discovery.  
+**Ways to run it**
+- **Observations:** everyone writes one per note. Read them out and group them. Be careful about disagreeing, or people stop writing.
+- **Liked, learned, lacked:** use the three words as prompts.
+- **Turn up the good:** stand in a circle, and each person names one good thing. Do more of what works.
 
-By incorporating **intentional, well-structured opening questions**, study groups can **enhance comprehension, create richer discussions, and ensure that every session begins with purpose and curiosity**.
+**Don't stop when things go well.** Noticing is a skill, and it fades without practice.
 
+**Goes with:** [micro-retro](#micro-retro-improve-in-one-to-five-minutes), [iteration retrospective](#iteration-retrospective-learn-every-iteration-not-once-per-project)
 
-## **"Agenda: Set Clear Objectives and a Schedule for Each Meeting"**  
+*Source: Bache, Technical Agile Coaching*
 
-### **The Importance of an Agenda**  
+## Remote ensembles
 
-**“Without an agenda, a group will feel lost: members will not be able to order their schedules, and people will not have enough time to properly prepare for meetings.”**  
+- **See faces** as well as the code. A tablet beside your screen works well.
+- **Make it clear who is navigating.** Raise a hand to speak, because people talk over each other more online.
+- **Take a break at least every hour.**
+- **Change typist quickly:** commit work in progress to a shared branch, push, and the next person pulls. Tidy the commits later.
+- **If switching is slow,** change typist less often, but keep rotating the navigator.
+- **The typist must have no lag.** A delay for the others is easier to live with.
 
-An agenda is the **roadmap** for a study group, ensuring that meetings are structured, focused, and effective. Without a clear agenda, discussions may **wander aimlessly**, members may feel **unprepared**, and learning may be **inconsistent or superficial**.  
+*Source: Bache, Technical Agile Coaching*
 
-In *Knowledge Hydrant: A Pattern Language for Study Groups*, it is emphasized that a **well-crafted agenda provides a structured path for members to engage deeply with the material, prepare in advance, and make the most of their time together**.  
+# How do I teach a skill to a group?
 
-### **Key Benefits of an Agenda**  
+## Learning goals: decide what people will be able to do
 
-1. **Establishes Clear Objectives**  
-   - An agenda **defines what will be covered** in each meeting.  
-   - Ensures that the group **stays on track and covers essential material** rather than getting lost in tangents.  
+**The idea:** Judge a session by whether people can use it back at their desks. If you can't see it, it isn't a goal.
 
-2. **Encourages Preparation**  
-   - Members know **what to read or review before each session**.  
-   - Reduces time spent catching up and **allows for richer discussions**.  
+**Before you plan**
+- Find out who is coming, and what their production code and tests look like.
+- Ask what they want to learn and what they are struggling with.
 
-3. **Allows for Better Time Management**  
-   - Helps prevent **overly long discussions on minor points**.  
-   - Ensures that all topics get the attention they deserve.  
+**The formula:** action word + skill or information.
+- Avoid **know**, **understand** and **learn**, because nobody can see them.
+- "Understand the replacement procedure" becomes "perform the replacement procedure".
+- Describe what the learner does, not what you will teach.
 
-4. **Enhances Engagement**  
-   - Members **come prepared with questions and insights**, making the session more interactive.  
-   - Reduces **passive participation**, where only a few people drive the conversation.  
+**Pick the verb with Bloom's taxonomy:** remember, understand, apply, analyze, evaluate, create. Start with the first three, and move to the others once those are in place.
 
-5. **Supports Long-Term Learning Goals**  
-   - Ensures that the group **progresses logically** through a subject.  
-   - Allows for **long-term planning and continuity** across multiple sessions.  
+**Example (approval testing)**
+- Describe some characteristics of approval testing: *remember*
+- Compare it with assertion-based testing: *understand*
+- Use the framework to write test cases: *apply*
 
-### **Best Practices for Creating an Effective Agenda**  
+**Use the goals in the session.** Post them, have people pick the ones that matter most to them, and check them again at the end.
 
-1. **Plan for a Multi-Week Schedule**  
-   - Instead of planning week-to-week, **set an agenda for at least 3-6 weeks in advance**.  
-   - Example of a well-planned multi-week agenda from *Knowledge Hydrant*:  
-     - **Week 1** – Understanding Aristotle’s Ethics  
-     - **Week 2** – Aristotle’s Critique of Plato  
-     - **Week 3** – Stoic and Epicurean Responses to Aristotle  
-     - **Week 4** – Modern Ethical Theories in Comparison  
-   - This allows members to **see the bigger picture** and plan accordingly.  
+*Source: Bache; Bowman*
 
-2. **Balance Structure with Flexibility**  
-   - While an agenda **should be followed**, allow for **adjustments**.  
-   - If a guest speaker becomes available, **adapt the schedule** to accommodate their visit.  
-   - If members struggle with a difficult text, **extend the discussion** over two sessions instead of rushing through it.  
+## Teach only what they need to know
 
-3. **Include a Mix of Discussion and Review**  
-   - Start with a **brief review of the previous session** to reinforce key concepts.  
-   - Dedicate time for **deep dives into the current topic**, ensuring all members engage.  
-   - Reserve a final **wrap-up period** for summarizing insights and setting up the next meeting.  
+**The idea:** Cutting content is part of the job. Separate **need-to-know** from **nice-to-know**.
 
-4. **Use an Online Platform for Accessibility**  
-   - Make the agenda easily accessible via a **shared online document, group chat, or study group website**.  
-   - Include links to readings, discussion questions, and supplementary materials.  
+**Ask yourself**
+- What must they know to do this?
+- If I lost half the time, what would I leave out?
+- If I had ten minutes, what would I say?
 
-5. **Rotate Leadership and Topic Selection**  
-   - To keep engagement high, **allow different members to take turns leading discussions**.  
-   - Members may also contribute to topic selection, making the group more **inclusive and democratic**.  
+**Put the rest** in a handout, or keep it for spare time.
 
-### **Case Study: A Successful Agenda in Action**  
+**Example:** to lock up a building, guards need the keys, codes and order of doors. Phone numbers for support services are nice to know.
 
-One study group, as documented in *Knowledge Hydrant*, followed an **organized agenda for a study of design patterns**. Their schedule was meticulously planned:  
+**Then teach in short pieces.** About ten minutes, twenty at most, with a [short review](#short-reviews-during-a-talk) after each that involves everyone.
 
-- **September 21** – *Understanding and Using Value Models*  
-- **September 28** – *Reactor: An Object Behavioral Pattern*  
-- **October 5** – *Proposal-Based Architecture*  
-- **October 12** – *Tree with History: A Pattern for Dealing with Transaction Structures*  
-- **October 19** – *Transactions and Accounts*  
-- **October 26** – *Inventory and Accounting, Part I*  
-- **November 2** – *Inventory and Accounting, Part II*.  
+*Source: Bowman, Training from the Back of the Room*
 
-By following this structured approach:  
-✅ **Members knew what to expect** each week.  
-✅ **They could prepare in advance**, leading to deeper discussions.  
-✅ **The study group maintained momentum**, avoiding disorganization.  
+## The 4 Cs: shape a session so it sticks
 
-### **How to Implement a Study Group Agenda**  
+**The idea:** Everyone arrives with a different background. New learning sticks when it connects to what they already know.
 
-#### **Step 1: Define the Group’s Study Goals**  
-- Are you focusing on **a single book, a series of related texts, or a broad subject area**?  
-- Example: A philosophy group may choose to study **existentialism** over 10 weeks, moving from **Kierkegaard to Sartre**.  
+1. **Connect:** get people into the topic, and talking to each other.
+2. **Concept:** introduce the new idea or skill.
+3. **Concrete:** practice it hands-on.
+4. **Conclusions:** let people sum up what they learned in their own words.
 
-#### **Step 2: Break the Material into Sessions**  
-- Assign **manageable readings** for each session.  
-- Ensure the workload is **reasonable** to maintain engagement.  
-- **Example for a political theory group:**  
-  - Week 1: *Plato’s Republic* (Justice and the Ideal State)  
-  - Week 2: *Aristotle’s Politics* (Critique of Plato and the Role of Citizens)  
-  - Week 3: *Machiavelli’s The Prince* (Realpolitik and Power)  
-  - Week 4: *Hobbes’ Leviathan* (The Social Contract and Sovereignty)  
+**Design a session in ten minutes,** with cards and one sheet of paper for each C
+1. Write one goal you could observe.
+2. Add the need-to-know concepts, and how people will work with them.
+3. Add the practice.
+4. Go back and add the opening, then the closing.
+5. Move the cards around until each step leads to the next.
+6. Ask what you could hand over to the learners.
 
-#### **Step 3: Assign Roles for Each Meeting**  
-- **Moderator:** Keeps the discussion focused.  
-- **Opening Question Asker:** Poses a deep, thought-provoking question.  
-- **Note-Taker:** Records key insights for future reference.  
+**Design in any order, but deliver in order.** You can go back and forth between Concept and Concrete.
 
-#### **Step 4: Create a Shared Document for the Agenda**  
-- Use Google Docs, Notion, or another collaboration tool.  
-- Make sure all members can **access, edit, and comment** on the agenda.  
+**See it in use:** [sample learning hour](#sample-learning-hour-tdd-in-55-minutes)
 
-#### **Step 5: Allow for Agenda Revisions as Needed**  
-- Be flexible and **adjust when needed**, based on group feedback.  
-- If members **struggle with a topic**, extend the discussion.  
-- If a **guest speaker becomes available**, shift priorities.  
+*Source: Bowman, Training from the Back of the Room; Bache*
 
-### **Final Takeaways**  
+## Open with a connection, not an agenda
 
-✅ **An agenda keeps study groups organized, productive, and focused.**  
-✅ **It provides a roadmap for both short-term and long-term learning goals.**  
-✅ **Regularly updated agendas keep members engaged and allow for smooth discussions.**  
-✅ **A flexible yet structured approach ensures maximum learning efficiency.**  
+**The problem:** Most sessions open with introductions, objectives read aloud and where the bathrooms are. People remember beginnings and endings best, so this wastes the best minutes.
 
-By implementing these best practices, **study groups can transform from informal discussions into powerful learning experiences**, ensuring that each meeting **builds upon the last** and that members **remain engaged and prepared**.
+**What to do:** Start with an activity that connects people to
+- **each other,** so it feels safe to ask and make mistakes
+- **the topic,** through what they already know
+- **their own goals,** and what they want to take away
+- **the session's goals,** by ranking or discussing them
 
+**Do the housekeeping second.**
 
-## **Afterhours: Encouraging Informal Social Interactions After Meetings**  
+**It isn't an icebreaker.** Icebreakers rarely have anything to do with the topic. To convert one, change the content: play "two truths and a lie" with statements about the topic.
 
-**Why Afterhours Social Time is Important**  
-After formal meetings or study sessions, **informal social interactions** can significantly enhance group cohesion, learning, and engagement. As outlined in *Knowledge Hydrant: A Pattern Language for Study Groups*, post-meeting socialization allows participants to:  
+**Pick one:** [warm-ups](#warm-ups-one-or-two-weeks-before), [fast openers](#fast-openers-the-first-minute-or-two), [longer openers](#longer-openers-five-to-ten-minutes)
 
-- **Continue lively dialogues** – Discussions that started in the formal meeting often flow naturally into a more relaxed setting, allowing deeper exploration of ideas.  
-- **Get to know each other better** – Personal connections are strengthened through casual interactions, building trust among members.  
-- **Blow off steam and exchange ideas** – A more relaxed atmosphere enables individuals to **speak more openly**, brainstorm solutions, and discuss broader perspectives.  
-- **Discover new opportunities** – Unstructured time can lead to networking and collaboration opportunities that may not arise during the structured meeting.  
+*Source: Bowman, Training from the Back of the Room*
 
-### **Key Elements for Successful Afterhours Sessions**  
+## Close with the learners talking
 
-1. **Choose a Convenient and Comfortable Location**  
-   - Moving to a different location after the meeting **helps refresh the energy** of the group. A nearby **café, pub, or casual restaurant** is ideal.  
-   - Ensure the venue is **within walking distance** for ease of access and to encourage more participation.  
-   - The space should be **flexible enough** to accommodate varying group sizes, so participants don’t get split up.  
+**The idea:** The last five minutes belong to the learners. Do the forms, tidying up and thanks before that.
 
-2. **Incorporate Food and Drinks**  
-   - As Christopher Alexander’s *A Pattern Language* suggests, “without communal eating, no human group can hold together.”  
-   - The act of **sharing a meal or drink** reinforces friendships and fosters a sense of community.  
+**A good closing has four parts**
+- **Summarize:** they say what they learned, not you.
+- **Evaluate:** they judge their own learning, not only your session.
+- **Plan:** they say aloud how they will use it. People keep public promises more often.
+- **Celebrate:** they thank each other, and leave with energy.
 
-3. **Encourage Participation Beyond Regular Attendees**  
-   - Some members who **missed the main meeting** may still be available for afterhours discussions. This ensures they stay engaged with the group.  
-   - The relaxed environment makes it easier for **newcomers or guests** to integrate into the community.  
+**Follow up:** check in after two weeks, and look at real work. What people say they will do isn't proof that they can.
 
-4. **Balance Fun with Purpose**  
-   - While afterhours events should be enjoyable, **keeping discussions related to group interests** can sustain engagement and reinforce key takeaways from the meeting.  
-   - Some groups may choose to have **light agenda items** for discussion, while others leave the conversation open-ended.  
+**Pick one:** [summaries](#summaries-led-by-the-learners), [self-evaluations](#ways-to-evaluate-your-own-learning), [celebrations](#celebrations-to-end-on)
 
-5. **Create a Tradition**  
-   - If the group meets regularly, setting a **customary afterhours spot or activity** (e.g., dinner at the same restaurant, monthly social outings) can make participation more automatic and expected.  
-   - Some groups may rotate locations twice a year for variety.  
+*Source: Bowman, Training from the Back of the Room (looking at real work is added)*
 
-6. **Utilize Afterhours for Conflict Resolution**  
-   - If tensions or disagreements arise during the meeting, discussing them in a **low-pressure, informal setting** can help resolve misunderstandings.  
-   - This approach helps in **maintaining a safe and respectful learning environment**.  
+## Six brain rules for holding attention
 
-### **Case Study: A Study Group's Afterhours Success**  
-One example from *Knowledge Hydrant* describes how a study group successfully used afterhours sessions to enhance collaboration:  
+- **Moving beats sitting.** Get people up every 10–15 minutes. Change seats when the typist changes, put notes on a wall, or review printed code around the room. Online, take breaks away from the desk.
+- **Talking beats listening.** Explaining something helps you remember it, and shows how well you understand it. Have pairs discuss.
+- **Images beat words.** A picture with a story and some emotion is easier to recall. Demonstrate a technique instead of showing finished code.
+- **Writing beats reading.** Your mind wanders less, but only if you do the writing. Use handouts, quizzes and sticky notes, and draw boxes and lines.
+- **Shorter beats longer.** Attention drifts after about 10 minutes of lecture. Talk for 10–20 minutes at most, then switch activity for a minute or two.
+- **Different beats same.** The brain ignores routine. Try a game, or change the requirement in the middle of the exercise.
 
-- A **recruiter** who wanted to attend formal meetings was instead invited to join the group for afterhours gatherings.  
-- This arrangement **maintained the integrity of the study sessions** while allowing members to network and discuss career opportunities in a social setting.  
-- Members found that engaging in such casual discussions **transformed their perception of professional networking**, making it feel more **natural and enjoyable**.  
+**A caution:** these are good habits, but the brain science behind them is simplified. The ten-minute figure is a rule of thumb.
 
-### **Conclusion: Make Afterhours a Key Part of Your Group Culture**  
-Encouraging informal social interactions after meetings **deepens relationships**, **reinforces learning**, and **creates a more connected, engaged community**. By selecting the right environment, incorporating shared meals, and making it a routine, groups can **enhance their cohesion and long-term success**.
+*Source: Bowman, Using Brain Science to Make Training Stick, as summarized by Bache*
 
+## Real practice: everyone does it
 
-## "Sequential Study: Structure Learning in a Logical Sequence to Build a Progressive Understanding of the Material"**  
+**The problem:** Much of what gets called practice is watching.
 
-### **Why Sequential Study Matters**  
+**It isn't practice when**
+- people watch the trainer or a video
+- one person plays the game while the team looks on
+- people only take a written test
+- you finish with "any questions?"
 
-**“Because authors refute each other, extend each other’s ideas, and subtly reference each other, readers can easily miss or misunderstand important connections when literature is not studied in chronological order.”**  
+**Good practice has three things**
+- **Everyone takes part,** several times.
+- **People depend on each other,** and help more than they compete.
+- **Each person is accountable:** they know what they must be able to do.
 
-When studying any body of knowledge, whether philosophy, science, history, or literature, **the sequence in which materials are studied significantly affects comprehension**. Ideas build upon each other, and without understanding foundational concepts, later works can appear confusing or impenetrable.  
+**Allow mistakes.** Practice means getting closer each time. Nobody does it right just because they saw it once.
 
-For example, a student studying political philosophy who starts with *The Federalist Papers* without first reading **The Articles of Confederation, The U.S. Constitution, Montesquieu’s *The Spirit of the Laws*, Rousseau’s *The Social Contract*, or John Locke’s *Of Civil Government*** would struggle to grasp the nuances of the arguments being made. This is because these works are **intellectually interwoven**, with later authors responding to or critiquing earlier ideas.  
+**Turn weak practice into good practice:** after a video, pair up and coach each other through the steps. Instead of asking for questions, have tables write test questions and swap them.
 
-**Sequential study** prevents intellectual gaps by ensuring that learners follow the **logical evolution of ideas**, making each new concept easier to grasp.  
+*Source: Bowman, Training from the Back of the Room*
 
-### **The Benefits of Sequential Study**  
+## Deliberate practice: train one component at a time
 
-1. **Enhances Comprehension and Retention**  
-   - Learning in a structured sequence allows students to understand how ideas evolve over time.  
-   - **Example:** Without first studying **Plato’s dialogues**, it is difficult to fully appreciate **Aristotle’s critique of Plato** in *Nicomachean Ethics*.  
+**The idea:** A skill is made of smaller skills. If one of them is weak, the whole thing struggles, so practice it on its own, then put it back.
 
-2. **Clarifies Interconnected Ideas**  
-   - Many academic fields are built on **historical discourse**, where each generation builds upon, refines, or challenges past theories.  
-   - **Example:** Studying **Newton’s *Principia Mathematica*** before **Einstein’s theories** helps contextualize the revolutionary shift in physics.  
+**Example (TDD) needs you to**
+- pick the next test case that improves the solution a little
+- design that test and see it fail
+- write a solution that is testable
+- refactor to improve the design
 
-3. **Avoids Misinterpretation**  
-   - Without context, readers may **misconstrue arguments** or **fail to recognize references** to earlier works.  
-   - **Example:** Many modern authors critique or parody older works—without knowledge of the original, much of the meaning is lost.  
+**Think of musicians.** Nobody wants to listen to scales, but the hard parts of many pieces are made of them.
 
-4. **Strengthens Critical Thinking**  
-   - When learners study ideas **chronologically**, they see **intellectual progress and debates** unfold.  
-   - This method fosters **a deeper analytical approach**, allowing students to critically evaluate different viewpoints.  
+**It should stretch you.** Repeating what you can already do isn't deliberate practice.
 
-### **Case Study: The Great Books Curriculum**  
+**As a teacher:** find exercises that isolate one component. Plan a series at the right level, so people are neither bored nor overwhelmed.
 
-One of the most well-known implementations of **sequential study** is **St. John’s College’s Great Books Program**, where students progress from **Homer’s *Iliad*** to **modern classics**, following a **strict chronological order**.  
+**More on practice:** [Effective Learning](/learning-memory)
 
-This structure ensures that students:  
-✅ **Understand ancient foundations** before engaging with modern critiques.  
-✅ **Recognize how different civilizations have shaped knowledge** over centuries.  
-✅ **Develop a cumulative understanding of philosophy, literature, and science**.  
+*Source: Bache, Technical Agile Coaching*
 
-**Mortimer Adler**, in *How to Read a Book*, also emphasized the importance of studying texts in order:  
+## Learning hour: a short session, held often
 
-**“They think they should be able to understand the first book they pick out, without having read the others to which it is closely related. They may try to read *The Federalist Papers* without having read the Articles of Confederation or the Constitution.”**  
+**The idea:** Set aside an hour for one technique and one small exercise, during work time.
 
-This highlights the **pitfall of non-sequential learning**—without the proper background, advanced texts become **frustrating and incomprehensible**.  
+**Why short and often**
+- It makes learning a normal part of the job, not something for lunchtimes.
+- Missing one matters less.
+- There is time in between to try it and come back with questions.
 
-### **How to Implement Sequential Study in a Study Group**  
+**In practice**
+- Bache runs one every coaching day. Once a week is a gentler start.
+- Teach **one** idea at a time, and reuse exercises people know, so the technique is the only new thing.
+- Rotate two or three themes. Each time you return to one, make it harder, or work on the part people struggled with.
+- Use it on real code soon after, in an [ensemble](#ensemble-working-one-task-one-computer-the-whole-team).
+- Invite other teams. Exercises contain no company secrets.
 
-To ensure that a study group **maximizes learning potential**, follow these steps:  
+*Source: Bache, Technical Agile Coaching (the weekly option is added)*
 
-#### **1. Identify Core Texts and Their Order**  
-- Choose a subject or field (e.g., **philosophy, science, literature, political theory**).  
-- Research the **intellectual history** of the field to determine **foundational** works.  
-- **Example for Philosophy:**  
-  - Start with **Pre-Socratic philosophers** → move to **Plato & Aristotle** → study **Descartes & Locke** → end with **Kant, Nietzsche, and contemporary philosophers**.  
+## Sample learning hour: TDD in 55 minutes
 
-#### **2. Organize the Reading List in Logical Chunks**  
-- Group works into **eras or themes** to create manageable study cycles.  
-- Each cycle should focus on a **progressive build-up of ideas**.  
+**Goals:** describe the red-green-refactor cycle, explain why you write tests one at a time, and use TDD to build a function that takes an integer and returns a boolean.
 
-#### **3. Create Study Cycles and Subgroups**  
-- **Not all members will start at the same level**—allow new members to join an **introductory cycle**.  
-- Experienced members can **move on to advanced cycles** while maintaining **foundational study options for newcomers**.  
+1. **Connect (10 min):** pairs introduce themselves and discuss the main benefits of TDD. After three minutes, each pair shares one.
+2. **Concept (15 min):** explain the leap year kata, write its four examples on a whiteboard, and show how they become tests. Make it clear that you alternate between designing tests and writing code.
+3. **Concrete (20 min):** pairs or an ensemble do the same kata from an empty editor. Remind them to swap the keyboard every three to four minutes. Coach them to write the test first.
+4. **Conclusions (10 min):** everyone writes the main idea of TDD in a sentence or two on a sticky note and puts it on a flipchart. Read some out, then hang the flipchart where the team will see it. Online, use a shared document.
 
-#### **4. Develop an Agenda with Pre-Selected Readings**  
-- Having an **agenda spanning 3-6 months** allows members to prepare in advance.  
-- Keep **flexibility** in the schedule to accommodate group interests and new discoveries.  
+**Throughout:** help people feel comfortable and safe working in pairs.
 
-#### **5. Reinforce Learning with Group Dialogues**  
-- Use **Opening Questions** to **highlight key connections** between texts.  
-- Encourage members to discuss how **earlier works influenced later ones**.  
-- Example: *How did Aristotle’s ethical philosophy shape Aquinas’ Christian theology?*  
+*Source: Bache, Technical Agile Coaching*
 
-#### **6. Document Key Insights for Future Reference**  
-- Utilize a **Distributed Diary** where members **record reflections** on each session.  
-- These summaries help **new members quickly catch up on past discussions**.  
+## Nine more learning hours to run
 
-### **Practical Example: Sequential Study in a Political Theory Study Group**  
+- **Choosing test cases** (FizzBuzz): make a list and order it from the easiest. Add examples until the code has to become general, which is called triangulation.
+- **The golden rule of TDD** (Shopping Basket): write no production code until a failing test requires it.
+- **Names of refactorings** (Tennis): learn the shared words, then practice "extract function".
+- **Refactoring myths** (Tennis): are these true? The code may be broken for days. You need your manager's permission. A good time is before adding a feature.
+- **Make a test list** (Mars Rover): write four to six cases with example inputs and results. Have another pair check them.
+- **Arrange, Act, Assert** (a familiar kata): tests should be simpler than the code they check.
+- **Start with the assertion** (Mars Rover or Tennis): work backwards, and create only the setup you need.
+- **One function at a time** (Yatzy, as an ensemble): break a problem into pieces you can test on their own.
+- **Inspiring demo:** 45 minutes of TDD done well, on something close to the team's own code. Rehearse it.
 
-If a group wants to study the **evolution of democracy**, their **reading sequence might look like this**:  
+**Themes for more:** small steps, safe refactoring, legacy code, testable design, designing tests, behavior-driven development, and agile games.
 
-#### **📖 Phase 1: Ancient Foundations of Political Thought**  
-1. *Plato* – **The Republic** (Theory of justice, philosopher-kings)  
-2. *Aristotle* – **Politics** (Critique of Plato, classification of government)  
+*Source: Bache, Technical Agile Coaching*
 
-#### **📖 Phase 2: Enlightenment Thinkers and the Birth of Democracy**  
-3. *Machiavelli* – **The Prince** (Power and leadership)  
-4. *Hobbes* – **Leviathan** (Social contract theory)  
-5. *Locke* – **Two Treatises of Government** (Natural rights, foundation of liberalism)  
-6. *Montesquieu* – **The Spirit of the Laws** (Separation of powers)  
+## Coderetreat: practice for a whole day
 
-#### **📖 Phase 3: The American and French Revolutions**  
-7. *The Federalist Papers* – Hamilton, Madison, Jay (Justifications for U.S. Constitution)  
-8. *Declaration of the Rights of Man and Citizen* – (French Revolution ideals)  
+**The idea:** People mean to practice and never get round to it. A coderetreat sets aside a day for it, without delivery pressure.
 
-#### **📖 Phase 4: Modern Political Thought**  
-9. *Marx & Engels* – **The Communist Manifesto** (Critique of capitalism)  
-10. *John Stuart Mill* – **On Liberty** (Individual rights, freedom of speech)  
+**How it works**
+- The day is several short sessions, in pairs or mobs.
+- Every session starts the same small problem from scratch, so the focus stays on the skill and not on finishing.
+- People practice TDD, refactoring and incremental design.
 
-This sequence ensures that **each text builds upon previous ones**, allowing participants to **trace the evolution of democracy** over centuries.  
+**Why do it together:** you see other people's approaches, get help when you are stuck, and keep each other honest about good practices. It is also easier to leave your comfort zone in company.
 
-### **Key Takeaways**  
+**When:** the Global Day of Coderetreat is every November.
 
-✅ **Sequential study ensures deeper comprehension and prevents intellectual gaps.**  
-✅ **It helps learners understand the context in which ideas developed.**  
-✅ **It allows for a logical progression of knowledge, making complex topics more accessible.**  
-✅ **Study cycles and structured agendas help both new and experienced members navigate learning.**  
+**More:** [Collaborative Learning at Coderetreats](/collaborative-learning-coderetreat)
 
-By **organizing study materials in a progressive order**, study groups can **create meaningful discussions, strengthen retention, and build a comprehensive understanding of any subject**.
+## The World Cafe: think together when there is no set answer
 
+**The idea:** Small groups discuss a question that matters, then mix, so that ideas travel around the room.
 
-## accelerated learning
+**How it works**
+1. Set up small tables with paper to write on, a question at each, and some food and music.
+2. Talk for about 20 minutes. Write and draw on the paper.
+3. Everyone moves to a new table except a **host**, who tells the newcomers what was said.
+4. After about three rounds, the whole room looks for patterns. **Never cut this part short.**
+5. Follow up with a summary and next steps.
 
-- Are we engaged and joyful (**ALIVE**) here? How can I make it more so?
-  - things that can boost aliveness: urgency and need, jokes and humor, imperfection and vulnerability, mastery and success, music and singing, games and play, anything cute, intense colors, smells, textures, tastes, friend ship, new and old, variety, change of scene, full belly, comfort, rest, hydration, safety, consent, love and romance, risk and danger, storytelling and role models, beauty, ugliness, family and community, healthy competition, laughter and competition
-- Are we doing something real (**FLUENCY**) here - how can we do that even more so?
-  - fluency is defined unconscious competence, whatever you can do when there is no time to think
-  - deliberate practice
-- Is this space driving high-quality interactions and experiences (**SETTING**)? How can it do that even more?
-  - choose your **SETTING FIRST** to come closest to performing the skills you learn in the environment where you'll apply them for real.
-- Are we acting with clarity and confidence (**OBVIOUS**)? How can we support that even more so?
-  - **start obvious, stay obvious**
-  - learning goals can be made more obvious in many ways:
-    - talk slowly and clearly
-    - use concise, commonly understood language; avoid jargon
-    - illuminate the learning space sufficiently
-    - tune into the diverse abilities and disabilities of the learners
-    - pump up emotions
-    - use iconic illustrations, materials, and tools
-    - use familiar and favorite tools
-    - use solid, clearly defined colors and shapes
-    - use the same colors, shapes, icons, or sounds to reinforce meaning
-    - focus learning on physical interactions relevant to the skill
-    - offer more practice for difficult or challenging BITE-SIZED PIECES
-    - offer more opportunities to follow-the-leader, COPY-CAT, or IMITATE THE EXPERT
-    - when in doubt, just make it more obvious - whatever that means in your situation
-- Are we steadily improving in effectiveness (**FOCUS ON FLOW**)? How can we do that even better?
-  - when in doubt, **mumble** your way through it by just picking a starting point, and refine the design later.
-  - when you find yourself stuck
-    - find something that is difficult to do
-    - break it down into smallest meaningful chunks of skill
-    - work through them piece by piece.
-  - focus on the smallest meaningful chunk of skill, and the smallest number of tools, so that we can obtain the fluent action around those tools
-  - only introduce new MOVE or BITE-SIZED PIECES of learning right when we need them, and not before (**JUST IN TIME**)
-  - anytime you notice yourself becoming lost, dizzy, or overwhelmed by the learning process, call **FULL**, and go somewhere else, get a drink, take a breather, use the bathroom, whatever, but remember to come back and jump back into learning as soon as you can.
-# Quotes
+**Good questions** ask what is possible, not who is to blame.
 
+**Use it for** new ideas, shared problems and stronger relationships.
 
+**Don't use it for** teaching a specific skill, for fewer than about a dozen people, with less than 90 minutes, or on very emotional issues without a skilled facilitator.
+
+*Source: Bowman, summarizing Juanita Brown and David Isaacs*
+
+## Teaching online
+
+- **Before:** send a warm-up and a note-taking page, not your slides.
+- **Start** with a question in the chat, not the agenda.
+- **Every ten minutes,** have everyone type, vote, draw or talk in pairs.
+- **Include movement:** stand, stretch, and say one thing you learned.
+- **Know your tools** before the session, or you won't use them.
+- **For code,** a shared environment is quick to start. People's own machines take longer to set up, but they keep the shortcuts they learn. Send setup instructions the day before.
+- **For retrospectives,** ask people to say it aloud, and write it down for them. Many hesitate to post notes online.
+- **Self-paced courses** need it too: put a written question between sections.
+
+*Source: Bowman; Bache*
+
+## Children and adults learn in much the same way
+
+**The idea:** We are told that adults need active, practical learning, as if children didn't. Lectures never suited children either. The method was the problem, not the age.
+
+**What everyone needs**
+- a reason to learn it
+- a link to what they already know
+- hands-on practice
+- some choice
+- a friendly place
+
+**A caution:** attention, experience and self-control do change with age, so adapt the activity.
+
+*Source: Bowman, responding to Malcolm Knowles (the caution is added)*
+
+## Five questions to check a learning space
+
+Ask these before or during a session. For each one, also ask how you could do it even better.
+
+- **Alive: are we engaged and enjoying this?** Add play, humor, variety, music, stories, a little risk or friendly competition. Look after food, rest and safety.
+- **Fluency: are we doing something real?** Fluency is what you can do with no time to think. Practice until you get there.
+- **Setting: does this place help?** Choose the setting first, as close as possible to where the skill will be used.
+- **Obvious: is it clear what to do?** Start obvious and stay obvious: plain language, familiar tools, consistent colors and shapes, small pieces, and an expert to copy.
+- **Flow: are we steadily improving?** Work on the smallest useful piece with the fewest tools. Introduce new things only when they are needed.
+
+**When you are stuck:** find the difficult part, break it into the smallest pieces, and work through them one by one. Or mumble your way through a first attempt and refine it later.
+
+**When you are overwhelmed:** say "full", take a break, then come back.
+
+# Which activity can I use?
+
+## How to run any activity
+
+**Give the frame first:** the purpose, the time limit, what you expect, and what people will have to show.
+
+**In practice**
+- **Go from low risk to high risk.** Talk in pairs before presenting to the room.
+- **Prefer helping to competing.** If you compete, use whole teams.
+- **Offer choices,** and let people pass.
+- **Vary them.** Even a good activity gets ignored when it is always the same.
+- **Hand it over.** Ask a group to design the next review.
+- **Walk around and listen.** You will hear what people haven't understood.
+
+**Choose what suits the group.** Ball games and stretching aren't for everyone.
+
+*Source: Bowman, Training from the Back of the Room, as are all the activities below*
+
+## Warm-ups: one or two weeks before
+
+**Use them to** get people thinking before they arrive. Offer a choice, and tell them how they will report back.
+
+- **Interview an expert:** ask someone what matters most about the topic, and bring a summary.
+- **Web hunt:** look up two or three terms from a list, and share what you find.
+- **Scavenger hunt:** find or do five to ten things, such as an article, a question, or an object that stands for the topic.
+- **Surveys:** ask colleagues what they wish they had known at the start. Or ask participants what they already know and want.
+- **Pop quiz:** answer questions that are a little too hard. Correct your answers after the session.
+
+## Fast openers: the first minute or two
+
+**Use them to** engage people as they walk in. Post the instructions, so they run without you.
+
+- **Dot voting:** put two dots next to the goals that matter most to you, and say why.
+- **Think it, then ink it:** write three things you already know about the topic.
+- **Post it:** write what you want from the session on a sticky note. At the end, check whether you got it.
+- **Turn and talk:** tell someone you don't know why you are here.
+- **Take a guess:** mark statements as true, false or related to the topic, or put the steps of a procedure in order. Compare with a neighbor.
+
+## Longer openers: five to ten minutes
+
+**Use them to** go deeper. Always finish by discussing what people learned.
+
+- **Standing survey:** pick a question, ask three people, and report back to your table.
+- **Wall writing:** pairs add what they know to charts around the room. Come back to correct them during the session.
+- **Table talk:** discuss a question with several right answers, and report it in one or two sentences.
+- **Where do you stand?** Stand on one side if you agree, the other if you disagree, or in the middle. Explain why, then ask what would make you move.
+- **Card carousel:** write a fact or question about a concept on a card, then pass it on. Read the cards when you reach that concept.
+
+## Concept maps: notes that show structure
+
+**Use them** instead of handing out slides. People remember what they write, and where on the page they wrote it. Pause so they have time to draw.
+
+- **Basic map:** the topic in the middle, main ideas around it, and details on spokes.
+- **Flow chart:** the topic at the top, with ideas and details below. Good for a hierarchy.
+- **Burger:** the topic is the top bun, facts are the filling, and the summary is the bottom bun. Any shape works, such as a ladder for steps.
+- **Free flow:** notes follow a winding path, with lots of pictures.
+- **Timeline:** a line across the page, with notes in order. Good for a procedure or an incident.
+
+## Short reviews during a talk
+
+**Use one every ten to twenty minutes.** Each takes one to three minutes and involves everyone. Have people do it from memory.
+
+- **Rapid response:** as a group, name the five most important points so far.
+- **Pass that card:** write a quiz question and pass it on. The next person answers, and the one after checks the answer.
+- **Stand, stretch and speak:** one person leads a stretch and says what they learned, while the other copies. Then swap.
+- **Beat the clock:** write ten facts in sixty seconds.
+- **Bend, breathe and write:** drop your pen, breathe out as you pick it up, then write one phrase that sums it up.
+
+**Also try "three before me":** when someone asks a question, take three answers from the group before giving yours.
+
+## Jigsaws: learners teach new content
+
+**Use them** when there is a lot to cover. Each group learns one piece and teaches it to the others. It takes from thirty minutes to a few hours. **Check each group's main points before they present,** or mistakes get passed on.
+
+- **One-person experts:** each person at a table studies a different short text, and teaches it to the table.
+- **Table group experts:** each table studies one part and teaches the room. Or number the members, and have them teach new groups of mixed experts.
+- **Concept card experts:** people holding the same card meet to work out the concept, then return and teach their table.
+- **Concept clinic:** each team writes what it knows on a sheet. The sheets pass around and every team adds to them. The first team then summarizes.
+- **Jigsaw choices:** groups choose their topic, their partners and how to present it.
+
+**Goes with:** [subgroup](#subgroup)
+
+## Learning stations
+
+**Use them** so that people can move around and learn at their own pace. Each station needs a posted purpose, clear instructions and a time limit. Groups of four to six work best.
+
+- **Table stations:** a game, a reading or a task at each table. Groups rotate every ten to twenty minutes.
+- **Wall stations:** facts, pictures and questions on a wall, with space for people to add their own.
+- **Discussion stations:** a question or problem in each area. Leave a summary for the next group.
+- **Computer stations:** a different task on each machine.
+- **Learner-made stations:** each table builds one to teach its topic.
+
+**Example:** new sales staff at Hallmark used to sit through a day of product lectures. Instead, they went around nine product tables with samples and worksheets, asking questions as they went.
+
+## Teach-backs: learners explain what they learned
+
+**Use them** after teaching something, to see what people really understood. A jigsaw introduces new content, and a teach-back strengthens it.
+
+- **Paired:** take turns to explain, demonstrate or question each other.
+- **Table:** each table teaches the room one part, in a few minutes.
+- **One-legged:** you can only talk while standing on one leg. It keeps summaries short.
+- **Improv:** one person starts, stops in the middle of a sentence, and calls on the next to continue.
+- **Circle:** the person in the middle sums something up, then throws a soft ball to the next.
+
+## Skill practice: do the real thing
+
+**Use it** for anything people must be able to do. Allow fifteen to sixty minutes, and keep mistakes safe.
+
+- **In-room mentoring:** pair someone experienced with someone who isn't. The learner does the work.
+- **Each teach:** one person pretends to know nothing, and the other teaches the whole skill. Then swap.
+- **Rounds and repetition:** each person demonstrates one step while the others coach. Repeat until everyone has had a turn.
+- **Table demonstrations:** show the wrong way first, then the right way.
+- **Skills game show:** earn points by demonstrating, not by answering.
+
+## Review games that learners make
+
+**Use them** to review. Making the game is where much of the learning happens, so don't make it for them. Tie it to the goal, rotate the roles, and discuss it afterwards.
+
+- **Card games:** myth or fact, put the steps in order, fill in the blank, or twenty questions. Groups swap games.
+- **Grab and gab:** the first to grab the object must answer. It rewards speed, so save it for confident groups.
+- **Cooperative Jeopardy:** every table agrees on an answer, and every correct table scores.
+- **Ball toss:** throw the ball to the group that has to answer next.
+- **Group scavenger hunt:** tables write lists for each other, such as "get someone to demonstrate the skill".
+
+## Summaries led by the learners
+
+**Use them** at the end. You will hear misunderstandings that you would miss if you did the summary yourself.
+
+- **Learning log:** write a paragraph on what you learned and how you will use it.
+- **Stand and deliver:** write your answer to a closing question, and read it to people from other tables.
+- **Table discussion:** the same questions, at your own table.
+- **Card exchange:** swap plans and email addresses, and write to each other every week for a month.
+- **Round robin:** pass around pages with one question on each until everyone has answered them all.
+
+**Questions to use:** What mattered most? What will you do differently? Who will you tell? What do you still wonder?
+
+## Ways to evaluate your own learning
+
+**Use them** so that people judge what they learned, not just whether they liked the session.
+
+- **Where do you stand now?** Stand at "not quite yet", "on the way" or "ready to roll". Talk about what would move you on.
+- **Four squares:** how I feel about it, what I learned, what I will do, and one question or comment.
+- **Four levels:** feelings, knowledge, behavior, and benefit to the organization.
+- **May we quote you?** What would you tell a reporter about today?
+- **Email blast:** everyone writes to the group twice in the next month about how it is going.
+
+**Remember:** these show what people think. To see what they can do, watch them do it later.
+
+## Celebrations to end on
+
+**Use one** as the very last thing. Let the learners lead it.
+
+- **Make and take:** build a small model of an idea, explain it, and take it home.
+- **Certificate car wash:** walk between two lines of applause, then hand the next person their certificate.
+- **Circle:** pass a ball. Say what you enjoyed, what you appreciated, and what you will do.
+- **I like my neighbor:** like musical chairs, with statements about the session. Best for outgoing groups who know each other.
+- **Walk and talk:** walk in pairs to music, talking about what you will use. It suits almost any group.
+
+# How do I bring this to a new team?
+
+## Start by listening
+
+**The idea:** People don't like having help forced on them, and you can't assume you know what they need.
+
+**Hold a two-hour first meeting**
+- **Introductions:** how long have you been here, and how long in software?
+- **The system:** a sketch of the architecture, and how code gets built, tested and released.
+- **Their code:** something they are proud of, a typical test, code they wish had tests, and code known for bugs.
+- **Their problems:** everyone writes silently for five minutes, then votes. Mostly listen.
+
+**Meet again a week or two later,** and agree on a charter: what each side expects, and what you hope to achieve. Link each of their top problems to something you can offer. **If you can't help with one, say so.**
+
+**Give them a real choice.** Curious people learn more than people who were sent.
+
+*Source: Bache, Technical Agile Coaching*
+
+## When a team doesn't want it
+
+- **"We're too important" (only the juniors came):** stop. Coaching half a team is wrong. Try again after the deadline.
+- **"We're too advanced":** look at their code. If they are right, say so, and offer something they haven't tried.
+- **"It doesn't apply to us":** pair with one keen person and find out. One team that only wrote configuration files was right, so the coaching waited.
+- **"It's impossible in our code":** start where they are. One team with thirty-year-old C code learned safe refactoring and how to add tests to old code, instead of TDD. It went very well.
+- **"We're too busy":** a team that can't find half a day isn't ready. You have to slow down before you can speed up.
+
+**The principle:** resistance is information. Listen, adapt, and be ready to accept no.
+
+*Source: Bache, Technical Agile Coaching*
+
+## Set it up so that it works
+
+- **Plan fewer tasks.** Bache suggests about a third fewer while a team is being coached.
+- **Pick a real task that isn't urgent,** so you can go slowly.
+- **Keep first ensembles to two hours.** They are tiring.
+- **Use a large screen** that everyone can read, a full-size keyboard, and seats in a shallow curve.
+- **Merge often,** at least once a day.
+- **Leave gaps.** Bache works with teams for three weeks, then stays away for three. What they keep doing without you is the real test.
+
+**How will you know it is working?** Ask people first: are they more confident and more interested? Then look for more tests, smaller changes and fewer bugs. Be careful with targets, because people start working for the number.
+
+*Source: Bache, Technical Agile Coaching*
+
+# What do I do when it goes wrong?
+
+## Fix a struggling study group
+
+- **Nobody has read the material:** shorten the reading, publish the [agenda](#agenda) earlier, and set the example as a [prepared participant](#prepared-participant).
+- **One or two people dominate:** a [moderator](#motivated-moderator) gives quiet people an opening.
+- **The discussion wanders:** return to the [opening question](#opening-question), or read a key passage aloud.
+- **People are afraid to ask:** work on the [safe place](#safe-place), and speak to the disruptive person privately.
+- **Newcomers can't keep up:** start a [study cycle](#study-cycle) in a [subgroup](#subgroup).
+- **There are too many people:** split at about ten.
+- **Energy is fading:** check how often you meet and [where](#public-living-room), invite a [guest](#distinguished-participant), and go out [afterhours](#afterhours).
+- **It has turned into lectures:** nobody lectures. Ask the expert to join in as an equal.
+
+## Fix a team that has stopped improving
+
+- **"We don't have time to learn":** start with a one-minute [micro-retro](#micro-retro-improve-in-one-to-five-minutes).
+- **Retrospectives change nothing:** end each one with a concrete change, written as a [working agreement](#working-agreements-turn-insights-into-visible-rules).
+- **People are blaming each other:** look at [how the team works](#improve-the-teamwork-not-the-people), not at who.
+- **The same problems keep coming back:** write the [potent smells](#potent-smells-make-known-problems-visible) on cards where everyone sees them.
+- **Only one person knows how:** make it the next study group topic.
+- **Learning gets cancelled before every release:** [the coach](#the-coach-learns-first) protects it.
+
+## Fix a session that isn't working
+
+- **You are doing all the talking:** stop, and have pairs list what they know so far.
+- **People look bored:** change something. Move, switch activity, or tell a story.
+- **Nobody answers your questions:** ask one with several right answers, let pairs talk first, and ask for five.
+- **You are running out of time:** cut content, not the [closing](#close-with-the-learners-talking).
+- **They liked it but don't use it:** practice on [real code](#coach-the-whole-team-not-one-person) the same week, and check in after two.
+- **They tried it and gave up:** talk about [the dip](#expect-to-get-slower-before-you-get-faster), and go back to an easier exercise.
+- **They forget it:** come back to it after a few days, and again after a few weeks. See [Effective Learning](/learning-memory).
 
 # References
-- https://fs.blog/the-buffett-formula/
-- https://www.industriallogic.com/img/blog/2005/09/ContinuousLearning.pdf
-- https://www.industriallogic.com/img/blog/2012/03/khdraft1.pdf
-- https://www.industriallogic.com/blog/awesome-team-learning/
+
+- Joshua Kerievsky, [Knowledge Hydrant: A Pattern Language for Study Groups](https://www.industriallogic.com/img/blog/2012/03/khdraft1.pdf)
+- Joshua Kerievsky, [Continuous Learning](https://www.industriallogic.com/img/blog/2005/09/ContinuousLearning.pdf)
+- Willem Larsen, [Awesome Team Learning](https://www.industriallogic.com/blog/awesome-team-learning/)
+- Sharon L. Bowman, *Training from the Back of the Room!* (2009)
+- Emily Bache, *Technical Agile Coaching with the Samman Method* (2021), and [sammancoaching.org](https://sammancoaching.org)
+- [The Buffett Formula](https://fs.blog/the-buffett-formula/)
