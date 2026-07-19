@@ -8,21 +8,23 @@ tags: ["productivity", "learning"]
 # Where to look
 
 - **Short on time?** [the methods on one page](#the-methods-on-one-page). **Feeling stuck?** [find out what is limiting you](#find-out-what-is-limiting-you). **Which advice should I trust?** [where these books are weak](#where-these-books-are-weak)
-- **Why work at how I learn?** [what learning gives you](#what-learning-gives-you), [what learning is](#what-learning-is), [real knowledge and chauffeur knowledge](#real-knowledge-and-chauffeur-knowledge), [what pulls us away from learning](#what-pulls-us-away-from-learning), [the five stages of a skill](#the-five-stages-of-a-skill), [find out what is limiting you](#find-out-what-is-limiting-you)
+- **Why work at how I learn?** [what learning gives you](#what-learning-gives-you), [what learning is](#what-learning-is), [real knowledge and chauffeur knowledge](#real-knowledge-and-chauffeur-knowledge), [what pulls us away from learning](#what-pulls-us-away-from-learning), [learn more than your passion](#learn-more-than-your-passion), [the five stages of a skill](#the-five-stages-of-a-skill), [find out what is limiting you](#find-out-what-is-limiting-you)
 - **What do I get wrong about learning?** [easy isn't the same as learned](#easy-isnt-the-same-as-learned), [seven lies about learning](#seven-lies-about-learning), [learning styles don't help you learn](#learning-styles-dont-help-you-learn), [differences that do matter](#differences-that-do-matter), [what fools you about what you know](#what-fools-you-about-what-you-know), [check yourself from the outside](#check-yourself-from-the-outside)
-- **How do I learn so that it lasts?** [the methods on one page](#the-methods-on-one-page), [recall it, don't reread it](#recall-it-dont-reread-it), [space it out](#space-it-out), [mix it up](#mix-it-up), [vary the conditions](#vary-the-conditions), [try before you're told](#try-before-youre-told), [explain it and connect it](#explain-it-and-connect-it), [teach it to someone](#teach-it-to-someone), [reflect on what happened](#reflect-on-what-happened), [choose difficulties that help](#choose-difficulties-that-help), [how a memory is made](#how-a-memory-is-made), [how practice changes your brain](#how-practice-changes-your-brain), [use more than one way to learn](#use-more-than-one-way-to-learn), [prepare to study: FASTER](#prepare-to-study-faster), [ask better questions](#ask-better-questions), [a system for remembering what you learn](#a-system-for-remembering-what-you-learn)
+- **How do I learn so that it lasts?** [the methods on one page](#the-methods-on-one-page), [recall it, don't reread it](#recall-it-dont-reread-it), [space it out](#space-it-out), [mix it up](#mix-it-up), [vary the conditions](#vary-the-conditions), [try before you're told](#try-before-youre-told), [explain it and connect it](#explain-it-and-connect-it), [teach it to someone](#teach-it-to-someone), [reflect on what happened](#reflect-on-what-happened), [look back at your day](#look-back-at-your-day), [choose difficulties that help](#choose-difficulties-that-help), [how a memory is made](#how-a-memory-is-made), [what happens in your brain when you learn](#what-happens-in-your-brain-when-you-learn), [how practice changes your brain](#how-practice-changes-your-brain), [two ways your brain learns](#two-ways-your-brain-learns-step-by-step-and-by-feel), [chunk it](#when-its-too-much-at-once-chunk-it), [use more than one way to learn](#use-more-than-one-way-to-learn), [prepare to study: FASTER](#prepare-to-study-faster), [ask better questions](#ask-better-questions), [a system for remembering what you learn](#a-system-for-remembering-what-you-learn)
 - **How do I remember names, lists and facts?** [remember MOM first](#remember-mom-first), [what makes something easy to remember](#what-makes-something-easy-to-remember), [turn facts into pictures](#turn-facts-into-pictures), [chain a list into a story](#chain-a-list-into-a-story), [hang a list on pegs: the sun list](#hang-a-list-on-pegs-the-sun-list), [build a memory palace](#build-a-memory-palace), [remember people's names](#remember-peoples-names), [words in another language](#words-in-another-language)
-- **How do I focus?** [train your concentration](#train-your-concentration), [calm a busy mind](#calm-a-busy-mind), [find flow](#find-flow), [listen with your whole brain: HEAR](#listen-with-your-whole-brain-hear)
-- **How do I keep going?** [know your reason](#know-your-reason), [fixed and growth mindset](#fixed-and-growth-mindset), [change a belief that limits you](#change-a-belief-that-limits-you), [make it small, and make it a habit](#make-it-small-and-make-it-a-habit), [practice at the edge of what you can do](#practice-at-the-edge-of-what-you-can-do)
+- **How do I focus?** [train your concentration](#train-your-concentration), [switch between focused and diffuse mode](#switch-between-focused-and-diffuse-mode), [protect your focus](#protect-your-focus-from-your-phone-and-other-interruptions), [set a quitting time](#set-a-quitting-time), [calm a busy mind](#calm-a-busy-mind), [find flow](#find-flow), [listen with your whole brain: HEAR](#listen-with-your-whole-brain-hear)
+- **How do I keep going?** [know your reason](#know-your-reason), [fixed and growth mindset](#fixed-and-growth-mindset), [change a belief that limits you](#change-a-belief-that-limits-you), [make it small, and make it a habit](#make-it-small-and-make-it-a-habit), [stop putting it off](#stop-putting-it-off), [practice at the edge of what you can do](#practice-at-the-edge-of-what-you-can-do)
 - **How do I look after my brain?** [answer your negative thoughts: ANTs](#answer-your-negative-thoughts-ants), [ten steps to a better memory](#ten-steps-to-a-better-memory), [start the day well](#start-the-day-well)
-- **How do I think about a problem?** [wear six hats](#wear-six-hats), [decide, and learn from it](#decide-and-learn-from-it)
+- **How do I think about a problem?** [get unstuck](#get-unstuck), [write first, edit later](#write-first-edit-later), [slow thinking has its strengths](#slow-thinking-has-its-strengths), [wear six hats](#wear-six-hats), [decide, and learn from it](#decide-and-learn-from-it)
 - **How do I help others learn?** [when you teach](#when-you-teach), [when you train people at work](#when-you-train-people-at-work), [when you're a parent](#when-youre-a-parent)
 - **How do I read faster, take notes or read a book?** See [How to Read](/how-to-read).
 
-**How to use this page:** find your question above and read that one section. Each ends with the book it comes from. "Original notes" means what was on this page before, "earlier notes" means the *Make It Stick* notes that used to be on [Learning Organization](/learning-organization). They aren't from the book itself. Anything marked *added* comes from neither the notes nor the books.
+**How to use this page:** find your question above and read that one section. Each ends with the book it comes from. "Original notes" means what was on this page before, "earlier notes" means the *Make It Stick* notes that used to be on [Learning Organization](/learning-organization). They aren't from the book itself. "Oakley notes" means the notes that used to be on [learning how to learn](/learn-how-to-learn). They come mostly from online summaries of two books by Barbara Oakley and her co-authors, and haven't been checked against the books. Anything marked *added* comes from neither the notes nor the books.
 
 - Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick*, explains what makes learning last, with the studies behind it.
 - Jim Kwik, *Limitless*, helps you get started: mindset, motivation and methods.
+- Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*, explains the basics for kids and teens. Used here only through summaries.
+- Barbara Oakley and Olav Schewe, *Learn Like a Pro*, is a short guide to study techniques. Used here only through a summary.
 
 # Why work at how I learn?
 
@@ -86,6 +88,22 @@ A few things rob us of productivity, peace of mind and the ability to think. Kwi
 **Watch out (added):** "digital dementia" is a slogan, not a diagnosis.
 
 *Source: original notes; Kwik, Limitless*
+
+## Learn more than your passion
+
+**The idea:** if you study only what you already like, you end up with few choices. You do get better at it, but you can grow faster, and find new passions, outside your comfort zone.
+
+- Barbara Oakley was bad at math and stopped trying. She kept to the subjects she enjoyed. Years later she went back to it, and became a professor of engineering.
+- "It's not our thing" and "it's too hard for me" are usually wrong. **Often the subject isn't the problem. We just don't know how to approach it.**
+- With better ways to learn, you can take on a subject that you've failed at many times.
+
+**What to do:** pick one subject you've been avoiding, and give it a fair try with [these methods](#the-methods-on-one-page).
+
+**Corrected:** the note said that her degree was in computer science. Her field is engineering.
+
+**Goes with:** [change a belief that limits you](#change-a-belief-that-limits-you), [avoid rut think](/mental-models#avoid-rut-think)
+
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn)*
 
 ## The five stages of a skill
 
@@ -300,6 +318,7 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 - Get feedback on wrong answers. A short delay may be better than instant correction, which can become a crutch.
 - Closed book beats open book, and writing an answer usually beats choosing one.
 - After a test you learn more from your next reading.
+- *(Oakley notes)* **Passive** learning is skimming a book or half listening. **Active** learning makes you work: solve the problem without the answers, make up questions, explain it, test yourself. It also shows you what you know and what still needs practice.
 - **Learning isn't a spectator sport.** Practice, take notes, ask questions. Your brain works by creating, not by consuming.
 
 **Examples** *(from the earlier notes)*
@@ -311,7 +330,7 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 
 **Goes with:** [recall what you read](/how-to-read#recall-it-dont-reread-it), [the blank sheet](/how-to-read#the-blank-sheet)
 
-*Source: earlier notes; original notes; Kwik, Limitless; Brown, Roediger and McDaniel, Make It Stick*
+*Source: earlier notes; original notes; Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro); Kwik, Limitless; Brown, Roediger and McDaniel, Make It Stick*
 
 ## Space it out
 
@@ -323,6 +342,7 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 - **Don't drop a card after two right answers.** That's far too early.
 - Review what you want to understand better, and practice what you learned.
 - *(Earlier notes)* Study one hour a day for a week, not five hours the night before. Mix older material in with the new.
+- *(Oakley notes)* **A week as an example:** learn it on Monday. Review the main points on Tuesday. On Wednesday, say or write them without your notes. Do it again on Friday. You'll need your notes less each time.
 
 **The evidence:** thirty-eight surgical residents had four short lessons in joining tiny blood vessels. Those with a week between lessons did better a month later than those who had all four in one day. In the one-day group, 16 percent damaged the vessels beyond repair.
 
@@ -334,7 +354,7 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 
 **Goes with:** [space out what you read](/how-to-read#space-it-out)
 
-*Source: earlier notes; original notes; Kwik, Limitless; Brown, Roediger and McDaniel, Make It Stick*
+*Source: earlier notes; original notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Kwik, Limitless; Brown, Roediger and McDaniel, Make It Stick*
 
 ## Mix it up
 
@@ -370,10 +390,11 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 - **Practice the real task.** Students who examined patients got better at examining patients.
 - **Flight simulators** do both. Matt Brown spent eleven days on simulator and classroom training for a business jet. He had to recall the procedures, deal with surprises and practice the movements, in conditions as close to real flying as possible. It also showed him and his instructors what he still had to work on. A pilot whose hydraulics fail in a simulator soon finds out whether he knows what to do.
 - Try different sides and techniques of the skill.
+- *(Oakley notes)* **Study in different places.** If you always study in the library, your memory gets used to it, and the material comes back most easily there. In several places, you learn to find it anywhere.
 
 **Example (added):** repeat a coding kata in another language, or with a new constraint.
 
-*Source: original notes; Brown, Roediger and McDaniel, Make It Stick*
+*Source: original notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Brown, Roediger and McDaniel, Make It Stick*
 
 ## Try before you're told
 
@@ -394,18 +415,19 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 
 **The idea:** new material sticks when you put it in your own words and tie it to what you know (**elaboration**).
 
-- **Make a metaphor.** Tie the information to something you already know.
+- **Make a metaphor.** Tie the information to something you already know. *(Oakley notes)* You reuse paths that are already in your brain, so you learn faster and remember longer. It also helps when you explain something to others. When a metaphor stops helping, replace it.
 - **Make it concrete.** Heat is easier to learn from a cup of cocoa, winter sun in a room and a blast of air conditioning. A pilot remembered the fuel system once a colleague told how ice had nearly stopped both his engines.
 - **Imagine that you are the thing** you're trying to learn, and write about it.
 - **Choose an object** and use it to explain the idea.
 - **Turn it into a song.**
 - **Draw last week on one page**, with arrows between the ideas.
 - **Write to learn.** Over eight hundred psychology students wrote about some ideas in their own words and copied others from slides. They scored about half a letter grade higher on what they'd written about.
+- *(Oakley notes)* **Talk yourself through it.** In a 1983 study, students who talked through problems as they solved them scored much higher than those who didn't. Say the names of the chords while you learn the piano, or explain each step of a math problem.
 - **Ask what you connected it to.** Kwik says that forgetting often means you never connected it to anything.
 
 **Example (added):** compare a database index with the index of a book, then ask where the comparison breaks.
 
-*Source: original notes; Brown, Roediger and McDaniel, Make It Stick; Kwik, Limitless*
+*Source: original notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); probably from a summary of Oakley and Schewe, Learn Like a Pro; Brown, Roediger and McDaniel, Make It Stick; Kwik, Limitless*
 
 ## Teach it to someone
 
@@ -420,7 +442,7 @@ When you teach something, you learn it twice. Learn it as if you have to teach o
 
 **Example** *(from the earlier notes)*: a physics student who explains Newton's laws to a friend without notes will remember them better than one who rereads the textbook.
 
-**Goes with:** [teach-backs](/study-group-patterns-summary#teach-backs-learners-explain-what-they-learned)
+**Goes with:** [teach-backs](/learning-together#teach-backs-learners-explain-what-they-learned)
 
 *Source: earlier notes; original notes; Kwik, Limitless*
 
@@ -435,9 +457,28 @@ When you teach something, you learn it twice. Learn it as if you have to teach o
 
 **Example (added):** after an incident, write from memory what you saw and did *before* you open the logs. Then compare.
 
-**Goes with:** [micro-retro](/study-group-patterns-summary#micro-retro-improve-in-one-to-five-minutes)
+**Goes with:** [micro-retro](/learning-together#micro-retro-improve-in-one-to-five-minutes)
 
 *Source: Brown, Roediger and McDaniel, Make It Stick*
+
+## Look back at your day
+
+**The idea:** don't only study. Watch **how** you study. Sit down with a notebook at the end of the day and ask:
+
+- What did I learn today that was new?
+- How did my learning go?
+- What did I do especially well?
+- What could I have done better?
+- What made a difference today?
+- What time did I stop?
+
+**If you aren't a student,** ask about your working day: what went well, what didn't, what can I improve, and what do I control?
+
+**Then use it.** Do this regularly, look for patterns, change something, and watch again.
+
+**Goes with:** [micro-retro](/learning-together#micro-retro-improve-in-one-to-five-minutes)
+
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn)*
 
 ## Choose difficulties that help
 
@@ -471,6 +512,20 @@ When you teach something, you learn it twice. Learn it as if you have to teach o
 
 *Source: original notes; Brown, Roediger and McDaniel, Make It Stick*
 
+## What happens in your brain when you learn
+
+- **Neurons connect.** Each has branches called dendrites, like long legs. On the branches are small spines, like toes, which reach other neurons. Learning links them.
+- **Each time you remember something or use a skill,** you use those links again, and they get stronger.
+- **Exercise helps.** It raises a chemical called BDNF, which works like fertilizer for the spines.
+- **Sleep cleans up.** During the day the brain makes waste. While you sleep, brain cells shrink, and the waste can be washed out.
+- **You need three things:** learning, practice and sleep. Trying to do it all in one day skips two of them.
+
+**Corrected:** the note said that *new neurons* connect. Mostly, neurons you already have make new connections.
+
+**Goes with:** [how a memory is made](#how-a-memory-is-made), [ten steps to a better memory](#ten-steps-to-a-better-memory)
+
+*Source: Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro); the three things are from summaries of Oakley, Sejnowski and McConville, Learning How to Learn*
+
 ## How practice changes your brain
 
 **The idea:** your brain keeps rewiring itself as you learn (**neuroplasticity**). Connections go on changing through your forties, fifties and sixties.
@@ -485,6 +540,36 @@ When you teach something, you learn it twice. Learn it as if you have to teach o
 
 *Source: Brown, Roediger and McDaniel, Make It Stick; Kwik, Limitless (taxi drivers)*
 
+## Two ways your brain learns: step by step, and by feel
+
+| | Declarative system | Procedural system |
+|---|---|---|
+| **How it works** | Step by step, with your working memory | Finds patterns, and works by intuition |
+| **When you use it** | You're practicing something new and thinking about it | You've made it your own, and do it without thinking |
+| **In a new language** | Holds many words, but is slow to find them | Words come to you as you speak |
+
+- **You need both.** They can work side by side, and each makes the other stronger.
+- Explanations feed the first. Practice feeds the second.
+
+**Example (added):** you can recite the shortcuts of an editor, or your fingers can simply use them.
+
+**Goes with:** [the five stages of a skill](#the-five-stages-of-a-skill), [words in another language](#words-in-another-language)
+
+*Source: Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro)*
+
+## When it's too much at once: chunk it
+
+**The idea:** working memory holds only a little. The notes picture it as an **attention octopus** with a few arms. When you try to grasp too many pieces at once, it drops some (**cognitive overload**).
+
+- **Join the pieces into chunks.** A group that belongs together is easier to remember than its parts.
+- What you know well is in long-term memory, which is like a locker. The octopus goes there to fetch it.
+
+**Example (added):** an experienced developer sees "a retry with backoff". A beginner sees twelve lines.
+
+**Goes with:** [what makes something easy to remember](#what-makes-something-easy-to-remember), [read code in chunks](/how-to-read#look-for-beacons-and-read-in-chunks)
+
+*Source: Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro); summaries of Oakley, Sejnowski and McConville, Learning How to Learn*
+
 ## Use more than one way to learn
 
 **The idea:** don't limit yourself to one "style". Use all your abilities, and let the subject decide which fits.
@@ -494,6 +579,7 @@ When you teach something, you learn it twice. Learn it as if you have to teach o
 - **Write it** from memory, in your own words.
 - **Explain it** to someone, and use your hands.
 - **Do it:** solve a problem or build something small.
+- *(Oakley notes)* **Mix your sources.** Watch a video, but read about it too, or go to a seminar. You may prefer one, but relying on only one isn't the best way to learn.
 - **Change the kind of question** you ask yourself, and switch between these in one session.
 
 **Watch out (added):** this works because you recall and explain the material in different ways, not because each sense adds something of its own. Reading aloud from the page is weaker than saying it with the book closed.
@@ -502,7 +588,7 @@ When you teach something, you learn it twice. Learn it as if you have to teach o
 
 **Goes with:** [learning styles don't help you learn](#learning-styles-dont-help-you-learn), [explain it and connect it](#explain-it-and-connect-it)
 
-*Source: earlier notes; Brown, Roediger and McDaniel, Make It Stick*
+*Source: earlier notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Brown, Roediger and McDaniel, Make It Stick*
 
 ## Prepare to study: FASTER
 
@@ -670,9 +756,11 @@ Learn these twenty pegs once. Then hang any list on them.
 
 **Remember:** a student at Oxford faced thirty-five possible essays. She put the points of each in cafés she knew. In one, a man-eating plant held back her friend Herman from a dish of macaroni, which gave her "Herman and Mack's restraint theory".
 
+*(Oakley notes)* The Roman writer Cicero used one for his speeches. For a grocery list, picture a bottle of milk six feet tall that talks, and six eggs as six children holding hands.
+
 **Example (added):** put the parts of a system design on objects around your kitchen before an interview.
 
-*Source: original notes; Kwik, Limitless; Brown, Roediger and McDaniel, Make It Stick*
+*Source: original notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Kwik, Limitless; Brown, Roediger and McDaniel, Make It Stick*
 
 ## Remember people's names
 
@@ -698,9 +786,11 @@ Learn these twenty pegs once. Then hang any list on them.
 
 - **Swap the word for a picture** that sounds like it. The Spanish *escuela* (school) sounds like "S-quail", so imagine a quail with an S on its chest going to school. *Très bien* is a tray with a bean on it.
 - Give words a hat or a dress to remember their gender.
+- *(Oakley notes)* **Use gestures** to fix the meaning of a new word.
+- *(Oakley notes)* **Talk with a native speaker** whenever you can. You'll make many mistakes, and they can correct you. This trains the [procedural system](#two-ways-your-brain-learns-step-by-step-and-by-feel), so words come without searching.
 - Then [recall them](#recall-it-dont-reread-it) and [space them out](#space-it-out).
 
-*Source: original notes; Kwik, Limitless*
+*Source: original notes; Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro); Kwik, Limitless*
 
 # How do I focus?
 
@@ -715,6 +805,47 @@ Learn these twenty pegs once. Then hang any list on them.
 - After an interruption it takes about twenty-three minutes to get back to the task, according to one study.
 
 *Source: Kwik, Limitless*
+
+## Switch between focused and diffuse mode
+
+**The idea:** your brain works in two modes, and you need both to learn. You can be in only one at a time.
+
+| | Focused mode | Diffuse mode |
+|---|---|---|
+| **What it is** | You pay attention to one thing | Your mind is relaxed and wanders |
+| **When it happens** | Working on a problem, writing, drawing a picture | Daydreaming, doodling, a walk, a bus ride |
+| **What it does** | Lays a trail in your brain, and follows it | Uses other parts of the brain, sees the bigger picture and connects ideas |
+
+**What to do**
+
+1. **Focus first,** to get the right parts of the brain started.
+2. **Then let go,** and let the diffuse mode work on it.
+3. **Go back and forth.** This is one of the best ways to learn something new and difficult.
+
+**Goes with:** [get unstuck](#get-unstuck), [find flow](#find-flow)
+
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); probably from a summary of Oakley and Schewe, Learn Like a Pro*
+
+## Protect your focus from your phone and other interruptions
+
+- **Keep devices away** when you need deep focus. If you can't, turn off social media and notifications.
+- **Don't spend your break on your phone.** It doesn't let your brain recover. Walk, make tea, nap or do nothing.
+- In a 2013 study, students who didn't use their phones took better notes, remembered more, and scored about a letter grade and a half higher than those who did.
+- **Switching between tasks** costs focus and makes you forget more. It can help creative work, because it stops you from fixing on one idea.
+
+**If you can't avoid an interruption, make a ready-to-resume plan.** Note where you stopped and what comes next. Your mind can let go of the task, and you get back to it faster.
+
+**Example (added):** before a meeting, leave a failing test or a one-line comment that says what you were about to do.
+
+**Goes with:** [train your concentration](#train-your-concentration), [what pulls us away from learning](#what-pulls-us-away-from-learning), [read in pomodoros](/how-to-read#read-in-pomodoros)
+
+*Source: Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro)*
+
+## Set a quitting time
+
+Decide when you'll stop studying or working. When you know that you have from here to there, you concentrate better.
+
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn)*
 
 ## Calm a busy mind
 
@@ -873,6 +1004,23 @@ Learn these twenty pegs once. Then hang any list on them.
 
 *Source: original notes; Kwik, Limitless*
 
+## Stop putting it off
+
+**The idea:** putting off something important seems harmless at first. Over time it does real damage.
+
+- It becomes a habit, and important tasks get harder to start.
+- You get stressed, miss deadlines and fall behind.
+- **It takes the time that learning needs.** There's none left to practice, or to let things sink in.
+- **Why we do it:** just thinking about something you don't like activates the insular cortex, which the notes call the brain's pain center.
+
+**What to do:** get going. Francesco Cirillo's [pomodoro](/how-to-read#read-in-pomodoros) is made for this: 25 minutes of work, then a break of 5.
+
+**Watch out (added):** the insular cortex does much more than handle pain, so "pain center" is a simplification.
+
+**Goes with:** [make it small, and make it a habit](#make-it-small-and-make-it-a-habit)
+
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); probably from a summary of Oakley and Schewe, Learn Like a Pro*
+
 ## Practice at the edge of what you can do
 
 **Deliberate practice** has a goal, sits just beyond what you can do, comes with feedback, and usually isn't fun. The term is Anders Ericsson's.
@@ -882,7 +1030,7 @@ Learn these twenty pegs once. Then hang any list on them.
 - Experts he studied had put in about ten thousand hours or ten years. *(Added:)* that was an average, not a rule, and practice explains only part of the difference between people.
 - **The brain isn't a muscle.** Training one skill doesn't lift the others. When a study of brain-training games was repeated, it found no gain, though people *believed* they were sharper.
 
-**Goes with:** [deliberate practice in a group](/study-group-patterns-summary#deliberate-practice-train-one-component-at-a-time)
+**Goes with:** [deliberate practice in a group](/learning-together#deliberate-practice-train-one-component-at-a-time)
 
 *Source: original notes; Brown, Roediger and McDaniel, Make It Stick; Kwik, Limitless*
 
@@ -928,12 +1076,13 @@ You'll often see that the thought isn't a truth, but a fear, a worry or a critic
 9. **Learn new things.** The brain makes new connections at any age.
 10. **Reduce stress** with yoga, meditation or massage.
 
+- *(Oakley notes)* **Food and drink that may help learning:** caffeine in moderation, carbohydrates for short-term energy, and intermittent fasting. *(Added:)* the evidence for fasting and learning in people is thin, and fasting isn't safe for everyone. Ask a doctor first.
 - **If you're always tired, see a doctor.** Kwik slept badly for some twenty years before he learned that he had severe sleep apnea.
 - In a study of older people with insomnia, exercise improved their sleep, after a program of sixteen weeks.
 
 **Watch out (added):** no single food has strong evidence behind it, and supplements mostly help people who lack something. Ask your doctor or pharmacist, because some don't mix with medicines. The original note also says not to keep your phone under your pillow. That's good for sleep, but that isn't proof that the phone harms the brain.
 
-*Source: original notes; Kwik, Limitless*
+*Source: original notes; Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro); Kwik, Limitless*
 
 ## Start the day well
 
@@ -955,6 +1104,41 @@ The first hour can bring you closer to your goals, or lose the day to distractio
 *Source: original notes; Kwik, Limitless*
 
 # How do I think about a problem?
+
+## Get unstuck
+
+**The idea:** when you've worked hard on a problem and can't move, stop. Your [diffuse mode](#switch-between-focused-and-diffuse-mode) goes on working in the background.
+
+- **Take a real break:** a nap, a cup of tea, a short walk, or nothing at all.
+- **Work on a hard problem just before** a meal, a break or sleep.
+- **On a test, use a hard start.** Spend a few minutes on the hardest question, then switch to easier ones. Your brain keeps pulling at the hard one.
+
+**Watch out (added):** a hard start works only if you can let go. If you tend to get stuck on a question, set a limit of a minute or two.
+
+**Example (added):** read the difficult bug report before lunch, not after.
+
+*Source: Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro)*
+
+## Write first, edit later
+
+The diffuse mode is good for a first draft, and the focused mode for editing. If you edit as you write, the draft never gets out of your head.
+
+- Cover the screen while you write.
+- Or use an app such as Write or Die, which pushes you to keep going.
+
+**Goes with:** [try before you're told](#try-before-youre-told)
+
+*Source: Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro)*
+
+## Slow thinking has its strengths
+
+- **A fast thinker rushes to an answer.** It's probably right, but it can hide a better one.
+- **A slow thinker hikes there,** sees more of the options on the way, and may find something original.
+- So don't feel bad if you think slowly. Use it.
+
+**Goes with:** [what fools you about what you know](#what-fools-you-about-what-you-know)
+
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn)*
 
 ## Wear six hats
 
@@ -999,7 +1183,7 @@ Look at a problem one way at a time. In a group, everyone wears the same hat. Th
 - **Let learners help each other.** Another student often sees best where someone is stuck.
 - **Courses with daily and weekly practice cut failure rates,** and helped badly prepared students most.
 
-**Goes with:** [the 4 Cs](/study-group-patterns-summary#the-4-cs-shape-a-session-so-it-sticks)
+**Goes with:** [the 4 Cs](/learning-together#the-4-cs-shape-a-session-so-it-sticks)
 
 *Source: Brown, Roediger and McDaniel, Make It Stick*
 
@@ -1113,6 +1297,26 @@ to understand is to know what to do
 
 you shall receive when you ask questions
 
+“It’s easy to believe that you should only concentrate on subjects that come easily for you. But my story reveals that you can do well in subjects you don’t even like. The truth is, it’s okay to follow your passions. But I also found that broadening my passions opened many wonderful opportunities. Learning new subjects I didn’t think I could do turned out to be an adventure!” Barbara Oakley
+
+“The neuron-aliens are like friends who become better friends because they talk a lot… Researchers often use the phrase “Neurons that fire together, wire together.” You can think of the “wiring together” as creating a set of brain-links. Learning something new means creating new or stronger links in your brain. A new set of brain-links!” Barbara Oakley
+
+“The fact that trails in your brain can change and grow is called neuroplasticity. (It’s pronounced “new-row-plas-TI-sity.”) This fancy word just means that your neurons are like clay you can mold. That is, your neurons can change. This is why you can change!” Barbara Oakley
+
+“In any case, your octopus can get tired. It can hold on to information for just a little while—maybe ten to fifteen seconds. Then the information begins to slip away unless you concentrate or repeat it to hold it in mind.” Barbara Oakley
+
+“Basically, Nelson tells himself corny visual jokes that help him remember. You’ll be amazed by how easy it is to remember things when you have a goofy way of remembering them. And it’s fun making them up!” Barbara Oakley
+
+“You create and strengthen sets of brain-links through deliberate practice. That’s focused, repeated work on the more difficult parts of a concept. Don’t waste much time on the easy stuff that you already know.” Barbara Oakley
+
+“Everybody’s different. That’s why it’s important to become your own personal learning scientist. You can see what works best in your learning. Think like a scientist and start looking for patterns in what works and what doesn’t work for you.” Barbara Oakley
+
+“I realized that by only following my passion, I didn’t have many choices.” Barbara Oakley
+
+“Learning means linking dendritic spines with adjacent neurons to form neural connections in long-term memory.”
+
+“Ten hours of learning crammed into one day are not nearly as effective as ten hours of learning spaced out over ten days.”
+
 # Todo
 - read blog from Arlo and update this blog accordingly.
 - read https://tim.blog/2020/10/08/adam-grant-how-to-remember-anything/
@@ -1123,6 +1327,8 @@ you shall receive when you ask questions
 # References
 - Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick: The Science of Successful Learning*, 2014
 - Jim Kwik, *Limitless: Upgrade Your Brain, Learn Anything Faster, and Unlock Your Exceptional Life*, 2020
+- Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn: How to Succeed in School Without Spending All Your Time Studying*, 2018 (through summaries)
+- Barbara Oakley and Olav Schewe, *Learn Like a Pro: Science-Based Tools to Become Better at Anything*, 2021 (through a summary)
 - https://home.mindvalley.com/quests/en/superbrain
 - https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
 - https://www.visualcapitalist.com/12-ways-smarter-mental-models/
@@ -1141,3 +1347,9 @@ you shall receive when you ask questions
 - https://tim.blog/2019/06/27/josh-waitzkin/
 - https://tim.blog/2020/10/08/adam-grant-how-to-remember-anything/
 - https://designepiclife.com/passive-active-experiential-learning-methods/
+- https://www.grahammann.net/book-notes/range-why-generalists-triumph-in-a-specialized-world-david-epstein
+- https://readingraphics.com/book-summary-range-why-generalists-triumph-in-a-specialized-world/#:~:text=In%20this%20book%2C%20David%20Epstein,successes%20in%20a%20complex%20world.
+- https://www.youtube.com/watch?v=J0_Pjdy_1lI
+- https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/
+- https://www.youtube.com/watch?v=O96fE1E-rf8&t=15s
+- https://durmonski.com/wp-content/uploads/2022/07/Learning-How-to-Learn-by-Barbara-Oakley_Summary.pdf

@@ -8,7 +8,7 @@ tags: ["productivity", "learning"]
 # Where to look
 
 - **Not sure which one?** [which model do I need](#which-model-do-i-need). **Can I trust these stories?** [where these books are weak](#where-these-books-are-weak)
-- **How do I use mental models?** [what a mental model is](#what-a-mental-model-is), [the top 12 most useful and universal mental models](#the-top-12-most-useful-and-universal-mental-models), [why we stay wrong](#why-we-stay-wrong), [which model do I need](#which-model-do-i-need), [how to practice](#how-to-practice)
+- **How do I use mental models?** [what a mental model is](#what-a-mental-model-is), [the top 12 most useful and universal mental models](#the-top-12-most-useful-and-universal-mental-models), [why we stay wrong](#why-we-stay-wrong), [which model do I need](#which-model-do-i-need), [how to practice](#how-to-practice), [avoid rut think](#avoid-rut-think)
 - **Do I know enough to decide?** [the map is not the territory](#the-map-is-not-the-territory), [circle of competence](#circle-of-competence), [work required to have an opinion](#work-required-to-have-an-opinion), [falsifiability](#falsifiability-what-would-prove-me-wrong), [sampling](#sampling-who-is-missing), [distributions](#distributions-how-extreme-can-it-get)
 - **What is really true here?** [first principles thinking](#first-principles-thinking), [techniques for establishing first principles](#techniques-for-establishing-first-principles), [irreducibility](#irreducibility-what-cant-be-removed), [Occam's razor](#occams-razor), [Hanlon's razor](#hanlons-razor), [causation and correlation](#causation-and-correlation), [regression to the mean](#regression-to-the-mean), [randomness](#randomness-is-there-a-pattern-at-all)
 - **How do I choose?** [thought experiment](#thought-experiment), [second-order thinking](#second-order-thinking), [probabilistic thinking](#probabilistic-thinking), [inversion](#inversion), [necessity and sufficiency](#necessity-and-sufficiency), [trade-offs](#trade-offs-what-do-i-give-up), [optimization](#optimization-the-most-of-what), [local and global maxima](#local-and-global-maxima), [equivalence](#equivalence-is-there-another-way), [algorithms](#algorithms-find-a-process-you-can-trust), [order of magnitude](#order-of-magnitude)
@@ -20,7 +20,7 @@ tags: ["productivity", "learning"]
 - **How do I think about a problem in a group, or decide in time?** See [wear six hats](/learning-memory#wear-six-hats) and [decide, and learn from it](/learning-memory#decide-and-learn-from-it).
 - **How do loops, delays and traps work?** See [Learning Organization](/learning-organization).
 
-**How to use this page:** find your question above and read that one section. Each ends with where it comes from. "Original notes" means what was on this page before. Anything marked *added* comes from neither the notes nor the books. An example without that mark comes from the book.
+**How to use this page:** find your question above and read that one section. Each ends with where it comes from. "Original notes" means what was on this page before. "Oakley notes" means notes that used to be on [learning how to learn](/learn-how-to-learn), taken from an online summary. Anything marked *added* comes from neither the notes nor the books. An example without that mark comes from the book.
 
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 1: General Thinking Concepts*, tests what you believe and helps you avoid trouble.
 - Rhiannon Beaubien and Rosie Leizrowice, *The Great Mental Models, Volume 3: Systems and Mathematics*, shows why results are rarely in proportion to effort.
@@ -109,6 +109,18 @@ This table is added. It isn't from the books.
 **Goes with:** [decide, and learn from it](/learning-memory#decide-and-learn-from-it), [reflect on what happened](/learning-memory#reflect-on-what-happened)
 
 *Source: Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts; Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
+
+## Avoid rut think
+
+**The idea:** as you get better in one field, your thinking sets into fixed paths. You do the usual task well, but a small change leaves you clueless. That is **rut think**.
+
+**What to do:** learn a little about a **completely different** field, not one next door. It brings new ideas and keeps your thinking flexible. Surprisingly, this can make you better at what you already do.
+
+**Example (added):** a backend developer takes an evening class in drawing, and starts to notice what a diagram leaves out.
+
+**Goes with:** [why we stay wrong](#why-we-stay-wrong), [specialization](#specialization), [learn more than your passion](/learning-memory#learn-more-than-your-passion)
+
+*Source: Oakley notes (from a summary of Oakley, Sejnowski and McConville, Learning How to Learn)*
 
 # Do I know enough to decide?
 
@@ -1278,6 +1290,7 @@ you shall receive when you ask questions
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 1: General Thinking Concepts*, 2019, revised 2024
 - Rhiannon Beaubien and Rosie Leizrowice, *The Great Mental Models, Volume 3: Systems and Mathematics*, 2021
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 4: Economics and Art*, 2024
+- Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn: How to Succeed in School Without Spending All Your Time Studying*, 2018 (through a summary)
 - https://www.youtube.com/playlist?list=PLI84Sf0aDgazRojpYTLTXFE6Iaf5bkYr_
 - https://home.mindvalley.com/quests/en/superbrain
 - https://arlobelshee.com/learning-faster-and-more-deeply/#more-171

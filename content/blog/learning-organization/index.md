@@ -1251,7 +1251,7 @@ A learning team does three things:
 
 **Example (added):** "The first forty minutes are dialogue, with no decisions. In the last twenty we choose."
 
-**Goes with:** in Learning Together, [the World Cafe](/study-group-patterns-summary#the-world-cafe-think-together-when-there-is-no-set-answer)
+**Goes with:** in Learning Together, [the World Cafe](/learning-together#the-world-cafe-think-together-when-there-is-no-set-answer)
 
 *Source: original notes; Senge, The Fifth Discipline, using ideas from David Bohm. The original notes said that debate prevents learning. Senge's view is that both are needed.*
 
@@ -1299,7 +1299,7 @@ A learning team does three things:
 
 **Example (added):** practice an outage in a test environment, or code as a team on something that never ships.
 
-**Goes with:** in Learning Together, [ensemble working](/study-group-patterns-summary#ensemble-working-one-task-one-computer-the-whole-team) and [learning hour](/study-group-patterns-summary#learning-hour-a-short-session-held-often)
+**Goes with:** in Learning Together, [ensemble working](/learning-together#ensemble-working-one-task-one-computer-the-whole-team) and [learning hour](/learning-together#learning-hour-a-short-session-held-often)
 
 *Source: Senge, The Fifth Discipline*
 
@@ -1364,7 +1364,7 @@ With only the first, everyone airs views and nobody listens.
 
 **Example (added):** when somebody breaks production, begin with what they were trying to do.
 
-**Goes with:** in Learning Together, [safe place](/study-group-patterns-summary#safe-place)
+**Goes with:** in Learning Together, [safe place](/learning-together#safe-place)
 
 *Source: Senge, The Fifth Discipline*
 
@@ -1497,7 +1497,7 @@ You don't need charisma. You need clear ideas, commitment and constant learning.
 
 **Where to begin with the disciplines:** vision, values and purpose first, with systems thinking and mental models early. Personal mastery comes later, and never by pressure.
 
-**Goes with:** in Learning Together, [start by listening](/study-group-patterns-summary#start-by-listening) and [iteration retrospective](/study-group-patterns-summary#iteration-retrospective-learn-every-iteration-not-once-per-project)
+**Goes with:** in Learning Together, [start by listening](/learning-together#start-by-listening) and [iteration retrospective](/learning-together#iteration-retrospective-learn-every-iteration-not-once-per-project)
 
 *Source: original notes, on the later revised edition of The Fifth Discipline; the order to begin in is from Senge, The Fifth Discipline*
 

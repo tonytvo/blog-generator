@@ -696,7 +696,7 @@ Reading code and reading language use some of the same skills.
 - Swap code and summaries with a colleague. Studying a good solution with its reasons teaches beginners more than solving alone.
 - For a newcomer, ask for a **summary** of a class before you ask for a feature.
 
-**Goes with:** in Learning Together, [learning hour](/study-group-patterns-summary#learning-hour-a-short-session-held-often) and [ensemble working](/study-group-patterns-summary#ensemble-working-one-task-one-computer-the-whole-team)
+**Goes with:** in Learning Together, [learning hour](/learning-together#learning-hour-a-short-session-held-often) and [ensemble working](/learning-together#ensemble-working-one-task-one-computer-the-whole-team)
 
 *Source: Hermans*
 
