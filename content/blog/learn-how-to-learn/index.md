@@ -22,8 +22,8 @@ tags: ["productivity", "learning"]
 # Learning Together
 - [Learning Together](/learning-together)
 
-# Learning knowledge
-- [learning memory summary](/learning-memory)
+# Effective Learning
+- [Effective Learning](/effective-learning)
 
 # How to Read
 - [How to Read](/how-to-read)

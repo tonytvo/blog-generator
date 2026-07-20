@@ -1031,7 +1031,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **As a teacher:** find exercises that isolate one component. Plan a series at the right level, so people are neither bored nor overwhelmed.
 
-**More on practice:** [Effective Learning](/learning-memory)
+**More on practice:** [Effective Learning](/effective-learning)
 
 *Source: Bache, Technical Agile Coaching*
 
@@ -1389,7 +1389,7 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **You are running out of time:** cut content, not the [closing](#close-with-the-learners-talking).
 - **They liked it but don't use it:** practice on [real code](#coach-the-whole-team-not-one-person) the same week, and check in after two.
 - **They tried it and gave up:** talk about [the dip](#expect-to-get-slower-before-you-get-faster), and go back to an easier exercise.
-- **They forget it:** come back to it after a few days, and again after a few weeks. See [Effective Learning](/learning-memory).
+- **They forget it:** come back to it after a few days, and again after a few weeks. See [Effective Learning](/effective-learning).
 
 # References
 

@@ -17,7 +17,7 @@ tags: ["productivity", "learning"]
 - **Why do people and systems behave like this?** [incentives](#incentives-what-does-this-teach-people-to-do-next), [Gresham's law](#greshams-law), [game theory](#game-theory-what-will-the-others-do), [externalities](#externalities), [interdependence](#interdependence-whom-do-we-need), [emergence](#emergence), [complex adaptive systems](#complex-adaptive-systems), [chaos](#chaos-why-cant-we-predict-it)
 - **How do markets and work change?** [scarcity](#scarcity), [supply and demand](#supply-and-demand), [specialization](#specialization), [monopoly and competition](#monopoly-and-competition), [creative destruction](#creative-destruction), [bubbles](#bubbles)
 - **How do I get an idea across?** [audience](#audience-who-is-it-for), [genre](#genre-what-do-they-expect), [contrast](#contrast-compared-with-what), [framing](#framing-what-has-been-left-out), [rhythm](#rhythm-what-is-the-pace), [melody](#melody-what-ties-it-together), [representation](#representation-why-was-it-made-this-way), [balance](#balance), [plot](#plot-what-leads-to-what), [character](#character-who-is-telling-this), [setting](#setting-what-does-this-place-allow), [subtext](#subtext), [performance](#performance-what-changes-when-its-live)
-- **How do I think about a problem in a group, or decide in time?** See [wear six hats](/learning-memory#wear-six-hats) and [decide, and learn from it](/learning-memory#decide-and-learn-from-it).
+- **How do I think about a problem in a group, or decide in time?** See [wear six hats](/effective-learning#wear-six-hats) and [decide, and learn from it](/effective-learning#decide-and-learn-from-it).
 - **How do loops, delays and traps work?** See [Learning Organization](/learning-organization).
 
 **How to use this page:** find your question above and read that one section. Each ends with where it comes from. "Original notes" means what was on this page before. "Oakley notes" means notes that used to be on [learning how to learn](/learn-how-to-learn), taken from an online summary. Anything marked *added* comes from neither the notes nor the books. An example without that mark comes from the book.
@@ -66,7 +66,7 @@ Three things stop us from correcting our beliefs:
 
 **Example (added):** when the team that writes a service also answers its alerts, the distance disappears.
 
-**Goes with:** [the map is not the territory](#the-map-is-not-the-territory), [what fools you about what you know](/learning-memory#what-fools-you-about-what-you-know)
+**Goes with:** [the map is not the territory](#the-map-is-not-the-territory), [what fools you about what you know](/effective-learning#what-fools-you-about-what-you-know)
 
 *Source: Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts*
 
@@ -106,7 +106,7 @@ This table is added. It isn't from the books.
 - If it helps, ask why too, so that you know when to use it again.
 - At the start, the process matters more than the result.
 
-**Goes with:** [decide, and learn from it](/learning-memory#decide-and-learn-from-it), [reflect on what happened](/learning-memory#reflect-on-what-happened)
+**Goes with:** [decide, and learn from it](/effective-learning#decide-and-learn-from-it), [reflect on what happened](/effective-learning#reflect-on-what-happened)
 
 *Source: Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts; Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
 
@@ -118,7 +118,7 @@ This table is added. It isn't from the books.
 
 **Example (added):** a backend developer takes an evening class in drawing, and starts to notice what a diagram leaves out.
 
-**Goes with:** [why we stay wrong](#why-we-stay-wrong), [specialization](#specialization), [learn more than your passion](/learning-memory#learn-more-than-your-passion)
+**Goes with:** [why we stay wrong](#why-we-stay-wrong), [specialization](#specialization), [learn more than your passion](/effective-learning#learn-more-than-your-passion)
 
 *Source: Oakley notes (from a summary of Oakley, Sejnowski and McConville, Learning How to Learn)*
 
@@ -170,7 +170,7 @@ This table is added. It isn't from the books.
 
 **Example (added):** a new senior hire proposes a rewrite in the second week. Ask, "Which three past incidents explain why it's built this way?"
 
-**Goes with:** [work required to have an opinion](#work-required-to-have-an-opinion), [real knowledge and chauffeur knowledge](/learning-memory#real-knowledge-and-chauffeur-knowledge)
+**Goes with:** [work required to have an opinion](#work-required-to-have-an-opinion), [real knowledge and chauffeur knowledge](/effective-learning#real-knowledge-and-chauffeur-knowledge)
 
 *Source: original notes, from [Farnam Street](https://fs.blog/circle-of-competence/); Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts*
 
@@ -275,7 +275,7 @@ This table is added. It isn't from the books.
 
 **Example (added):** "We need microservices." What do we mean? Teams that can release separately. How do we know that the monolith prevents it? We don't. The shared test suite does.
 
-**Goes with:** [ask why five times](/learning-organization#ask-why-five-times), [ask better questions](/learning-memory#ask-better-questions)
+**Goes with:** [ask why five times](/learning-organization#ask-why-five-times), [ask better questions](/effective-learning#ask-better-questions)
 
 *Source: original notes; Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts*
 
@@ -582,7 +582,7 @@ This table is added. It isn't from the books.
 
 **Example (added):** "We need more developers." If finished work waits four days for review, new developers will only lengthen the queue.
 
-**Goes with:** [multiplying by zero](#multiplying-by-zero), [limits to growth](/learning-organization#limits-to-growth), [find out what is limiting you](/learning-memory#find-out-what-is-limiting-you)
+**Goes with:** [multiplying by zero](#multiplying-by-zero), [limits to growth](/learning-organization#limits-to-growth), [find out what is limiting you](/effective-learning#find-out-what-is-limiting-you)
 
 *Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics*
 
@@ -1166,7 +1166,7 @@ This table is added. It isn't from the books.
 
 **Example (added):** a two-week freeze before each release may date from the days of shipping CDs.
 
-**Goes with:** [make it small, and make it a habit](/learning-memory#make-it-small-and-make-it-a-habit)
+**Goes with:** [make it small, and make it a habit](/effective-learning#make-it-small-and-make-it-a-habit)
 
 *Source: Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
 
