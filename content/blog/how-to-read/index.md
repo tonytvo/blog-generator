@@ -18,18 +18,20 @@ tags: ["productivity", "learning"]
 - **How do I read faster?** [match your speed to the book](#match-your-speed-to-the-book), [use a pacer](#use-a-pacer), [the 4, 3, 2, 1 method](#the-4-3-2-1-method), [three habits that slow you down](#three-habits-that-slow-you-down)
 - **How do I find time to read?** [make it a daily choice](#make-it-a-daily-choice), [read in the gaps](#read-in-the-gaps), [match what you read to the moment](#match-what-you-read-to-the-moment), [read in pomodoros](#read-in-pomodoros)
 
+**Where this comes from:** each section ends with its source. "Original notes" means what was on this page before. They were collected from the books and articles listed in [References](#references). Anything marked *added* comes from neither.
+
 # Why read?
 
 ## What reading does for you
 
-- Reading and learning can be a "priceless opportunity to furnish your mind and enrich the quality of your life".
+- David Ogilvy called education "a priceless opportunity to furnish your mind and enrich the quality of your life". Shane Parrish says the same of reading.
 - Read to understand others and yourself better, to make fewer mistakes, to increase your knowledge and to find meaning.
 - Reading improves vocabulary, focus, memory and imagination.
 - Whatever you're working on, someone smarter than you has probably thought about your problem and put it into a book.
-- If you're a knowledge worker, you're paid to use your brain. It's in your best interest to make it as efficient as possible.
+- If you earn your living by thinking, a better mind is worth the effort.
 - If you program, understanding code takes almost 60 percent of your time, by one field study. Hardly anyone is taught how to read it.
 
-*Source: original notes; Hermans, The Programmer's Brain*
+*Source: original notes, partly from Shane Parrish, Farnam Street, [The Best Way to Find More Time to Read](https://fs.blog/finding-time-to-read/); Hermans, The Programmer's Brain*
 
 ## What we lose when we don't
 
@@ -41,7 +43,7 @@ Few things hold us back more, or take more of our productivity, prosperity, posi
 - We let technology do much of our critical thinking and reasoning for us.
 - The media package opinions so neatly that you can take one in whole and play it back, without having thought at all.
 
-*Source: original notes; Adler and Van Doren, How to Read a Book*
+*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book*
 
 ## Read for understanding, not only for information
 
@@ -56,7 +58,7 @@ Few things hold us back more, or take more of our productivity, prosperity, posi
 
 **Goes with:** [read books that are over your head](#read-books-that-are-over-your-head), [two tests of understanding](#two-tests-of-understanding)
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## Reading is active, like catching a ball
 
@@ -66,7 +68,7 @@ Few things hold us back more, or take more of our productivity, prosperity, posi
 - A book is a teacher who isn't there. When you ask it a question, **you have to answer it yourself**.
 - Reading should be a conversation between you and the author.
 
-*Source: Adler and Van Doren; original notes*
+*Source: Adler and Van Doren, How to Read a Book; original notes*
 
 ## The four questions to ask any book
 
@@ -79,7 +81,7 @@ These are the heart of the whole method. Keep them on a card and use it as a boo
 
 **Goes with:** [the fifteen rules on one page](#the-fifteen-rules-on-one-page), which show how to answer them
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## The four levels of reading
 
@@ -92,7 +94,7 @@ Each level includes the ones below it.
 
 **Where to go:** [Is this book worth my time?](#is-this-book-worth-my-time) for inspectional, [How do I read it deeply?](#how-do-i-read-it-deeply) for analytical, [How do I compare several books?](#how-do-i-compare-several-books) for syntopical.
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## Do the work before you have an opinion
 
@@ -101,7 +103,7 @@ Each level includes the ones below it.
 
 **Goes with:** [rule 9: don't criticize until you understand](#rule-9-dont-criticize-until-you-understand)
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Work Required to Have an Opinion](https://fs.blog/the-work-required-to-have-an-opinion/)*
 
 # Is this book worth my time?
 
@@ -123,7 +125,7 @@ Each level includes the ones below it.
 
 **Example:** this works on an unfamiliar code repository too. Read the README, the folders, the entry points and the tests, then dip in.
 
-*Source: original notes; Adler and Van Doren. The example is added.*
+*Source: original notes; Adler and Van Doren, How to Read a Book. The example is added.*
 
 ## Do a picture walk of a chapter
 
@@ -138,7 +140,7 @@ Look at:
 
 Preview the entire book this way before you read, not just one chapter at a time. When a problem doesn't give way, zone out for a while. That fits what is known about problem solving and creativity.
 
-*Source: original notes*
+*Source: original notes, from Avil Beckford, The Invisible Mentor, [summary of Learning How to Learn](https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/) by Oakley, Sejnowski and McConville*
 
 ## Skim a lot, read a few, reread the best
 
@@ -147,17 +149,17 @@ Preview the entire book this way before you read, not just one chapter at a time
 - When you lose interest, give it five more pages. Then skim the next chapter. If you're still not interested, put it down. It's the author's job to keep your attention.
 - You don't need to finish what you start.
 
-*Source: original notes*
+*Source: original notes, partly from Shane Parrish, Farnam Street, [on remembering what you read](https://fs.blog/remembering-what-you-read/)*
 
 ## Skip liberally, and ask why you skipped
 
-**Skip anything that doesn't interest you**, but do so intelligently. Return to it later and ask:
-- Why did I skip this? Did it offend me? Seem beneath me? Seem too difficult?
-- Did I arrive at that by thinking it through, or is it a bias inherited from my parents and others? Very often, "our" beliefs are not our own.
+**Skip what doesn't interest you**, but make a note of it. This is Tim Ferriss's rule for his own book. Go back later and ask:
+- What put me off? Was I offended, did I feel above it, or was it too hard?
+- Is that my own view, or one I took over from my parents or other people?
 
-This practice is how you create yourself instead of discovering yourself.
+Ferriss sees this as a way to shape who you become, not only to find out who you are.
 
-*Source: original notes*
+*Source: original notes, from Tim Ferriss, Tools of Titans*
 
 ## Match the effort to the book: the pyramid
 
@@ -167,7 +169,7 @@ This practice is how you create yourself instead of discovering yourself.
 
 **How to tell the last two apart:** go back to it. A good book seems smaller, because you have grown. A great one seems to have grown with you.
 
-*Source: Adler and Van Doren. The percentages are their estimates.*
+*Source: Adler and Van Doren, How to Read a Book. The percentages are their estimates.*
 
 ## Read books that are over your head
 
@@ -175,7 +177,7 @@ This practice is how you create yourself instead of discovering yourself.
 - A good hard book rewards you twice: you read better, and you understand the world and yourself better.
 - A bad book is hard too, but there is nothing in it to find.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Find your favorites and keep rereading them
 
@@ -183,7 +185,7 @@ This practice is how you create yourself instead of discovering yourself.
 - A test: which ten would you take to a desert island? The answer tells you about yourself.
 - The great books for you may not be the great books for someone else.
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 # How do I read it deeply?
 
@@ -202,7 +204,7 @@ This is called *superficial reading*, the second type of inspectional reading.
 
 **The exception:** in code, one unknown symbol can block everything. There, [look it up before you go back in](#activate-what-you-know-before-you-dig-in).
 
-*Source: original notes; Adler and Van Doren; Hermans*
+*Source: original notes; Adler and Van Doren, How to Read a Book; Hermans, The Programmer's Brain*
 
 ## Read the chapter in three steps
 
@@ -210,7 +212,7 @@ This is called *superficial reading*, the second type of inspectional reading.
 2. **Read with care.**
 3. **Active recall:** [close the book and pull out the key ideas](#recall-it-dont-reread-it).
 
-*Source: original notes*
+*Source: original notes, from Avil Beckford, The Invisible Mentor, [summary of Learning How to Learn](https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/) by Oakley, Sejnowski and McConville*
 
 ## The fifteen rules on one page
 
@@ -239,7 +241,7 @@ These are the rules of analytical reading. They describe an ideal. **You are a g
 14. Show where he is illogical.
 15. Show where his account is incomplete.
 
-*Source: Adler and Van Doren. Rules 1 to 4 were in the original notes.*
+*Source: Adler and Van Doren, How to Read a Book. Rules 1 to 4 were in the original notes.*
 
 ## Rule 1: know what kind of book it is
 
@@ -253,7 +255,7 @@ These are the rules of analytical reading. They describe an ideal. **You are a g
 
 **Goes with:** [How do I read different kinds of books?](#how-do-i-read-different-kinds-of-books)
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## Rules 2 and 3: say it in a sentence, then outline the parts
 
@@ -269,7 +271,7 @@ These are the rules of analytical reading. They describe an ideal. **You are a g
 
 **Example:** Aristotle sums up the *Odyssey* in a few lines about a man long away, his house in trouble, and his return. The rest, he says, is episode.
 
-*Source: Adler and Van Doren; original notes*
+*Source: Adler and Van Doren, How to Read a Book; original notes*
 
 ## Rule 4: find the question behind the book
 
@@ -281,7 +283,7 @@ You should be able to state the main question the book tries to answer. If it is
 
 **Watch out:** you want the problem the book tries to solve, not the author's private motives.
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## Rule 5: come to terms with the author
 
@@ -294,7 +296,7 @@ You should be able to state the main question the book tries to answer. If it is
 
 **Example:** half of the arguments about "microservices" or "unit test" are two people using one word for two things.
 
-*Source: Adler and Van Doren. The example is added.*
+*Source: Adler and Van Doren, How to Read a Book. The example is added.*
 
 ## Rule 6: find what the author claims
 
@@ -304,7 +306,7 @@ You should be able to state the main question the book tries to answer. If it is
 
 **Goes with:** [two tests of understanding](#two-tests-of-understanding)
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Two tests of understanding
 
@@ -316,7 +318,7 @@ Use them on any important claim.
 
 **Remember:** the person who says he knows what he thinks but cannot express it usually does not know what he thinks.
 
-*Source: Adler and Van Doren; original notes*
+*Source: Adler and Van Doren, How to Read a Book; original notes*
 
 ## Rule 7: find or build the arguments
 
@@ -329,7 +331,7 @@ Use them on any important claim.
 
 **Watch out:** look for missing steps. Some are left out because everyone knows them. Others are left out because you would challenge them.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Rule 8: check which problems got solved
 
@@ -340,7 +342,7 @@ Go back to the questions you found with [rule 4](#rule-4-find-the-question-behin
 
 Until now you have kept your mind open and your mouth shut. Now you may talk back.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Rule 9: don't criticize until you understand
 
@@ -351,7 +353,7 @@ Until now you have kept your mind open and your mouth shut. Now you may talk bac
 
 **Example:** in a design review, restate the proposal until its author says "yes, that's it". Then give your objection.
 
-*Source: Adler and Van Doren. The example is added.*
+*Source: Adler and Van Doren, How to Read a Book. The example is added.*
 
 ## Rules 10 and 11: disagree to learn, and give reasons
 
@@ -363,7 +365,7 @@ Until now you have kept your mind open and your mouth shut. Now you may talk bac
 
 **Added:** some disagreements are about values, and more information won't settle those.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Rules 12 to 15: the four ways a book can fail
 
@@ -377,7 +379,7 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 
 **Example:** use them as labels in a code review: missing context, wrong fact, broken logic, unhandled case. If a comment fits none, it's taste.
 
-*Source: Adler and Van Doren. The example is added.*
+*Source: Adler and Van Doren, How to Read a Book. The example is added.*
 
 ## Get outside help only after you've tried
 
@@ -388,7 +390,7 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 - **Commentaries and summaries.** Read the author's preface *before* the book, and other people's introductions *after* it. Otherwise you see only what they saw. A summary is good for two things: reminding you of a book you've read, and telling you whether one is relevant. That includes AI summaries.
 - **Reference books.** Know what you want to ask, where to look, how the work is organized, and whether it's the kind of thing that can be looked up at all. Use a dictionary for words and an encyclopedia for facts, not to settle opinions.
 
-*Source: Adler and Van Doren. The remark on AI is added.*
+*Source: Adler and Van Doren, How to Read a Book. The remark on AI is added.*
 
 # How do I read different kinds of books?
 
@@ -404,7 +406,7 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 
 **Added:** people do sincerely agree and still not act. Turn the advice into one small first step.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Stories and novels: read fast, and sink in
 
@@ -423,7 +425,7 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 
 You don't have to do anything afterward. A story is an end in itself.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Plays: direct them in your head
 
@@ -432,7 +434,7 @@ You don't have to do anything afterward. A story is an end in itself.
 - Read hard verse aloud, slowly, before you turn to the notes.
 - In Greek tragedy, the problem is time. Everything could be solved if there were enough of it. Would you have seen better?
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Poems: read it through, then read it aloud
 
@@ -442,7 +444,7 @@ You don't have to do anything afterward. A story is an end in itself.
 
 You don't need to know much about the poet. You need to read the poem many times. The great epics ask for more attention than anything else, and repay it.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## History: read more than one account
 
@@ -452,7 +454,7 @@ You don't need to know much about the poet. You need to read the poem many times
 - Ask: do people really act that way? Did he use his sources well?
 - **Read it to learn how people act in all times, especially now.**
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Biography: know who approved it
 
@@ -464,7 +466,7 @@ You don't need to know much about the poet. You need to read the poem many times
 
 To know the truth about a life, read several, including the person's own.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## News and current events: ask who is writing
 
@@ -479,7 +481,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 **Example:** ask these of a company's investor letter, or a vendor's benchmark.
 
-*Source: Adler and Van Doren. The example is added.*
+*Source: Adler and Van Doren, How to Read a Book. The example is added.*
 
 ## Science and mathematics: look for the problem
 
@@ -490,7 +492,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 - If you read mathematics for itself, read all of it with a pencil. If a science book has mathematics in it, you may skip: read the statements, glance at the proofs, and read the discussion.
 - With popular science, you depend on a reporter. Choose good ones.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Philosophy: find the question, then answer it yourself
 
@@ -502,7 +504,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 - For theology, or any book that rests on faith you don't share, treat its first principles as you would a mathematician's assumptions, and follow the reasoning.
 - Some books are read by a community as having one right reading, such as scripture for believers. The authors call reading the Bible as the Word of God the hardest problem in the whole field.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Social science: it's harder than it looks
 
@@ -516,7 +518,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 **Example:** in a popular book on work or parenting, label ten claims as data, story or opinion.
 
-*Source: Adler and Van Doren. The example is added.*
+*Source: Adler and Van Doren, How to Read a Book. The example is added.*
 
 # How do I compare several books?
 
@@ -527,7 +529,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 - **You are the master here, and the books serve your question.** When you read one book analytically, it's the other way round.
 - **The paradox:** you don't really know what your subject is until you've read the books. People write about "love" and mean a mother, God, cheese or a magnet.
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## Before you start: inspect every book on your list
 
@@ -536,7 +538,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 **The common mistake:** giving every book the same time. The good ones get too little and the poor ones too much. Reading a hundred books closely could take ten years.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## The five steps
 
@@ -546,7 +548,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 4. **Define the issues.** Ask a clear question that has several answers. Translate the answers into your terms and order them to one another. There's an issue only when two authors understand the question the same way and answer it differently. Seeing several perspectives helps you form an intelligent opinion.
 5. **Analyze the discussion.** It's presumptuous to expect a single unchallenged truth. The answer is in the conflict of opposing answers: who says what, and why they differ. The value is the discussion you have with these authors. Now you can have an informed opinion.
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes; Adler and Van Doren, How to Read a Book*
 
 ## Look at all sides, take no sides
 
@@ -554,7 +556,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 - **The safeguard:** go back to the texts often, and put the author's own words beside your summary.
 - An apparent disagreement can disappear once you set neutral terms. **Example:** Aristotle says the state is natural, and Rousseau says it rests on an agreement. Read closely, both say both.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 # How do I read code?
 
@@ -567,7 +569,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 **The sign:** if you feel the urge to write down values, your working memory is full. It isn't that you aren't smart enough.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Activate what you know before you dig in
 
@@ -580,7 +582,7 @@ This is the [picture walk](#do-a-picture-walk-of-a-chapter), for code.
 
 **Why it works:** experts do it. In one study, reviewers saw over 70 percent of the lines in the first 30 percent of their time.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Read from a focal point, not from top to bottom
 
@@ -593,7 +595,7 @@ This is how you get from what the lines do to **what the author intended**.
 
 **Watch out:** you can understand every line and still miss the plan. Dependency injection often causes this, because it scatters the places where you would start.
 
-*Source: Hermans, after Jonathan Sillito and Nancy Pennington*
+*Source: Hermans, The Programmer's Brain, after Jonathan Sillito and Nancy Pennington*
 
 ## Look for beacons, and read in chunks
 
@@ -602,7 +604,7 @@ This is how you get from what the lines do to **what the author intended**.
 
 **Practice:** take a function you don't know. Each time you have an "aha", write down what caused it. Was it code or natural language? About the domain, or about what the code does?
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Give each variable a role
 
@@ -621,11 +623,11 @@ When you can't see what a variable is for, ask which of these eleven it is.
 
 **What you gain:** groups of roles reveal the program. A stepper with a most wanted holder is a search.
 
-*Source: Hermans, after Jorma Sajaniemi*
+*Source: Hermans, The Programmer's Brain, after Jorma Sajaniemi*
 
 ## Draw a dependency graph when the structure confuses you
 
-Print the code, or mark up a PDF.
+Print the code, or mark it up on screen.
 1. Circle all the variables.
 2. Link the same or similar ones.
 3. Circle all method and function calls, in a second color.
@@ -635,7 +637,7 @@ Print the code, or mark up a PDF.
 
 Then start at an entry point and **follow the lines** instead of searching.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Fill in a state table when the calculation confuses you
 
@@ -648,7 +650,7 @@ On the second read, use the table for the values and think about the whole. [Pyt
 
 **Goes with:** the dependency graph. One shows how the code is organized, the other what it computes.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Rewrite it so that you can read it
 
@@ -662,7 +664,7 @@ Do it on a scratch branch. Throw it away when you understand, and merge only wha
 
 **Remember:** "readable" depends on the reader. There's no shame in translating.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Seven reading strategies that work on code too
 
@@ -675,7 +677,7 @@ Reading code and reading language use some of the same skills.
 - **Questioning:** what are the five central concepts? What did the author decide, why, and what else could he have done?
 - **Summarizing:** write down its goal, most important lines, concepts and decisions. That may be the missing documentation.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Practice by writing it from memory
 
@@ -687,7 +689,7 @@ Reading code and reading language use some of the same skills.
 
 **Why it works:** you remember what you can chunk. In a famous experiment, chess masters remembered real positions far better than average players, and random ones no better.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Read code with other people
 
@@ -698,7 +700,7 @@ Reading code and reading language use some of the same skills.
 
 **Goes with:** in Learning Together, [learning hour](/learning-together#learning-hour-a-short-session-held-often) and [ensemble working](/learning-together#ensemble-working-one-task-one-computer-the-whole-team)
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Leave it easier for the next reader
 
@@ -708,7 +710,7 @@ You're a good judge right after you've understood it.
 - Use known design patterns, and name them. They only help readers who know them.
 - If you had a wrong belief about the code, add a test that would have caught it.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 # What notes should I take?
 
@@ -720,7 +722,7 @@ You're a good judge right after you've understood it.
 
 Listen with intent, write notes you can understand later, and use your own words whenever possible.
 
-*Source: original notes*
+*Source: original notes, from Kwik, Limitless*
 
 ## Mark the book
 
@@ -744,7 +746,7 @@ You bought it, it's your property, so [write in the margins](https://fs.blog/mar
 
 **When not to:** on the [first, straight-through reading](#read-a-hard-book-straight-through-first).
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes, partly from Shane Parrish, Farnam Street; Adler and Van Doren, How to Read a Book*
 
 ## Take different notes at each level
 
@@ -752,7 +754,7 @@ You bought it, it's your property, so [write in the margins](https://fs.blog/mar
 - **When you read deeply, take conceptual notes.** What does the author mean, and what do you think now?
 - **When you compare books, take notes on the discussion.** Who disagrees with whom, and about what? Use separate sheets.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Capture and create
 
@@ -762,7 +764,7 @@ Fold the paper into two columns.
 
 Handwriting beats typing, because it takes more effort and makes you process the information immediately.
 
-*Source: original notes*
+*Source: original notes, from Kwik, Limitless*
 
 ## The blank sheet
 
@@ -776,7 +778,7 @@ Handwriting beats typing, because it takes more effort and makes you process the
 
 **Why it works:** the blank sheet primes your brain for what you're about to read, and shows you what you're learning.
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Blank Sheet](https://fs.blog/blank-sheet/)*
 
 ## Conventional notes
 
@@ -788,13 +790,13 @@ Handwriting beats typing, because it takes more effort and makes you process the
 
 **Remember:** writing is the process by which we often discover that we don't know what we're talking about.
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street, [A Helpful Guide to Reading Better](https://fs.blog/reading/)*
 
 ## Audio journal
 
 - To do: this needs more research.
 
-*Source: original notes*
+*Source: an idea to look into, with no source yet*
 
 # How do I remember what I read?
 
@@ -807,7 +809,7 @@ Handwriting beats typing, because it takes more effort and makes you process the
 
 **Why it works:** each time you pull an idea out, it's easier to find next time. How well something is *stored* and how easily you can *reach* it are two different things. "It's on the tip of my tongue" means it's stored and you can't reach it. Seeing it again doesn't fix that. Recalling it does.
 
-*Source: original notes; Hermans*
+*Source: original notes, partly from Avil Beckford, The Invisible Mentor, [summary of Learning How to Learn](https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/) by Oakley, Sejnowski and McConville; Hermans, The Programmer's Brain*
 
 ## Beware the illusion of competence
 
@@ -816,7 +818,7 @@ Handwriting beats typing, because it takes more effort and makes you process the
 - Notes and a few helpful words are great. Then test yourself.
 - To master a new subject, **interleave**: jump between different problems and situations, using different techniques and strategies.
 
-*Source: original notes*
+*Source: original notes, from Avil Beckford, The Invisible Mentor, [summary of Learning How to Learn](https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/) by Oakley, Sejnowski and McConville*
 
 ## Space it out
 
@@ -825,7 +827,7 @@ Handwriting beats typing, because it takes more effort and makes you process the
 - Review your notes and highlights often, with an app such as [Readwise](https://readwise.io).
 - Practice makes it permanent.
 
-*Source: original notes; Hermans*
+*Source: original notes; Hermans, The Programmer's Brain*
 
 ## Connect it to what you know
 
@@ -837,7 +839,7 @@ New ideas are easier to find again when they are tied to old ones. For any new i
 
 Build on what you already learned.
 
-*Source: Hermans; original notes*
+*Source: Hermans, The Programmer's Brain; original notes*
 
 ## Make flashcards for what you keep looking up
 
@@ -850,7 +852,7 @@ Build on what you already learned.
 
 **The habit:** try to remember for half a minute before you search.
 
-*Source: Hermans*
+*Source: Hermans, The Programmer's Brain*
 
 ## Sleep on it
 
@@ -863,7 +865,7 @@ Build on what you already learned.
 
 **What happens:** neurons are throughout your body, not just in your brain. When you learn something new, practice it and get enough sleep, you grow new dendritic spines and synaptic links. The more you do this, the more it happens.
 
-*Source: original notes*
+*Source: original notes, from Avil Beckford, The Invisible Mentor, [summary of Learning How to Learn](https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/) by Oakley, Sejnowski and McConville*
 
 # How do I read faster?
 
@@ -877,7 +879,7 @@ Build on what you already learned.
 
 **Example:** in the Declaration of Independence, the list of facts can go quickly. The first two paragraphs deserve very slow reading.
 
-*Source: Adler and Van Doren*
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Use a pacer
 
@@ -885,7 +887,7 @@ Build on what you already learned.
 - Use your finger for a book or a phone, and the mouse on a computer.
 - Move it a little faster than is comfortable, and keep up.
 
-*Source: original notes; Adler and Van Doren*
+*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book*
 
 ## The 4, 3, 2, 1 method
 
@@ -895,7 +897,7 @@ A ten-minute exercise.
 3. When the time is up, mark where you stopped.
 4. Go back to where you started. Set the timer for 3 minutes, then 2, then 1. Each time, try to reach the same point.
 
-*Source: original notes*
+*Source: original notes, from Kwik, Limitless*
 
 ## Three habits that slow you down
 
@@ -907,28 +909,28 @@ A ten-minute exercise.
 
 **Added:** Adler recommends curing these habits too. But later research suggests that going back and the inner voice often help you understand, and that large gains in speed usually cost comprehension. So on a hard book, let yourself go back.
 
-*Source: original notes; Adler and Van Doren. The caution is from general knowledge and hasn't been checked against studies.*
+*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book. The caution is from general knowledge and hasn't been checked against studies.*
 
 # How do I find time to read?
 
 ## Make it a daily choice
 
-- **Finding time to read boils down to choices about how you allocate your time.**
-- **Reading isn't something to be done once a week to check a box. It's something to do every day.**
+- **You find time to read by choosing it over something else.**
+- **Make it a daily habit, not a weekly chore.**
 
-**What gets in the way of reading?** Avoid time spent on:
+**What gets in the way?** Shane Parrish keeps the time he spends on these low:
 - commuting
 - shopping
 - watching TV
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Best Way to Find More Time to Read](https://fs.blog/finding-time-to-read/)*
 
 ## Read in the gaps
 
 - Combine reading with idle time: waiting for a bus, a taxi or your flight, on the train, on the plane.
 - When you're not reading, think about what you have just read, such as in the checkout line at the grocery store.
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Best Way to Find More Time to Read](https://fs.blog/finding-time-to-read/)*
 
 ## Match what you read to the moment
 
@@ -936,102 +938,109 @@ A ten-minute exercise.
 - **Early in the evening, around 8 or 9:** something that needs no interruptions.
 - **Before going to bed:** something light, or something that takes more thought, to ponder while you fall asleep.
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Best Way to Find More Time to Read](https://fs.blog/finding-time-to-read/)*
 
 ## Read in pomodoros
 
-The optimal time for a task is 25 minutes, followed by a 5-minute break. Each 25-minute chunk is called a "pomodoro".
+The optimal time for a task is 25 minutes, followed by a 5-minute break. Each 25-minute chunk is called a "pomodoro". The technique is Francesco Cirillo's.
 
 **If someone interrupts:** write one line on what you were thinking before you look up. After an interruption, it took programmers about a quarter of an hour to get back to editing code.
 
-*Source: original notes; Hermans*
+*Source: original notes; Hermans, The Programmer's Brain*
 
 # Quotes
 
-"Marking a book is literally an experience of your differences or agreements with the author. It is the highest respect you can pay him"
+*Each quote is followed by who said it. "Not traced" means that no reliable source was found.*
 
-"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do"
+"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do" — Charlie Munger
 
-"Doing the work required to hold on opinion means you can argue against yourself better than others can."
+"Doing the work required to hold an opinion means you can argue against yourself better than others can." — Shane Parrish, Farnam Street, on Munger's idea
 
-"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital"
+"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital" — Warren Buffett, 1996 letter to Berkshire Hathaway shareholders
 
-"Teach thy tongue to say I do not know, and thou shalt progress"
+"Teach thy tongue to say I do not know, and thou shalt progress" — Maimonides, as quoted by Farnam Street
 
-"I'm no genius, I'm smart in spots - but I stay around those spots."
+"I'm no genius, I'm smart in spots - but I stay around those spots." — Tom Watson Sr. of IBM
 
-"any fool can know. The point is to understand"
+"any fool can know. The point is to understand" — author not traced. It is often credited to Albert Einstein, but no evidence was found that he said it
 
-"it takes one to know one"
+"it takes one to know one" — a saying
 
-**"the first principle is that you must not fool yourself, and you're the easiest person to fool"**
+**"the first principle is that you must not fool yourself, and you're the easiest person to fool"** — Richard Feynman
 
-**True experts recognize the limits of what they know what what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".**
+**True experts recognize the limits of what they know and what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".** — Shane Parrish, Farnam Street
 
-**"Skim a lot of books, read a few. Immediately re-read the best ones twice."**
+**"Skim a lot of books, read a few. Immediately re-read the best ones twice."** — author not traced
 
-**The blank sheet primes your brain for what you're about to read and shows you what you're learning**
+**The blank sheet primes your brain for what you're about to read and shows you what you're learning** — Shane Parrish, Farnam Street
 
-**reading a book should be a conversation between you and the author**
+**reading a book should be a conversation between you and the author** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.**
+**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**marking a book is literally an expression of your differences or your agreements with the author. It is the highest respect you can pay him**
+**marking a book is literally an expression of your differences or your agreements with the author. It is the highest respect you can pay him** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-"priceless opportunity to furnish your mind and enrich the quality of your life"
+"priceless opportunity to furnish your mind and enrich the quality of your life" — David Ogilvy, on education
 
-"The rich invest in time, the poor invest in money"
+"The rich invest in time, the poor invest in money" — Warren Buffett
 
-"Men who have made these discoveries before us are not our masters, but our guides"
+"Men who have made these discoveries before us are not our masters, but our guides" — Seneca, *Letters from a Stoic*, letter 33
 
-"go to bed smarter than when you woke up"
+"go to bed smarter than when you woke up" — Charlie Munger
 
-"we don't read other people's opinions. We want to get the facts, and then think"
+"we don't read other people's opinions. We want to get the facts, and then think" — Warren Buffett
 
-"when it comes to reading, you don't need to finish what you start"
+"when it comes to reading, you don't need to finish what you start" — author not traced
 
-"The pencil," he argues, "becomes the sign of your alertness while you read"
+"The pencil," he argues, "becomes the sign of your alertness while you read" — Mortimer J. Adler
 
-The person who says he knows what he thinks but cannot express it usually does not know what he thinks.
+The person who says he knows what he thinks but cannot express it usually does not know what he thinks. — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**"borrow liberally, combine uniquely, and create your bespoke blueprint."**
+**"borrow liberally, combine uniquely, and create your bespoke blueprint."** — Tim Ferriss, *Tools of Titans*
 
-**"first you make your habits and then your habits make you"**
+**"first you make your habits and then your habits make you"** — a saying that Jim Kwik often uses
 
-**"anything is good for your heart is good for you head"**
+**anything that is good for your heart is good for your head** — used by Jim Kwik
 
-**lifelong learning adds years to your life and life to your years**
+**lifelong learning adds years to your life and life to your years** — used by Jim Kwik
 
-TEAM: Together Everyone Achieve More
+TEAM: Together Everyone Achieve More — a saying
 
-be kind to yourself
+be kind to yourself — a saying
 
-learning is not solo, it's social
+learning is not solo, it's social — used by Jim Kwik
 
-genius leaves clues
+genius leaves clues — used by Jim Kwik
 
-"What I hear, I forget. What I see, I remember. What I do, I understand"
+"What I hear, I forget. What I see, I remember. What I do, I understand" — a proverb. It is often credited to Confucius, but is closer to a passage by Xunzi
 
-there's no failure, only failure to learn.
+there's no failure, only failure to learn. — Jim Kwik, *Limitless*
 
-practice makes progress
+practice makes progress — a saying
 
-to understand is to know what to do
+to understand is to know what to do — author not traced
 
-"the key to better comprehension is asking better questions"
+"the key to better comprehension is asking better questions" — author not traced
 
-you shall receive when you ask questions
+you shall receive when you ask questions — author not traced
 
 # References
 - Mortimer J. Adler and Charles Van Doren, *How to Read a Book*, revised edition, 1972
 - Felienne Hermans, *The Programmer's Brain*, 2021
-- https://home.mindvalley.com/quests/en/superbrain
-- https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
-- https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c
-- https://fs.blog/the-art-of-reading-how-to-be-a-demanding-reader/
-- https://fs.blog/the-work-required-to-have-an-opinion/
-- https://fs.blog/how-to-read-a-book/
-- https://fs.blog/circle-of-competence/
-- https://fs.blog/reading/
-- https://fs.blog/the-buffett-formula/
-- https://theartofliving.com/how-to-read-a-book-summary/
+- Jim Kwik, *Limitless*, 2020
+- Tim Ferriss, *Tools of Titans*, 2016
+- Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*, 2018 (through a summary)
+- Jim Kwik, Superbrain, a Mindvalley course: https://home.mindvalley.com/quests/en/superbrain
+- Arlo Belshee, Learning Faster and More Deeply: https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
+- Michael Simmons, This Is Exactly How You Should Train Yourself to Be Smarter: https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c
+- Shane Parrish, Farnam Street, The Art of Reading: How to Be a Demanding Reader: https://fs.blog/the-art-of-reading-how-to-be-a-demanding-reader/
+- Shane Parrish, Farnam Street, The Work Required to Have an Opinion: https://fs.blog/the-work-required-to-have-an-opinion/
+- Shane Parrish, Farnam Street, summary of Adler's How to Read a Book: https://fs.blog/how-to-read-a-book/
+- Shane Parrish, Farnam Street, Circle of Competence: https://fs.blog/circle-of-competence/
+- Shane Parrish, Farnam Street, A Helpful Guide to Reading Better: https://fs.blog/reading/
+- Shane Parrish, Farnam Street, The Buffett Formula: https://fs.blog/the-buffett-formula/
+- The Art of Living, summary of How to Read a Book: https://theartofliving.com/how-to-read-a-book-summary/
+- Shane Parrish, Farnam Street, The Best Way to Find More Time to Read: https://fs.blog/finding-time-to-read/
+- Shane Parrish, Farnam Street, on remembering what you read: https://fs.blog/remembering-what-you-read/
+- Shane Parrish, Farnam Street, The Blank Sheet: https://fs.blog/blank-sheet/
+- Avil Beckford, The Invisible Mentor, summary of Learning How to Learn: https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/

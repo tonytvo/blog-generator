@@ -19,7 +19,7 @@ tags: ["productivity", "learning"]
 - **How do I help others learn?** [when you teach](#when-you-teach), [when you train people at work](#when-you-train-people-at-work), [when you're a parent](#when-youre-a-parent)
 - **How do I read faster, take notes or read a book?** See [How to Read](/how-to-read).
 
-**How to use this page:** find your question above and read that one section. Each ends with the book it comes from. "Original notes" means what was on this page before, "earlier notes" means the *Make It Stick* notes that used to be on [Learning Organization](/learning-organization). They aren't from the book itself. "Oakley notes" means the notes that used to be on [learning how to learn](/learn-how-to-learn). They come mostly from online summaries of two books by Barbara Oakley and her co-authors, and haven't been checked against the books. Anything marked *added* comes from neither the notes nor the books.
+**How to use this page:** find your question above and read that one section. Each ends with the book it comes from. "Original notes" means what was on this page before, "earlier notes" means the *Make It Stick* notes that used to be on [Learning Organization](/learning-organization). They aren't from the book itself. "Oakley notes" means the notes that used to be on [learning how to learn](/learn-how-to-learn). They come mostly from online summaries of two books by Barbara Oakley and her co-authors: Ivaylo Durmonski's and Avil Beckford's for *Learning How to Learn*, and one that wasn't traced for *Learn Like a Pro*. They haven't been checked against the books. Anything marked *added* comes from neither the notes nor the books.
 
 - Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick*, explains what makes learning last, with the studies behind it.
 - Jim Kwik, *Limitless*, helps you get started: mindset, motivation and methods.
@@ -30,14 +30,14 @@ tags: ["productivity", "learning"]
 
 ## What learning gives you
 
-- It furnishes your mind and enriches your life.
+- It furnishes your mind and enriches your life, as David Ogilvy put it.
 - You understand other people and yourself better, and find meaning.
 - You make fewer mistakes, and you know more.
 - Reading in particular builds vocabulary, focus, memory and imagination.
 - Whatever you're working on, someone smarter than you has probably thought about it and put it in a book.
 - **Learning to learn makes all other learning easier.** Kwik compares it with a genie: if you had one wish, you'd ask for more wishes.
 
-*Source: original notes; Kwik, Limitless*
+*Source: original notes, partly from Shane Parrish, Farnam Street, [The Best Way to Find More Time to Read](https://fs.blog/finding-time-to-read/); Kwik, Limitless*
 
 ## What learning is
 
@@ -66,7 +66,7 @@ There are [two types of knowledge](https://fs.blog/two-types-of-knowledge/), kno
 
 **Goes with:** [teach it to someone](#teach-it-to-someone), [what fools you about what you know](#what-fools-you-about-what-you-know)
 
-*Source: original notes*
+*Source: original notes, from Shane Parrish, Farnam Street (linked above). The chauffeur story is one that Charlie Munger tells*
 
 ## What pulls us away from learning
 
@@ -124,6 +124,8 @@ What takes you from the third stage to the fourth is practice.
 ## Find out what is limiting you
 
 ![mindset-motivation-method](./3m-models.jpg)
+
+*Image: the Limitless Model, from Jim Kwik, Limitless*
 
 **The idea:** when you're stuck, don't just push harder. Ask which of three things is missing.
 
@@ -291,6 +293,8 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 
 ![habits for studies](./studies-habits.jpg)
 
+*Image: based on Jim Kwik's list. Its creator hasn't been traced*
+
 **The idea:** pulling something out of memory strengthens it. Looking at it again doesn't. A child strings cranberries and they slip off the end, because there's no knot. **Recall ties the knot.**
 
 **How to do it**
@@ -427,7 +431,7 @@ The discomfort is the learning. **Trust the process**, said Michael Young, a med
 
 **Example (added):** compare a database index with the index of a book, then ask where the comparison breaks.
 
-*Source: original notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); probably from a summary of Oakley and Schewe, Learn Like a Pro; Brown, Roediger and McDaniel, Make It Stick; Kwik, Limitless*
+*Source: original notes; Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro); Brown, Roediger and McDaniel, Make It Stick; Kwik, Limitless*
 
 ## Teach it to someone
 
@@ -647,7 +651,9 @@ This is the list from the original notes. Most steps are explained above or on [
 
 ![super brain yoga](./superbrain-yoga.jpeg)
 
-*Source: original notes*
+*Image: wikiHow*
+
+*Source: original notes, partly from Shane Parrish, Farnam Street, [on remembering what you read](https://fs.blog/remembering-what-you-read/); Kwik, Limitless*
 
 # How do I remember names, lists and facts?
 
@@ -731,6 +737,8 @@ Learn these twenty pegs once. Then hang any list on them.
 - *Make It Stick* gives a rhyming version: one is a bun, two is a shoe, three is a tree.
 
 ![brain food association](./brain-food-association.jpg)
+
+*Image: based on Jim Kwik's list. Its creator hasn't been traced*
 
 *Source: original notes; Brown, Roediger and McDaniel, Make It Stick*
 
@@ -824,7 +832,7 @@ Learn these twenty pegs once. Then hang any list on them.
 
 **Goes with:** [get unstuck](#get-unstuck), [find flow](#find-flow)
 
-*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); probably from a summary of Oakley and Schewe, Learn Like a Pro*
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro)*
 
 ## Protect your focus from your phone and other interruptions
 
@@ -1019,7 +1027,7 @@ Decide when you'll stop studying or working. When you know that you have from he
 
 **Goes with:** [make it small, and make it a habit](#make-it-small-and-make-it-a-habit)
 
-*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); probably from a summary of Oakley and Schewe, Learn Like a Pro*
+*Source: Oakley notes (from summaries of Oakley, Sejnowski and McConville, Learning How to Learn); Oakley notes (probably from a summary of Oakley and Schewe, Learn Like a Pro)*
 
 ## Practice at the edge of what you can do
 
@@ -1064,6 +1072,8 @@ You'll often see that the thought isn't a truth, but a fear, a worry or a critic
 ## Ten steps to a better memory
 
 ![10 food for brains](./10-food-for-brain.jpg)
+
+*Image: based on Jim Kwik's list. Its creator hasn't been traced*
 
 1. **Eat well.** The list: blueberries, avocado, broccoli, coconut oil, eggs, leafy greens, salmon and sardines, turmeric, walnuts and dark chocolate. Kwik's own list has water in place of coconut oil. Food rich in vitamins, minerals and antioxidants protects the brain from the waste that is made when the body uses oxygen.
 2. **[Answer negative thoughts](#answer-your-negative-thoughts-ants)** and complain less.
@@ -1229,93 +1239,95 @@ Look at a problem one way at a time. In a group, everyone wears the same hat. Th
 
 # Quotes
 
-"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do"
+*Each quote is followed by who said it. "Not traced" means that no reliable source was found.*
 
-"Doing the work required to hold on opinion means you can argue against yourself better than others can."
+"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do" — Charlie Munger
 
-"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital"
+"Doing the work required to hold an opinion means you can argue against yourself better than others can." — Shane Parrish, Farnam Street, on Munger's idea
 
-"Teach thy tongue to say I do not know, and thou shalt progress"
+"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital" — Warren Buffett, 1996 letter to Berkshire Hathaway shareholders
 
-"I'm no genius, I'm smart in spots - but I stay around those spots."
+"Teach thy tongue to say I do not know, and thou shalt progress" — Maimonides, as quoted by Farnam Street
 
-"any fool can know. The point is to understand"
+"I'm no genius, I'm smart in spots - but I stay around those spots." — Tom Watson Sr. of IBM
 
-"it takes one to know one"
+"any fool can know. The point is to understand" — author not traced. It is often credited to Albert Einstein, but no evidence was found that he said it
 
-**"the first principle is that you must not fool yourself, and you're the easiest person to fool"**
+"it takes one to know one" — a saying
 
-**True experts recognize the limits of what they know what what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".**
+**"the first principle is that you must not fool yourself, and you're the easiest person to fool"** — Richard Feynman
 
-**Skim a lot of books, read a few. Immediately re-read the best ones twice.**
+**True experts recognize the limits of what they know and what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".** — Shane Parrish, Farnam Street
 
-**The blank sheet primes your brain for what you're about to read and shows you what you're learning**
+**Skim a lot of books, read a few. Immediately re-read the best ones twice.** — author not traced
 
-**reading a book should be a conversation between you and the author**
+**The blank sheet primes your brain for what you're about to read and shows you what you're learning** — Shane Parrish, Farnam Street
 
-**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.**
+**reading a book should be a conversation between you and the author** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-"priceless opportunity to furnish your mind and enrich the quality of your life"
+**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-"The rich invest in time, the poor invest in money"
+"priceless opportunity to furnish your mind and enrich the quality of your life" — David Ogilvy, on education
 
-"Men who have made these discoveries before us are not our masters, but our guides"
+"The rich invest in time, the poor invest in money" — Warren Buffett
 
-"go to bed smarter than when you woke up"
+"Men who have made these discoveries before us are not our masters, but our guides" — Seneca, *Letters from a Stoic*, letter 33
 
-"we don't read other people's opinions. We want to get the facts, and then think"
+"go to bed smarter than when you woke up" — Charlie Munger
 
-"The pencil," he argues, "becomes the sign of your alertness while you read"
+"we don't read other people's opinions. We want to get the facts, and then think" — Warren Buffett
 
-The person who says he knows what he thinks but cannot express it usually does not know what he thinks.
+"The pencil," he argues, "becomes the sign of your alertness while you read" — Mortimer J. Adler
 
-**borrow liberally, combine uniquely, and create your bespoke blueprint.**
+The person who says he knows what he thinks but cannot express it usually does not know what he thinks. — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**first you make your habits and then your habits make you**
+**borrow liberally, combine uniquely, and create your bespoke blueprint.** — Tim Ferriss, *Tools of Titans*
 
-**anything is good for your heart is good for you head**
+**first you make your habits and then your habits make you** — a saying that Jim Kwik often uses
 
-**lifelong learning adds years to your life and life to your years**
+**anything that is good for your heart is good for your head** — used by Jim Kwik
 
-TEAM: Together Everyone Achieve More
+**lifelong learning adds years to your life and life to your years** — used by Jim Kwik
 
-be kind to yourself
+TEAM: Together Everyone Achieve More — a saying
 
-learning is not solo, it's social
+be kind to yourself — a saying
 
-genius leaves clues
+learning is not solo, it's social — used by Jim Kwik
 
-"What I hear, I forget. What I see, I remember. What I do, I understand"
+genius leaves clues — used by Jim Kwik
 
-there's no failure, only failure to learn.
+"What I hear, I forget. What I see, I remember. What I do, I understand" — a proverb. It is often credited to Confucius, but is closer to a passage by Xunzi
 
-practice makes progress
+there's no failure, only failure to learn. — Jim Kwik, *Limitless*
 
-to understand is to know what to do
+practice makes progress — a saying
 
-"the key to better comprehension is asking better questions"
+to understand is to know what to do — author not traced
 
-you shall receive when you ask questions
+"the key to better comprehension is asking better questions" — author not traced
 
-“It’s easy to believe that you should only concentrate on subjects that come easily for you. But my story reveals that you can do well in subjects you don’t even like. The truth is, it’s okay to follow your passions. But I also found that broadening my passions opened many wonderful opportunities. Learning new subjects I didn’t think I could do turned out to be an adventure!” Barbara Oakley
+you shall receive when you ask questions — author not traced
 
-“The neuron-aliens are like friends who become better friends because they talk a lot… Researchers often use the phrase “Neurons that fire together, wire together.” You can think of the “wiring together” as creating a set of brain-links. Learning something new means creating new or stronger links in your brain. A new set of brain-links!” Barbara Oakley
+“It’s easy to believe that you should only concentrate on subjects that come easily for you. But my story reveals that you can do well in subjects you don’t even like. The truth is, it’s okay to follow your passions. But I also found that broadening my passions opened many wonderful opportunities. Learning new subjects I didn’t think I could do turned out to be an adventure!” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“The fact that trails in your brain can change and grow is called neuroplasticity. (It’s pronounced “new-row-plas-TI-sity.”) This fancy word just means that your neurons are like clay you can mold. That is, your neurons can change. This is why you can change!” Barbara Oakley
+“The neuron-aliens are like friends who become better friends because they talk a lot… Researchers often use the phrase “Neurons that fire together, wire together.” You can think of the “wiring together” as creating a set of brain-links. Learning something new means creating new or stronger links in your brain. A new set of brain-links!” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“In any case, your octopus can get tired. It can hold on to information for just a little while—maybe ten to fifteen seconds. Then the information begins to slip away unless you concentrate or repeat it to hold it in mind.” Barbara Oakley
+“The fact that trails in your brain can change and grow is called neuroplasticity. (It’s pronounced “new-row-plas-TI-sity.”) This fancy word just means that your neurons are like clay you can mold. That is, your neurons can change. This is why you can change!” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“Basically, Nelson tells himself corny visual jokes that help him remember. You’ll be amazed by how easy it is to remember things when you have a goofy way of remembering them. And it’s fun making them up!” Barbara Oakley
+“In any case, your octopus can get tired. It can hold on to information for just a little while—maybe ten to fifteen seconds. Then the information begins to slip away unless you concentrate or repeat it to hold it in mind.” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“You create and strengthen sets of brain-links through deliberate practice. That’s focused, repeated work on the more difficult parts of a concept. Don’t waste much time on the easy stuff that you already know.” Barbara Oakley
+“Basically, Nelson tells himself corny visual jokes that help him remember. You’ll be amazed by how easy it is to remember things when you have a goofy way of remembering them. And it’s fun making them up!” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“Everybody’s different. That’s why it’s important to become your own personal learning scientist. You can see what works best in your learning. Think like a scientist and start looking for patterns in what works and what doesn’t work for you.” Barbara Oakley
+“You create and strengthen sets of brain-links through deliberate practice. That’s focused, repeated work on the more difficult parts of a concept. Don’t waste much time on the easy stuff that you already know.” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“I realized that by only following my passion, I didn’t have many choices.” Barbara Oakley
+“Everybody’s different. That’s why it’s important to become your own personal learning scientist. You can see what works best in your learning. Think like a scientist and start looking for patterns in what works and what doesn’t work for you.” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“Learning means linking dendritic spines with adjacent neurons to form neural connections in long-term memory.”
+“I realized that by only following my passion, I didn’t have many choices.” — Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*
 
-“Ten hours of learning crammed into one day are not nearly as effective as ten hours of learning spaced out over ten days.”
+“Learning means linking dendritic spines with adjacent neurons to form neural connections in long-term memory.” — probably Barbara Oakley and Olav Schewe, *Learn Like a Pro*
+
+“Ten hours of learning crammed into one day are not nearly as effective as ten hours of learning spaced out over ten days.” — probably Barbara Oakley and Olav Schewe, *Learn Like a Pro*
 
 # Todo
 - read blog from Arlo and update this blog accordingly.
@@ -1329,27 +1341,29 @@ you shall receive when you ask questions
 - Jim Kwik, *Limitless: Upgrade Your Brain, Learn Anything Faster, and Unlock Your Exceptional Life*, 2020
 - Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn: How to Succeed in School Without Spending All Your Time Studying*, 2018 (through summaries)
 - Barbara Oakley and Olav Schewe, *Learn Like a Pro: Science-Based Tools to Become Better at Anything*, 2021 (through a summary)
-- https://home.mindvalley.com/quests/en/superbrain
-- https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
-- https://www.visualcapitalist.com/12-ways-smarter-mental-models/
-- https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c
-- https://fs.blog/the-art-of-reading-how-to-be-a-demanding-reader/
-- https://fs.blog/the-work-required-to-have-an-opinion/
-- https://fs.blog/how-to-read-a-book/
-- https://fs.blog/circle-of-competence/
-- https://fs.blog/reading/
-- https://fs.blog/the-buffett-formula/
-- https://waiyancan.com/limitless-upgrade-your-brain-jim-kwik-summary/
-- https://www.getstoryshots.com/books/limitless-summary/
-- https://www.sitrakaratsimba.com/limitless-upgrade-your-brain-learn-anything-faster-and-unlock-your-exceptional-life/
-- https://theartofliving.com/how-to-read-a-book-summary/
-- https://biglifejournal.com/blogs/blog/fixed-mindset-vs-growth-mindset-examples
-- https://tim.blog/2019/06/27/josh-waitzkin/
-- https://tim.blog/2020/10/08/adam-grant-how-to-remember-anything/
-- https://designepiclife.com/passive-active-experiential-learning-methods/
-- https://www.grahammann.net/book-notes/range-why-generalists-triumph-in-a-specialized-world-david-epstein
-- https://readingraphics.com/book-summary-range-why-generalists-triumph-in-a-specialized-world/#:~:text=In%20this%20book%2C%20David%20Epstein,successes%20in%20a%20complex%20world.
+- Jim Kwik, Superbrain, a Mindvalley course: https://home.mindvalley.com/quests/en/superbrain
+- Arlo Belshee, Learning Faster and More Deeply: https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
+- Visual Capitalist, 12 ways to get smarter with mental models, with Michael Simmons's infographic: https://www.visualcapitalist.com/12-ways-smarter-mental-models/
+- Michael Simmons, This Is Exactly How You Should Train Yourself to Be Smarter: https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c
+- Shane Parrish, Farnam Street, The Art of Reading: How to Be a Demanding Reader: https://fs.blog/the-art-of-reading-how-to-be-a-demanding-reader/
+- Shane Parrish, Farnam Street, The Work Required to Have an Opinion: https://fs.blog/the-work-required-to-have-an-opinion/
+- Shane Parrish, Farnam Street, summary of Adler's How to Read a Book: https://fs.blog/how-to-read-a-book/
+- Shane Parrish, Farnam Street, Circle of Competence: https://fs.blog/circle-of-competence/
+- Shane Parrish, Farnam Street, A Helpful Guide to Reading Better: https://fs.blog/reading/
+- Shane Parrish, Farnam Street, The Buffett Formula: https://fs.blog/the-buffett-formula/
+- waiyancan.com, summary of Jim Kwik's Limitless: https://waiyancan.com/limitless-upgrade-your-brain-jim-kwik-summary/
+- StoryShots, summary of Jim Kwik's Limitless: https://www.getstoryshots.com/books/limitless-summary/
+- sitrakaratsimba.com, notes on Jim Kwik's Limitless: https://www.sitrakaratsimba.com/limitless-upgrade-your-brain-learn-anything-faster-and-unlock-your-exceptional-life/
+- The Art of Living, summary of How to Read a Book: https://theartofliving.com/how-to-read-a-book-summary/
+- Big Life Journal, Fixed Mindset vs. Growth Mindset Examples: https://biglifejournal.com/blogs/blog/fixed-mindset-vs-growth-mindset-examples
+- Tim Ferriss, on Josh Waitzkin: https://tim.blog/2019/06/27/josh-waitzkin/
+- Tim Ferriss, on Adam Grant and how to remember anything: https://tim.blog/2020/10/08/adam-grant-how-to-remember-anything/
+- Design Epic Life, on passive, active and experiential learning methods: https://designepiclife.com/passive-active-experiential-learning-methods/
+- Graham Mann, notes on David Epstein's Range: https://www.grahammann.net/book-notes/range-why-generalists-triumph-in-a-specialized-world-david-epstein
+- ReadinGraphics, summary of David Epstein's Range: https://readingraphics.com/book-summary-range-why-generalists-triumph-in-a-specialized-world/
 - https://www.youtube.com/watch?v=J0_Pjdy_1lI
-- https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/
+- Avil Beckford, The Invisible Mentor, summary of Learning How to Learn: https://theinvisiblementor.com/learning-how-to-learn-by-barbara-oakley-summary/
 - https://www.youtube.com/watch?v=O96fE1E-rf8&t=15s
-- https://durmonski.com/wp-content/uploads/2022/07/Learning-How-to-Learn-by-Barbara-Oakley_Summary.pdf
+- Ivaylo Durmonski, summary of Learning How to Learn: https://durmonski.com
+- Shane Parrish, Farnam Street, The Best Way to Find More Time to Read: https://fs.blog/finding-time-to-read/
+- Shane Parrish, Farnam Street, on remembering what you read: https://fs.blog/remembering-what-you-read/

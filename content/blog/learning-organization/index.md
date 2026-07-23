@@ -1054,7 +1054,7 @@ The real obstacle is that last belief, and now you can test it.
 
 **Goes with:** in Mental Models, [first principles thinking](/mental-models#first-principles-thinking)
 
-*Source: original notes*
+*Source: original notes. The five whys come from Toyota, and are usually credited to its founder, Sakichi Toyoda*
 
 ## Write the left-hand column
 
@@ -1482,7 +1482,7 @@ You don't need charisma. You need clear ideas, commitment and constant learning.
 
 **The structure** is the guiding ideas, tools and infrastructure that make learning part of the work.
 
-*Source: original notes, on the later revised edition of The Fifth Discipline*
+*Source: original notes, on Senge, The Fifth Discipline, revised edition*
 
 ## Eight ways to start
 
@@ -1499,7 +1499,7 @@ You don't need charisma. You need clear ideas, commitment and constant learning.
 
 **Goes with:** in Learning Together, [start by listening](/learning-together#start-by-listening) and [iteration retrospective](/learning-together#iteration-retrospective-learn-every-iteration-not-once-per-project)
 
-*Source: original notes, on the later revised edition of The Fifth Discipline; the order to begin in is from Senge, The Fifth Discipline*
+*Source: original notes, on Senge, The Fifth Discipline, revised edition; the order to begin in is from Senge, The Fifth Discipline*
 
 ## The U process: from seeing to doing
 
@@ -1518,7 +1518,7 @@ You don't need charisma. You need clear ideas, commitment and constant learning.
 
 **Example (added):** before redesigning on-call, sit through three night shifts, take a quiet hour to think, then try one change with one team.
 
-*Source: original notes, on the later revised edition of The Fifth Discipline*
+*Source: original notes, on Senge, The Fifth Discipline, revised edition*
 
 # How do I live with systems I can't control?
 
@@ -1587,7 +1587,7 @@ Officer Pete heard the story of a man throwing stranded starfish back into the s
 
 **Watch out (added):** public statements aren't results. BP was one of the first oil companies to admit climate change, and later cut back its own targets. Judge by what an organization does.
 
-*Source: original notes, partly on the later revised edition of The Fifth Discipline. The later news about BP is added.*
+*Source: original notes, partly on Senge, The Fifth Discipline, revised edition. The later news about BP is added.*
 
 ## You are always practicing, never finished
 
@@ -1624,90 +1624,90 @@ Officer Pete heard the story of a man throwing stranded starfish back into the s
 
 # Quotes
 
-**"The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn."**  
+*Each quote is followed by who said it. "Not traced" means that no reliable source was found.*
 
-"Marking a book is literally an experience of your differences or agreements with the author. It is the highest respect you can pay him"
+**"The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn."** — a paraphrase of Alvin Toffler, *Future Shock*, who was partly quoting Herbert Gerjuoy
 
-"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do"
+"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do" — Charlie Munger
 
-"Doing the work required to hold on opinion means you can argue against yourself better than others can."
+"Doing the work required to hold an opinion means you can argue against yourself better than others can." — Shane Parrish, Farnam Street, on Munger's idea
 
-"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital"
+"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital" — Warren Buffett, 1996 letter to Berkshire Hathaway shareholders
 
-"Teach thy tongue to say I do not know, and thou shalt progress"
+"Teach thy tongue to say I do not know, and thou shalt progress" — Maimonides, as quoted by Farnam Street
 
-"I'm no genius, I'm smart in spots - but I stay around those spots."
+"I'm no genius, I'm smart in spots - but I stay around those spots." — Tom Watson Sr. of IBM
 
-"any fool can know. The point is to understand"
+"any fool can know. The point is to understand" — author not traced. It is often credited to Albert Einstein, but no evidence was found that he said it
 
-"it takes one to know one"
+"it takes one to know one" — a saying
 
-**"the first principle is that you must not fool yourself, and you're the easiest person to fool"**
+**"the first principle is that you must not fool yourself, and you're the easiest person to fool"** — Richard Feynman
 
-**True experts recognize the limits of what they know what what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".**
+**True experts recognize the limits of what they know and what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".** — Shane Parrish, Farnam Street
 
-**"Skim a lot of books, read a few. Immediately re-read the best ones twice."**
+**"Skim a lot of books, read a few. Immediately re-read the best ones twice."** — author not traced
 
-**The blank sheet primes your brain for what you're about to read and shows you what you're learning**
+**The blank sheet primes your brain for what you're about to read and shows you what you're learning** — Shane Parrish, Farnam Street
 
-**reading a book should be a conversation between you and the author**
+**reading a book should be a conversation between you and the author** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.**
+**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**marking a book is literally an expression of your differences or your agreements with the author. It is the highest respect you can pay him**
+**marking a book is literally an expression of your differences or your agreements with the author. It is the highest respect you can pay him** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-"priceless opportunity to furnish your mind and enrich the quality of your life"
+"priceless opportunity to furnish your mind and enrich the quality of your life" — David Ogilvy, on education
 
-"The rich invest in time, the poor invest in money"
+"The rich invest in time, the poor invest in money" — Warren Buffett
 
-"Men who have made these discoveries before us are not our masters, but our guides"
+"Men who have made these discoveries before us are not our masters, but our guides" — Seneca, *Letters from a Stoic*, letter 33
 
-"go to bed smarter than when you woke up"
+"go to bed smarter than when you woke up" — Charlie Munger
 
-"we don't read other people's opinions. We want to get the facts, and then think"
+"we don't read other people's opinions. We want to get the facts, and then think" — Warren Buffett
 
-"when it comes to reading, you don't need to finish what you start"
+"when it comes to reading, you don't need to finish what you start" — author not traced
 
-"The pencil," he argues, "becomes the sign of your alertness while you read"
+"The pencil," he argues, "becomes the sign of your alertness while you read" — Mortimer J. Adler
 
-The person who says he knows what he thinks but cannot express it usually does not know what he thinks.
+The person who says he knows what he thinks but cannot express it usually does not know what he thinks. — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**"borrow liberally, combine uniquely, and create your bespoke blueprint."**
+**"borrow liberally, combine uniquely, and create your bespoke blueprint."** — Tim Ferriss, *Tools of Titans*
 
-**"first you make your habits and then your habits make you"**
+**"first you make your habits and then your habits make you"** — a saying that Jim Kwik often uses
 
-**"anything is good for your heart is good for you head"**
+**anything that is good for your heart is good for your head** — used by Jim Kwik
 
-**lifelong learning adds years to your life and life to your years**
+**lifelong learning adds years to your life and life to your years** — used by Jim Kwik
 
-TEAM: Together Everyone Achieve More
+TEAM: Together Everyone Achieve More — a saying
 
-be kind to yourself
+be kind to yourself — a saying
 
-learning is not solo, it's social
+learning is not solo, it's social — used by Jim Kwik
 
-genius leaves clues
+genius leaves clues — used by Jim Kwik
 
-"What I hear, I forget. What I see, I remember. What I do, I understand"
+"What I hear, I forget. What I see, I remember. What I do, I understand" — a proverb. It is often credited to Confucius, but is closer to a passage by Xunzi
 
-there's no failure, only failure to learn.
+there's no failure, only failure to learn. — Jim Kwik, *Limitless*
 
-practice makes progress
+practice makes progress — a saying
 
-to understand is to know what to do
+to understand is to know what to do — author not traced
 
-"the key to better comprehension is asking better questions"
+"the key to better comprehension is asking better questions" — author not traced
 
-you shall receive when you ask questions
+you shall receive when you ask questions — author not traced
 
 # References
 - Peter M. Senge, *The Fifth Discipline: The Art and Practice of the Learning Organization*, 1990. Some of the original notes follow the revised edition of 2006
 - Donella H. Meadows, *Thinking in Systems: A Primer*, edited by Diana Wright, 2008
 - Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, *Make It Stick*, 2014
-- [Turn the ship around](https://www.amazon.ca/Turn-Ship-Around-Turning-Followers-ebook/dp/B00AFPVP0Y/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
-- [Fifth Discipline](https://www.amazon.ca/Fifth-Discipline-Practice-Learning-Organization-ebook/dp/B000SEIFKK/ref=sr_1_1?keywords=fifth+discipline&qid=1651333880&sprefix=fifth+dis%2Caps%2C259&sr=8-1)
-- [Thinking in Systems](https://www.amazon.ca/Thinking-Systems-Donella-H-Meadows-ebook/dp/B005VSRFEA/ref=sr_1_1?keywords=system+thinking&qid=1651335930&sprefix=system+think%2Caps%2C112&sr=8-1)
-- https://mentalpivot.com/book-notes-thinking-in-systems-a-primer-by-donella-meadows/
-- https://readingraphics.com/understanding-systems-thinking-the-beer-game/
-- https://www.mudamasters.com/en/change-management/fifth-discipline-psenge-summary
-- [Mob mentality show discussion on learning organizations](https://www.youtube.com/watch?v=U_KkTQabKXE&t=1609s&ab_channel=MobMentalityShow)
+- L. David Marquet, [Turn the Ship Around!](https://www.amazon.ca/dp/B00AFPVP0Y)
+- Peter M. Senge, [The Fifth Discipline](https://www.amazon.ca/dp/B000SEIFKK)
+- Donella H. Meadows, [Thinking in Systems](https://www.amazon.ca/dp/B005VSRFEA)
+- Mental Pivot, book notes on *Thinking in Systems*: https://mentalpivot.com/book-notes-thinking-in-systems-a-primer-by-donella-meadows/
+- ReadinGraphics, on systems thinking and the beer game: https://readingraphics.com/understanding-systems-thinking-the-beer-game/
+- Muda Masters, summary of *The Fifth Discipline*: https://www.mudamasters.com/en/change-management/fifth-discipline-psenge-summary
+- Mob Mentality Show, [discussion on learning organizations](https://www.youtube.com/watch?v=U_KkTQabKXE&t=1609s&ab_channel=MobMentalityShow)

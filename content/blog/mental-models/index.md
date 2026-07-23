@@ -50,7 +50,9 @@ tags: ["productivity", "learning"]
 
 ![top 12 most useful & universal mental models](./mental-models-infographic.jpg)
 
-*Source: original notes*
+*Image: copyright Michael Simmons, [medium.com/@michaeldsimmons](https://medium.com/@michaeldsimmons)*
+
+*Source: Michael Simmons, [This Is Exactly How You Should Train Yourself to Be Smarter](https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c)*
 
 ## Why we stay wrong
 
@@ -120,7 +122,7 @@ This table is added. It isn't from the books.
 
 **Goes with:** [why we stay wrong](#why-we-stay-wrong), [specialization](#specialization), [learn more than your passion](/effective-learning#learn-more-than-your-passion)
 
-*Source: Oakley notes (from a summary of Oakley, Sejnowski and McConville, Learning How to Learn)*
+*Source: Oakley notes, from Ivaylo Durmonski's summary of Oakley, Sejnowski and McConville, Learning How to Learn*
 
 # Do I know enough to decide?
 
@@ -148,10 +150,10 @@ This table is added. It isn't from the books.
 
 ## Circle of competence
 
-**The idea:** each of us, through experience or study, has built up useful knowledge of certain areas of the world. Most of us understand some areas. Others need much more specialty to evaluate. **Knowing where your circle ends matters more than its size.**
+**The idea:** everyone knows some areas well, from work or from study. A few areas are easy for most people to follow, and others take a specialist. The idea is Warren Buffett's. **Knowing where your circle ends matters more than its size.**
 
-- Where should you devote your limited time to achieve the most success? Define the perimeter of your circle and operate inside it. Work to expand it over time, but never fool yourself about where it stands today. **Never be afraid to say "I don't know".**
-- Basic knowledge, with some understanding of accounting and a bit of study, would let you evaluate and invest in any number of restaurants and restaurant chains, public or private.
+- Your time is limited, so spend it where you have an edge. Draw the line around what you know, work inside it, and widen it slowly. Be honest about where it is today. **It's fine to say "I don't know".**
+- Restaurants are an easy case. With some accounting and a little study, many people could judge whether one is a good business.
 - Outside the circle, your advantage is **negative**, because others there know more than you.
 
 **You're probably inside it when:**
@@ -172,21 +174,21 @@ This table is added. It isn't from the books.
 
 **Goes with:** [work required to have an opinion](#work-required-to-have-an-opinion), [real knowledge and chauffeur knowledge](/effective-learning#real-knowledge-and-chauffeur-knowledge)
 
-*Source: original notes, from [Farnam Street](https://fs.blog/circle-of-competence/); Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts*
+*Source: original notes, from Shane Parrish, Farnam Street, [Circle of Competence](https://fs.blog/circle-of-competence/); Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts*
 
 ## Work required to have an opinion
 
-- Do the reading. Talk to competent people and understand their arguments.
-- Think about the key variables and how they interact over time.
-- Listen, and chase down arguments that run counter to your views.
-- Think about how you might be fooling yourself.
-- See the issue from multiple perspectives.
-- Become your own most intelligent critic, and have the intellectual honesty to kill some of your best-loved ideas.
-- **Why it works:** it counteracts our natural desire to look only for information that confirms what we believe we know.
+- Read about it, and talk with people who know it. Make sure you follow their reasoning.
+- Work out what matters most, and how those things affect each other over time.
+- Look for the arguments against you, and hear them out.
+- Ask how you could be fooling yourself.
+- Look at it from several sides.
+- Be your own toughest critic, and drop a favorite idea when it fails.
+- **Why it works:** we like to look for what agrees with us. This makes you look for the rest.
 
 **Goes with:** [circle of competence](#circle-of-competence), [falsifiability](#falsifiability-what-would-prove-me-wrong)
 
-*Source: original notes, from [Farnam Street](https://fs.blog/the-work-required-to-have-an-opinion/)*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Work Required to Have an Opinion](https://fs.blog/the-work-required-to-have-an-opinion/)*
 
 ## Falsifiability: what would prove me wrong?
 
@@ -1214,77 +1216,79 @@ This table is added. It isn't from the books.
 
 # Quotes
 
-"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do"
+*Each quote is followed by who said it. "Not traced" means that no reliable source was found.*
 
-"Doing the work required to hold on opinion means you can argue against yourself better than others can."
+"I never allow myself to have an opinion on anything that I don't know the other side's argument better than they do" — Charlie Munger
 
-"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital"
+"Doing the work required to hold an opinion means you can argue against yourself better than others can." — Shane Parrish, Farnam Street, on Munger's idea
 
-"Teach thy tongue to say I do not know, and thou shalt progress"
+"what an investor needs is the ability to correctly evaluate selected business. Note that word "selected": You don't have to be an expert on every company, or even many. You only have to be able to evaluate companies within your circle of competence. The size of that circle is not very important; knowing its boundaries, however, is vital" — Warren Buffett, 1996 letter to Berkshire Hathaway shareholders
 
-"I'm no genius, I'm smart in spots - but I stay around those spots."
+"Teach thy tongue to say I do not know, and thou shalt progress" — Maimonides, as quoted by Farnam Street
 
-"any fool can know. The point is to understand"
+"I'm no genius, I'm smart in spots - but I stay around those spots." — Tom Watson Sr. of IBM
 
-"it takes one to know one"
+"any fool can know. The point is to understand" — author not traced. It is often credited to Albert Einstein, but no evidence was found that he said it
 
-**"the first principle is that you must not fool yourself, and you're the easiest person to fool"**
+"it takes one to know one" — a saying
 
-**True experts recognize the limits of what they know what what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".**
+**"the first principle is that you must not fool yourself, and you're the easiest person to fool"** — Richard Feynman
 
-**"Skim a lot of books, read a few. Immediately re-read the best ones twice."**
+**True experts recognize the limits of what they know and what they do not know. If they find themselves outside of their circle of competence, they keep quiet or simply say, "I don't know".** — Shane Parrish, Farnam Street
 
-**The blank sheet primes your brain for what you're about to read and shows you what you're learning**
+**"Skim a lot of books, read a few. Immediately re-read the best ones twice."** — author not traced
 
-**reading a book should be a conversation between you and the author**
+**The blank sheet primes your brain for what you're about to read and shows you what you're learning** — Shane Parrish, Farnam Street
 
-**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.**
+**reading a book should be a conversation between you and the author** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**marking a book is literally an expression of your differences or your agreements with the author. It is the highest respect you can pay him**
+**understanding is a two way operation; the learner has to question himself and question the teacher. He even has to be willing to argue with the teacher, once he understands what the teacher is saying.** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-"priceless opportunity to furnish your mind and enrich the quality of your life"
+**marking a book is literally an expression of your differences or your agreements with the author. It is the highest respect you can pay him** — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-"The rich invest in time, the poor invest in money"
+"priceless opportunity to furnish your mind and enrich the quality of your life" — David Ogilvy, on education
 
-"Men who have made these discoveries before us are not our masters, but our guides"
+"The rich invest in time, the poor invest in money" — Warren Buffett
 
-"go to bed smarter than when you woke up"
+"Men who have made these discoveries before us are not our masters, but our guides" — Seneca, *Letters from a Stoic*, letter 33
 
-"we don't read other people's opinions. We want to get the facts, and then think"
+"go to bed smarter than when you woke up" — Charlie Munger
 
-"when it comes to reading, you don't need to finish what you start"
+"we don't read other people's opinions. We want to get the facts, and then think" — Warren Buffett
 
-"The pencil," he argues, "becomes the sign of your alertness while you read"
+"when it comes to reading, you don't need to finish what you start" — author not traced
 
-The person who says he knows what he thinks but cannot express it usually does not know what he thinks.
+"The pencil," he argues, "becomes the sign of your alertness while you read" — Mortimer J. Adler
 
-**"borrow liberally, combine uniquely, and create your bespoke blueprint."**
+The person who says he knows what he thinks but cannot express it usually does not know what he thinks. — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
 
-**"first you make your habits and then your habits make you"**
+**"borrow liberally, combine uniquely, and create your bespoke blueprint."** — Tim Ferriss, *Tools of Titans*
 
-**"anything is good for your heart is good for you head"**
+**"first you make your habits and then your habits make you"** — a saying that Jim Kwik often uses
 
-**lifelong learning adds years to your life and life to your years**
+**anything that is good for your heart is good for your head** — used by Jim Kwik
 
-TEAM: Together Everyone Achieve More
+**lifelong learning adds years to your life and life to your years** — used by Jim Kwik
 
-be kind to yourself
+TEAM: Together Everyone Achieve More — a saying
 
-learning is not solo, it's social
+be kind to yourself — a saying
 
-genius leaves clues
+learning is not solo, it's social — used by Jim Kwik
 
-"What I hear, I forget. What I see, I remember. What I do, I understand"
+genius leaves clues — used by Jim Kwik
 
-there's no failure, only failure to learn.
+"What I hear, I forget. What I see, I remember. What I do, I understand" — a proverb. It is often credited to Confucius, but is closer to a passage by Xunzi
 
-practice makes progress
+there's no failure, only failure to learn. — Jim Kwik, *Limitless*
 
-to understand is to know what to do
+practice makes progress — a saying
 
-"the key to better comprehension is asking better questions"
+to understand is to know what to do — author not traced
 
-you shall receive when you ask questions
+"the key to better comprehension is asking better questions" — author not traced
+
+you shall receive when you ask questions — author not traced
 
 # References
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 1: General Thinking Concepts*, 2019, revised 2024
@@ -1292,19 +1296,19 @@ you shall receive when you ask questions
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 4: Economics and Art*, 2024
 - Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn: How to Succeed in School Without Spending All Your Time Studying*, 2018 (through a summary)
 - https://www.youtube.com/playlist?list=PLI84Sf0aDgazRojpYTLTXFE6Iaf5bkYr_
-- https://home.mindvalley.com/quests/en/superbrain
-- https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
-- https://www.visualcapitalist.com/12-ways-smarter-mental-models/
-- https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c
-- https://fs.blog/the-art-of-reading-how-to-be-a-demanding-reader/
-- https://fs.blog/the-work-required-to-have-an-opinion/
-- https://fs.blog/how-to-read-a-book/
-- https://fs.blog/circle-of-competence/
-- https://fs.blog/reading/
-- https://fs.blog/the-buffett-formula/
-- https://waiyancan.com/limitless-upgrade-your-brain-jim-kwik-summary/
-- https://www.getstoryshots.com/books/limitless-summary/
-- https://www.sitrakaratsimba.com/limitless-upgrade-your-brain-learn-anything-faster-and-unlock-your-exceptional-life/
-- https://theartofliving.com/how-to-read-a-book-summary/
-- https://biglifejournal.com/blogs/blog/fixed-mindset-vs-growth-mindset-examples
-- https://fs.blog/externalities-why-we-can-never-do-one-thing/
+- Jim Kwik, Superbrain, a Mindvalley course: https://home.mindvalley.com/quests/en/superbrain
+- Arlo Belshee, Learning Faster and More Deeply: https://arlobelshee.com/learning-faster-and-more-deeply/#more-171
+- Visual Capitalist, 12 ways to get smarter with mental models, with Michael Simmons's infographic: https://www.visualcapitalist.com/12-ways-smarter-mental-models/
+- Michael Simmons, This Is Exactly How You Should Train Yourself to Be Smarter: https://medium.com/accelerated-intelligence/this-is-exactly-how-you-should-train-yourself-to-be-smarter-infographic-86d0d42ad41c
+- Shane Parrish, Farnam Street, The Art of Reading: How to Be a Demanding Reader: https://fs.blog/the-art-of-reading-how-to-be-a-demanding-reader/
+- Shane Parrish, Farnam Street, The Work Required to Have an Opinion: https://fs.blog/the-work-required-to-have-an-opinion/
+- Shane Parrish, Farnam Street, summary of Adler's How to Read a Book: https://fs.blog/how-to-read-a-book/
+- Shane Parrish, Farnam Street, Circle of Competence: https://fs.blog/circle-of-competence/
+- Shane Parrish, Farnam Street, A Helpful Guide to Reading Better: https://fs.blog/reading/
+- Shane Parrish, Farnam Street, The Buffett Formula: https://fs.blog/the-buffett-formula/
+- waiyancan.com, summary of Jim Kwik's Limitless: https://waiyancan.com/limitless-upgrade-your-brain-jim-kwik-summary/
+- StoryShots, summary of Jim Kwik's Limitless: https://www.getstoryshots.com/books/limitless-summary/
+- sitrakaratsimba.com, notes on Jim Kwik's Limitless: https://www.sitrakaratsimba.com/limitless-upgrade-your-brain-learn-anything-faster-and-unlock-your-exceptional-life/
+- The Art of Living, summary of How to Read a Book: https://theartofliving.com/how-to-read-a-book-summary/
+- Big Life Journal, Fixed Mindset vs. Growth Mindset Examples: https://biglifejournal.com/blogs/blog/fixed-mindset-vs-growth-mindset-examples
+- Shane Parrish, Farnam Street, Externalities: Why We Can Never Do "One Thing": https://fs.blog/externalities-why-we-can-never-do-one-thing/

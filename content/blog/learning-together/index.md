@@ -112,6 +112,8 @@ tags: ["productivity", "learning"]
 
 **Rule of thumb:** technical learning belongs in a study group. Learning about people, team and process belongs in a retrospective.
 
+*Source: a summary of the sections on this page. Each of them names its own source*
+
 # A pattern language for study groups
 
 A study group can make a hard book easier to understand, work where a class has failed, and support you when your workplace doesn't. *Knowledge Hydrant* describes 21 patterns for starting one or improving one, in four groups:
@@ -122,6 +124,8 @@ A study group can make a hard book easier to understand, work where a class has 
 - **Customs:** [Opening question](#opening-question), [Sequential study](#sequential-study), [Agenda](#agenda), [Subgroup](#subgroup), [Study cycle](#study-cycle), [Distributed diary](#distributed-diary), [Afterhours](#afterhours)
 
 **How to use them:** each pattern gives a problem, what to do about it, and the patterns it goes with. Read one when you need it. The later groups support the Spirit patterns, so start there if you are starting a group.
+
+*Source: Kerievsky, Knowledge Hydrant*
 
 ## Spirit
 
@@ -204,6 +208,8 @@ A study group can make a hard book easier to understand, work where a class has 
 
 ![Enduring energy](./enduring-energy.png)
 
+*Drawing: Joshua Kerievsky, Knowledge Hydrant*
+
 *Source: Kerievsky, Knowledge Hydrant; Continuous Learning*
 
 ### Kindred collaborators
@@ -221,6 +227,8 @@ A study group can make a hard book easier to understand, work where a class has 
 - Connect before the session or [afterhours](#afterhours), not during it.
 
 ![Kindred collaborators](./kindred-collaborator.png)
+
+*Drawing: Joshua Kerievsky, Knowledge Hydrant*
 
 *Source: Kerievsky, Knowledge Hydrant*
 
@@ -262,6 +270,8 @@ A study group can make a hard book easier to understand, work where a class has 
 **If it gets noisy,** reserve a space or ask to meet after closing time.
 
 ![Public living room layout](./public-living-room.png)
+
+*Drawing: Joshua Kerievsky, Knowledge Hydrant*
 
 *Source: Kerievsky, Knowledge Hydrant, drawing on Christopher Alexander*
 
@@ -316,6 +326,8 @@ A study group can make a hard book easier to understand, work where a class has 
 **If it goes quiet:** post a weekly question, and let people in other time zones answer when it suits them.
 
 ![Virtual space](./virtual-space.png)
+
+*Drawing: Joshua Kerievsky, Knowledge Hydrant*
 
 *Source: Kerievsky, Knowledge Hydrant*
 
@@ -804,7 +816,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **Goes with:** [safe place](#safe-place)
 
-*Source: Bache, who credits Woody Zuill for several of these*
+*Source: Bache, Technical Agile Coaching, who credits Woody Zuill for several of these*
 
 ## Navigate with intention, location, details
 
@@ -905,7 +917,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **Use the goals in the session.** Post them, have people pick the ones that matter most to them, and check them again at the end.
 
-*Source: Bache; Bowman*
+*Source: Bache, Technical Agile Coaching; Bowman, Training from the Back of the Room*
 
 ## Teach only what they need to know
 
@@ -945,7 +957,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **See it in use:** [sample learning hour](#sample-learning-hour-tdd-in-55-minutes)
 
-*Source: Bowman, Training from the Back of the Room; Bache*
+*Source: Bowman, Training from the Back of the Room; Bache, Technical Agile Coaching*
 
 ## Open with a connection, not an agenda
 
@@ -992,7 +1004,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **A caution:** these are good habits, but the brain science behind them is simplified. The ten-minute figure is a rule of thumb.
 
-*Source: Bowman, Using Brain Science to Make Training Stick, as summarized by Bache*
+*Source: Bowman, Using Brain Science to Make Training Stick, as summarized by Bache, Technical Agile Coaching*
 
 ## Real practice: everyone does it
 
@@ -1097,6 +1109,8 @@ Both are good [study group](#pool-of-insight) topics.
 
 **More:** [Collaborative Learning at Coderetreats](/collaborative-learning-coderetreat)
 
+*Source: the post [Collaborative Learning at Coderetreats](/collaborative-learning-coderetreat), which names its authors*
+
 ## The World Cafe: think together when there is no set answer
 
 **The idea:** Small groups discuss a question that matters, then mix, so that ideas travel around the room.
@@ -1114,7 +1128,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **Don't use it for** teaching a specific skill, for fewer than about a dozen people, with less than 90 minutes, or on very emotional issues without a skilled facilitator.
 
-*Source: Bowman, summarizing Juanita Brown and David Isaacs*
+*Source: Bowman, Training from the Back of the Room, summarizing Juanita Brown and David Isaacs*
 
 ## Teaching online
 
@@ -1127,7 +1141,7 @@ Both are good [study group](#pool-of-insight) topics.
 - **For retrospectives,** ask people to say it aloud, and write it down for them. Many hesitate to post notes online.
 - **Self-paced courses** need it too: put a written question between sections.
 
-*Source: Bowman; Bache*
+*Source: Bowman, Training from the Back of the Room; Bache, Technical Agile Coaching*
 
 ## Children and adults learn in much the same way
 
@@ -1142,7 +1156,7 @@ Both are good [study group](#pool-of-insight) topics.
 
 **A caution:** attention, experience and self-control do change with age, so adapt the activity.
 
-*Source: Bowman, responding to Malcolm Knowles (the caution is added)*
+*Source: Bowman, Training from the Back of the Room, responding to Malcolm Knowles (the caution is added)*
 
 ## Five questions to check a learning space
 
@@ -1157,6 +1171,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 **When you are stuck:** find the difficult part, break it into the smallest pieces, and work through them one by one. Or mumble your way through a first attempt and refine it later.
 
 **When you are overwhelmed:** say "full", take a break, then come back.
+
+*Source: Willem Larsen and Diana Larsen, [The Five Rules of Accelerated Learning](https://leanpub.com/fiverules)*
 
 # Which activity can I use?
 
@@ -1174,7 +1190,7 @@ Ask these before or during a session. For each one, also ask how you could do it
 
 **Choose what suits the group.** Ball games and stretching aren't for everyone.
 
-*Source: Bowman, Training from the Back of the Room, as are all the activities below*
+*Source: Bowman, Training from the Back of the Room*
 
 ## Warm-ups: one or two weeks before
 
@@ -1186,6 +1202,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Surveys:** ask colleagues what they wish they had known at the start. Or ask participants what they already know and want.
 - **Pop quiz:** answer questions that are a little too hard. Correct your answers after the session.
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Fast openers: the first minute or two
 
 **Use them to** engage people as they walk in. Post the instructions, so they run without you.
@@ -1195,6 +1213,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Post it:** write what you want from the session on a sticky note. At the end, check whether you got it.
 - **Turn and talk:** tell someone you don't know why you are here.
 - **Take a guess:** mark statements as true, false or related to the topic, or put the steps of a procedure in order. Compare with a neighbor.
+
+*Source: Bowman, Training from the Back of the Room*
 
 ## Longer openers: five to ten minutes
 
@@ -1206,6 +1226,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Where do you stand?** Stand on one side if you agree, the other if you disagree, or in the middle. Explain why, then ask what would make you move.
 - **Card carousel:** write a fact or question about a concept on a card, then pass it on. Read the cards when you reach that concept.
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Concept maps: notes that show structure
 
 **Use them** instead of handing out slides. People remember what they write, and where on the page they wrote it. Pause so they have time to draw.
@@ -1215,6 +1237,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Burger:** the topic is the top bun, facts are the filling, and the summary is the bottom bun. Any shape works, such as a ladder for steps.
 - **Free flow:** notes follow a winding path, with lots of pictures.
 - **Timeline:** a line across the page, with notes in order. Good for a procedure or an incident.
+
+*Source: Bowman, Training from the Back of the Room*
 
 ## Short reviews during a talk
 
@@ -1228,6 +1252,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 
 **Also try "three before me":** when someone asks a question, take three answers from the group before giving yours.
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Jigsaws: learners teach new content
 
 **Use them** when there is a lot to cover. Each group learns one piece and teaches it to the others. It takes from thirty minutes to a few hours. **Check each group's main points before they present,** or mistakes get passed on.
@@ -1239,6 +1265,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Jigsaw choices:** groups choose their topic, their partners and how to present it.
 
 **Goes with:** [subgroup](#subgroup)
+
+*Source: Bowman, Training from the Back of the Room*
 
 ## Learning stations
 
@@ -1252,6 +1280,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 
 **Example:** new sales staff at Hallmark used to sit through a day of product lectures. Instead, they went around nine product tables with samples and worksheets, asking questions as they went.
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Teach-backs: learners explain what they learned
 
 **Use them** after teaching something, to see what people really understood. A jigsaw introduces new content, and a teach-back strengthens it.
@@ -1261,6 +1291,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **One-legged:** you can only talk while standing on one leg. It keeps summaries short.
 - **Improv:** one person starts, stops in the middle of a sentence, and calls on the next to continue.
 - **Circle:** the person in the middle sums something up, then throws a soft ball to the next.
+
+*Source: Bowman, Training from the Back of the Room*
 
 ## Skill practice: do the real thing
 
@@ -1272,6 +1304,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Table demonstrations:** show the wrong way first, then the right way.
 - **Skills game show:** earn points by demonstrating, not by answering.
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Review games that learners make
 
 **Use them** to review. Making the game is where much of the learning happens, so don't make it for them. Tie it to the goal, rotate the roles, and discuss it afterwards.
@@ -1281,6 +1315,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Cooperative Jeopardy:** every table agrees on an answer, and every correct table scores.
 - **Ball toss:** throw the ball to the group that has to answer next.
 - **Group scavenger hunt:** tables write lists for each other, such as "get someone to demonstrate the skill".
+
+*Source: Bowman, Training from the Back of the Room*
 
 ## Summaries led by the learners
 
@@ -1294,6 +1330,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 
 **Questions to use:** What mattered most? What will you do differently? Who will you tell? What do you still wonder?
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Ways to evaluate your own learning
 
 **Use them** so that people judge what they learned, not just whether they liked the session.
@@ -1306,6 +1344,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 
 **Remember:** these show what people think. To see what they can do, watch them do it later.
 
+*Source: Bowman, Training from the Back of the Room*
+
 ## Celebrations to end on
 
 **Use one** as the very last thing. Let the learners lead it.
@@ -1315,6 +1355,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Circle:** pass a ball. Say what you enjoyed, what you appreciated, and what you will do.
 - **I like my neighbor:** like musical chairs, with statements about the session. Best for outgoing groups who know each other.
 - **Walk and talk:** walk in pairs to music, talking about what you will use. It suits almost any group.
+
+*Source: Bowman, Training from the Back of the Room*
 
 # How do I bring this to a new team?
 
@@ -1372,6 +1414,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **Energy is fading:** check how often you meet and [where](#public-living-room), invite a [guest](#distinguished-participant), and go out [afterhours](#afterhours).
 - **It has turned into lectures:** nobody lectures. Ask the expert to join in as an equal.
 
+*Source: a summary of the sections linked above. Each of them names its own source*
+
 ## Fix a team that has stopped improving
 
 - **"We don't have time to learn":** start with a one-minute [micro-retro](#micro-retro-improve-in-one-to-five-minutes).
@@ -1380,6 +1424,8 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **The same problems keep coming back:** write the [potent smells](#potent-smells-make-known-problems-visible) on cards where everyone sees them.
 - **Only one person knows how:** make it the next study group topic.
 - **Learning gets cancelled before every release:** [the coach](#the-coach-learns-first) protects it.
+
+*Source: a summary of the sections linked above. Each of them names its own source*
 
 ## Fix a session that isn't working
 
@@ -1391,11 +1437,14 @@ Ask these before or during a session. For each one, also ask how you could do it
 - **They tried it and gave up:** talk about [the dip](#expect-to-get-slower-before-you-get-faster), and go back to an easier exercise.
 - **They forget it:** come back to it after a few days, and again after a few weeks. See [Effective Learning](/effective-learning).
 
+*Source: a summary of the sections linked above. Each of them names its own source*
+
 # References
 
 - Joshua Kerievsky, [Knowledge Hydrant: A Pattern Language for Study Groups](https://www.industriallogic.com/img/blog/2012/03/khdraft1.pdf)
 - Joshua Kerievsky, [Continuous Learning](https://www.industriallogic.com/img/blog/2005/09/ContinuousLearning.pdf)
 - Willem Larsen, [Awesome Team Learning](https://www.industriallogic.com/blog/awesome-team-learning/)
+- Willem Larsen and Diana Larsen, [The Five Rules of Accelerated Learning](https://leanpub.com/fiverules)
 - Sharon L. Bowman, *Training from the Back of the Room!* (2009)
 - Emily Bache, *Technical Agile Coaching with the Samman Method* (2021), and [sammancoaching.org](https://sammancoaching.org)
-- [The Buffett Formula](https://fs.blog/the-buffett-formula/)
+- Shane Parrish, Farnam Street, [The Buffett Formula](https://fs.blog/the-buffett-formula/)
