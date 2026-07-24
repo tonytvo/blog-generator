@@ -3736,6 +3736,210 @@ Buy newer, durable, family-oriented product and accept moderate cashflow in exch
 
 
 # Strathcona
+
+## Strathcona, Edmonton — investor-focused outline
+
+*Researched January 1, 2027. Covers the city neighbourhood between Saskatchewan Drive and Whyte Avenue, not Strathcona County.*
+
+**Investor grade: B.** Location and rental demand are A-grade, but older buildings and crime pull it down.
+
+* **Best strategy:** house hack, or buy and hold a house with a legal suite, at the right price.
+* **Biggest risk:** zoning. Council votes in January 2027 on a provincially ordered rollback of infill rules.
+* **Bottom line:** at today's prices, a standard 20%-down rental loses money each month. It is an appreciation play, not an income play.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric                    | Figure                              | Tag |
+| ------------------------- | ----------------------------------- | --- |
+| Population                | ~9,650 (2021 estimate)              | D   |
+| Median household income   | $73,650 (2021 estimate)             | D   |
+| Median bungalow sold      | $441,000 (Dec 2025–Nov 2026)        | D   |
+| Median condo sold         | $208,950 (Dec 2025–Nov 2026)        | D   |
+| Two-bed rent              | ~$1,780 (Jun 2026)                  | D   |
+| Vacancy, metro Edmonton   | 5.1% (Oct 2026)                     | V   |
+| Cap rate, bungalow        | 3.5% as is, 4.4% with a suite       | M   |
+
+## 1) Nearby amenities & attractions
+
+* **Shopping and nightlife:** Whyte Avenue is the main strip. Groceries include the Old Strathcona Farmers' Market, Blush Lane and No Frills. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/homes-for-sale-in-strathcona-edmonton.html)) (D)
+* **Parks:** Mill Creek Ravine is the eastern boundary, and Queen Elizabeth Park is in or beside the neighbourhood. ([Wikipedia](https://en.wikipedia.org/wiki/Strathcona,_Edmonton)) (D)
+* **Employers:** University of Alberta Hospital is about 1.1 km from the neighbourhood's edge, and the university is also close. (D)
+* **Schools:** Old Scona School, on 84 Avenue, scores 10/10 on one listing site. ([Wahi](https://wahi.com/ca/en/housing-market/ab/edmonton/strathcona)) Admission rules are P.
+* **Transit:** the area relies on buses. The City is working to bring Bus Rapid Transit to Whyte Avenue. ([Taproot Edmonton](https://edmonton.taproot.news/news/2026/03/13/your-turn-whyte-transit-accessibility-and-street-labs)) Opening date is P.
+
+## 2) When homes were commonly built
+
+* The typical house dates from 1949, within a main range of 1918 to 2011. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/homes-for-sale-in-strathcona-edmonton.html)) (D)
+* Just over half of all dwellings went up in the 1960s and 1970s, and 15% predate 1946 (2001 census). ([Wikipedia](https://en.wikipedia.org/wiki/Strathcona,_Edmonton)) (D)
+* **What to inspect:** sewer line, foundation, wiring, asbestos and insulation. In older condos, check the reserve fund and plumbing.
+
+## 3) Common building types
+
+| Type                   | Share |
+| ---------------------- | ----- |
+| Low-rise apartments    | 44%   |
+| High-rise apartments   | 25%   |
+| Detached houses        | 24%   |
+| Duplex, row and other  | 7%    |
+
+These shares come from an older neighbourhood profile, so use them as a guide only. ([Wikipedia](https://en.wikipedia.org/wiki/Strathcona,_Edmonton)) (D)
+
+## 4) Zoning & more units per lot
+
+**More units are allowed as of January 1, 2027, but that is about to shrink on small-scale lots.** The main residential zones are ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/homes-for-sale-in-strathcona-edmonton.html)):
+
+* **RS:** houses, duplexes and row housing up to 3 storeys
+* **RSM:** row housing and small apartments up to 4 storeys
+* **RM:** apartments and stacked row housing
+
+**What is changing in RS**
+
+| Rule                      | Now                  | Draft (Dec 16, 2026)                |
+| ------------------------- | -------------------- | ----------------------------------- |
+| Maximum homes             | 8 on interior lots   | 6, except multi-unit on former RF3  |
+| Land per home             | 75 m²                | 150 m² for row or multi-unit        |
+| Row and multi-unit        | Allowed              | Former RF3 sites only               |
+| Height                    | 9.5 m                | 8.9 m in mature areas               |
+| Minimum parking           | None                 | Returns, with transit exceptions    |
+
+* This follows a design firm's summary of the City's draft. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D)
+* **Timing:** hearings start January 21, 2027, the deadline is January 31, and council can still change the draft.
+* **Permits:** a pending application falls under whichever bylaw applies on its decision date. Approved permits can proceed.
+* **Suites:** secondary suites and backyard homes don't count toward the land requirement. Near transit, they would also need no parking stall.
+* **RM and RSM:** the order applies only to the RS zone, so parcels already zoned RM or RSM look safer for redevelopment.
+
+**A typical 404 m² lot (4,346 sq ft)** (M)
+
+* **Today:** up to 5 homes on land area alone.
+* **Draft, former RF3:** about 2 main homes, plus suites.
+* **Draft, former RF1:** probably one house, plus a suite or backyard home.
+
+Each lot's former zone, heritage status and any restrictive covenant are P.
+
+## 5) Population & growth
+
+* The 2012 city census counted 8,984 people, up 0.7% from 2009. ([Wikipedia](https://en.wikipedia.org/wiki/Strathcona,_Edmonton)) (D)
+* A 2021-based estimate puts it at 9,654. ([AreaVibes](https://www.areavibes.com/edmonton-ab/strathcona/)) (D)
+* That suggests about 7% growth over nine years, or 0.8% a year. The two sources use different methods. (M)
+* Edmonton as a whole grew 8.3% from 2016 to 2021.
+
+## 6) Average income
+
+* **Median household income:** $73,650, against $88,053 citywide (2021 estimates). ([AreaVibes](https://www.areavibes.com/edmonton-ab/strathcona/employment/)) (D)
+* **Average household income:** $133,357 on another site, but its population count (5,253) doesn't fit the other sources, so it is less reliable. ([Wahi](https://wahi.com/ca/en/housing-market/ab/edmonton/strathcona)) (D)
+* The same site shows just over half of households are single people, which probably explains part of the gap with the city.
+
+## 7) Crime rate
+
+* Police reports total 959 in the past year, led by 389 thefts under $5,000 and 161 assaults (Dec 2026). ([BreakMap](https://breakmap.ca/ab/edmonton/strathcona/)) (D)
+* Only about 10 of 407 neighbourhoods had more reports.
+* **Rate:** roughly 100 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* Whyte Avenue's visitors likely inflate the local rate. Another site shows 46.3 per 1,000, on a lower incident count. ([SafeCityStats](https://www.safecitystats.com/edmonton-neighborhood-safety)) (D)
+* **Trend:** Edmonton's Crime Severity Index fell from 92.6 in 2023 to 73.0 in 2025. ([Haupt Realty](https://www.hauptrealty.com/edmonton-crime-rates-neighbourhood-safety/)) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Supply is rising:** metro Edmonton's vacancy reached 5.1% in October 2026, its third straight annual increase. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Local buffer:** CMHC's University zone was much tighter, at 2.3%, in October 2025. ([CMHC data portal](https://www03.cmhc-schl.gc.ca/hmip-pimh/en/TableMapChart/TableCategory?geographyType=MetropolitanMajorArea&geographyId=0340&categoryLevel1=Primary+Rental+Market&categoryLevel2=Summary+Statistics)) (V)
+* **That buffer is shrinking:** CMHC says the University zone's vacancy rose in 2026 as student demand weakened. The new zone figure is P.
+* **Renters:** about 71% of homes (older data, D). Likely tenants are students, hospital staff and young professionals.
+* **Active rental listings:** P.
+
+## 9) Average rents
+
+| Type  | Strathcona (D) | University zone, Oct 2025 (D) |
+| ----- | -------------- | ----------------------------- |
+| 1-bed | $1,361         | $1,305                        |
+| 2-bed | $1,779         | $1,667                        |
+| House | $2,195–$2,374  | n/a                           |
+
+Sources: [Zumper](https://www.zumper.com/rent-research/edmonton-ab/strathcona), [eXp Realty](https://www.exprealty.ca/strathcona-edmonton-ab-real-estate/for-rent), [NotchUp, from CMHC data](https://notchup.app/tools/rent-affordability-calculator/edmonton/).
+
+Citywide asking rents fell 2.3% for one-beds and 2.5% for two-beds over the year. ([WealthNorth](https://wealthnorth.ca/personal-finance/cost-of-living/average-rent/)) Don't budget for rent growth in 2027.
+
+## 10) A/B/C/D neighbourhood grade: B
+
+* **Pulls it up:** walkability, river valley, university, steady renter demand and high prices for newer homes.
+* **Pulls it down:** older buildings, below-median income, high crime counts and rising vacancy.
+* **It varies by block:** homes near Saskatchewan Drive and Mill Creek feel like B+ or A-. Those beside Whyte Avenue are closer to B-.
+
+The grade is a judgement, not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.89% five-year fixed, 25 years, 5% vacancy and 8% management. Maintenance is 8% of rent for houses and 3% for condos. The rate is the top of [one broker's A-lender range](https://lendcity.ca/rates/). Tax uses the [City's 2026 rate](https://www.edmonton.ca/sites/default/files/public-files/COE_Historical_Tax_Rates.pdf) of 1.036% (V).
+
+|                      | House as is | House + suite | Condo     |
+| -------------------- | ----------: | ------------: | --------: |
+| Price                | $441,000    | $441,000      | $208,950  |
+| Suite cost           | $0          | $100,000      | $0        |
+| Monthly rent         | $2,300      | $3,200        | $1,550    |
+| Property tax / year  | $4,570      | $4,570        | $2,165    |
+| Insurance / year     | $1,800      | $2,200        | $400      |
+| Condo fee / month    | $0          | $0            | $500      |
+| Gross yield          | 6.3%        | 7.1%          | 8.9%      |
+| NOI / year           | $15,544     | $23,719       | $7,133    |
+| Cap rate             | 3.5%        | 4.4%          | 3.4%      |
+| Cash flow / month    | **-$735**   | **-$53**      | **-$367** |
+| Cash-on-cash         | -10.0%      | -0.3%         | -10.6%    |
+
+* **Borrowing hurts here:** the debt constant is 6.9%, well above every cap rate, so leverage reduces cash flow.
+* **Break-even rent for the house as is:** about $3,225 a month.
+* **Stress test for the suite:** at 5.5% interest and 8% vacancy, the loss grows to $265 a month.
+* Suite cost, rents by unit, insurance and condo fee are placeholders. Replace them with real quotes.
+
+**Five-year total for the house as is** (price gain + mortgage paydown + cash flow, before selling costs and tax)
+
+| Appreciation | Total    |
+| ------------ | -------: |
+| 0% a year    | -$3,000  |
+| 2% a year    | +$42,900 |
+| 4% a year    | +$92,600 |
+
+These are scenarios, not forecasts. At 0% growth, mortgage paydown roughly cancels the cash losses.
+
+## 12) Average house prices
+
+| Type       | Median sold | Sales |
+| ---------- | ----------: | ----: |
+| Bungalow   | $441,000    | 23    |
+| Two-storey | $852,500    | 24    |
+| Condo      | $208,950    | 68    |
+| All        | $350,000    | 119   |
+
+* These cover December 2025 to November 2026, with a median of 31 days on market and sales at 96.6% of asking. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/homes-for-sale-in-strathcona-edmonton.html)) (D)
+* **Trend:** one price model shows average houses up from $603,215 to $630,250, and condos up from $223,329 to $229,283, between 2025 and April 2026. ([HonestDoor](https://www.honestdoor.com/property/1-10650-83-avenue-nw-edmonton-ab-9tyv1)) (D)
+* Use the all-types median carefully, because the mix of houses and condos moves it.
+
+## 13) Real estate strategies for Strathcona
+
+| Strategy                      | Rating           | Why                                                             |
+| ----------------------------- | ---------------- | --------------------------------------------------------------- |
+| House hacking                 | Strong           | Lower down payment possible; suite offsets your housing cost    |
+| Legal suite or backyard home  | Possible         | Best rental numbers, but only near break-even                   |
+| Buy and hold, house           | Poor to possible | Needs a discount or a large down payment                        |
+| Buy and hold, condo           | Poor             | Fees absorb the yield; special assessment risk                  |
+| BRRRR                         | Poor             | Low cap rate limits the refinance                               |
+| Flip                          | Possible         | Large gap to two-storey prices, but old-house cost risk         |
+| Infill, RS lots               | Poor for now     | Wait for the January 2027 vote                                  |
+| Redevelopment, RM or RSM      | Possible         | Outside the order, but needs capital and skill                  |
+| Short-term rental             | Possible         | Legal now, but rules could tighten                              |
+
+**Short-term rental rules:** a $101 City licence is required, and there is no principal-residence rule. ([HOMM](https://www.homm.ca/blog/edmonton-airbnb-short-term-rental-rules-2026)) A possible principal-residence rule was under discussion in November 2026. ([Power Properties](https://www.powerproperties.net/blog/short-term-vs-long-term-rentals-in-edmonton)) Some condo buildings also ban them.
+
+### What to verify before an offer
+
+1. The lot's current zone **and** its zone before 2024, using the City's maps.
+2. The final bylaw after the January 2027 hearings.
+3. Whether any existing suite has permits.
+4. CMHC's October 2026 vacancy for the University zone.
+5. Police incidents on that specific block.
+6. For condos: the reserve fund study, fees, and rental and short-term rental rules.
+7. Sewer scope, foundation, wiring and asbestos.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Rutherford
 # Silver Berry
 # Wild Rose
