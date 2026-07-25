@@ -17,8 +17,8 @@ tags: ["valueinvesting", "investing", "learning"]
   - *The Intelligent Investor: The Definitive Book on Value Investing* (3rd ed.), Benjamin Graham, with Jason Zweig
   - [*The Intelligent Asset Allocator*](/asset-allocation-summary), William Bernstein
 
-# [Business Quality](/business-quality)
-- [Business Quality](/business-quality): is this a good business?
+# [Business Quality Analysis](/business-quality-analysis)
+- [Business Quality Analysis](/business-quality-analysis): is this a good business?
   - *The Essays of Warren Buffett: Lessons for Corporate America*, Warren E. Buffett, edited by Lawrence A. Cunningham
   - *One Up on Wall Street: How to Use What You Already Know to Make Money in the Market*, Peter Lynch with John Rothchild
   - *The Little Book That Builds Wealth: The Knockout Formula for Finding Great Investments*, Pat Dorsey
