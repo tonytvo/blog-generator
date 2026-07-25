@@ -5,6 +5,8 @@ description: "margin of safety by Seth A Klarman summary"
 tags: ["valueinvesting", "investing"]
 ---
 
+*Newer: [valuation fundamentals](/valuation-fundamentals) brings together* Security Analysis*,* Margin of Safety *and Greenwald's* Value Investing*.*
+
 # Table of Contents
 
 ```toc

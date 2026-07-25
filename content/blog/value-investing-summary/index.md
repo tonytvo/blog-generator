@@ -4,6 +4,9 @@ date: "2022-08-09T22:12:03.284Z"
 description: "value investing summary"
 tags: ["investing", "valueinvesting"]
 ---
+
+*Newer: [valuation fundamentals](/valuation-fundamentals) brings together* Security Analysis*,* Margin of Safety *and Greenwald's* Value Investing*.*
+
 # bruce greenwald's value investing
 
 ## value investing process

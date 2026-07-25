@@ -12,7 +12,7 @@ tags: ["valueinvesting", "investing", "learning"]
   - to hold when the price falls and the business hasn't changed, and to leave when it has
   - to know when the honest answer is "I can't judge this one"
 
-*This is one part of [learning value investing](/learn-value-investing). How to value a company, read its reports and handle my own nerves get their own articles in the series; here they get only what these three books say about them.*
+*This is one part of [learning value investing](/learn-value-investing). [How to value a company](/valuation-fundamentals), read its reports and handle my own nerves get their own articles in the series; here they get only what these three books say about them.*
 
 # The three books
 - **Pat Dorsey**, *The Little Book That Builds Wealth* (2008): *why* can this company keep earning high returns? He gives the vocabulary of **moats**
@@ -664,7 +664,7 @@ Read together they make one chain of questions:
 - Keep a notebook. Old favourites come back at good prices, if I remember why I liked them
 
 # Is the price sensible?
-*The full treatment belongs to the valuation article. These are the points a judge of businesses can't skip.*
+*The full treatment is in [valuation fundamentals](/valuation-fundamentals). These are the points a judge of businesses can't skip.*
 
 ## What it is worth
 - All the cash that can be taken out of it, adjusted for time and doubt. Buffett takes it from Aesop: how sure am I that there are birds in the bush, when will they appear, and what do safe bonds pay?

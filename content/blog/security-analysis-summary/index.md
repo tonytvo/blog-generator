@@ -5,6 +5,8 @@ description: "Security Analysis By Benjamin Graham and David Dodd summary"
 tags: ["investing", "valueinvesting"]
 ---
 
+*Newer: [valuation fundamentals](/valuation-fundamentals) brings together* Security Analysis*,* Margin of Safety *and Greenwald's* Value Investing*.*
+
 # take-aways
 
 - When deciding whether to invest in a company, carefully analyze its soundness.

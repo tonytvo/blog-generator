@@ -36,9 +36,9 @@ tags: ["valueinvesting", "investing", "learning"]
 
 # [Valuation Fundamentals](/valuation-fundamentals)
 - [Valuation Fundamentals](/valuation-fundamentals): what is it worth, and what should I pay?
-  - *Security Analysis: Principles and Technique* (7th ed.), Benjamin Graham and David L. Dodd, edited by Seth A. Klarman
-  - *Value Investing: From Graham to Buffett and Beyond* (2nd ed.), Bruce C. Greenwald, Judd Kahn, Erin Bellissimo, Mark A. Cooper and Tano Santos
-  - *Margin of Safety: Risk-Averse Value Investing Strategies for the Thoughtful Investor*, Seth A. Klarman
+  - [*Security Analysis: Principles and Technique*](/security-analysis-summary) (7th ed.), Benjamin Graham and David L. Dodd, edited by Seth A. Klarman
+  - [*Value Investing: From Graham to Buffett and Beyond*](/value-investing-summary) (2nd ed.), Bruce C. Greenwald, Judd Kahn, Erin Bellissimo, Mark A. Cooper and Tano Santos
+  - [*Margin of Safety: Risk-Averse Value Investing Strategies for the Thoughtful Investor*](/margin-of-safety-summary), Seth A. Klarman
 
 # [Behavioral Investing](/behavioral-investing)
 - [Behavioral Investing](/behavioral-investing): is it the market's mood, or mine?
