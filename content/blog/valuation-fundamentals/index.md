@@ -57,10 +57,11 @@ Together they make one chain of questions:
 8. **Explain why it is cheap.** If I can't, I haven't finished
 9. **Write down the most I'd pay**, and wait
 
+*Greenwald draws the whole job as four steps:* **search → value → research → manage risk**. *Each step needs its own reason why I'm on the right side of the trade.*
+
 # How this article is organised
 - **Parts 1 to 3** are the valuation itself: how to think, what it's worth and what to pay. They can be read alone
 - **Parts 4 to 7** are everything else the three books cover: reading a company, lending, where bargains hide, and people. Use them as a reference
-- At the end, [the map of the three books](#where-each-chapter-went) shows where every chapter went
 
 # Where they agree
 - A share is **part of a business**, and a bond is a loan to one
@@ -145,6 +146,12 @@ Together they make one chain of questions:
 ### Is a price ever "right"?
 - "The stock market is a voting machine rather than a weighing machine." The price is the sum of opinions, and facts reach it only through people
 - *Note: the famous version, "voting in the short run, weighing in the long run", isn't in the 1940 text. In my notes on the partnership letters, it is Buffett who credits it to Graham. Klarman repeats it too. I quote the 1940 sentence, and call the other one a later saying*
+- **Mr. Market** is Graham's picture of all those people. Every day he offers to buy or sell at a price he makes up, sometimes sensible and sometimes silly. I may use his prices. I don't have to take his advice
+- In 1937 the market valued General Electric at $1,870 million, and about a year later at $784 million. Graham and Dodd ask what could have destroyed more than half of such a company in twelve months. Nothing had
+
+![What moves a price: market factors, future value and value today all pass through people before they reach the price](./what-moves-a-price.png)
+
+- Read their diagram from left to right. Only the bottom box can be checked today. The middle one belongs to both investment and speculation, which is why honest people disagree about it
 
 ## What to look at, and how much to trust it
 
@@ -424,6 +431,7 @@ It makes kettles. It has 20 million shares.
 
 ## What do assets and earnings say together?
 - This is Greenwald's best idea. I have two independent measurements, one from the balance sheet and one from the income statement. The **gap** between them tells me what kind of business it is
+![Three layers of value: assets first, then earnings power, then growth](./three-layers-of-value.png)
 
 | | What it means | Growth | What I do |
 |---|---|---|---|
@@ -446,6 +454,8 @@ It makes kettles. It has 20 million shares.
 | 6% | $283 million | 39% below | about $9 |
 | 12% | $533 million | 15% above | about $18–22 |
 | 20% | $867 million | 88% above | about $38 |
+
+![Kettle Co. at three profit margins: earnings power below, near and far above the cost to rebuild](./assets-against-earnings.png)
 
 - At 6%, the kettles are fine and the managers aren't. The assets say $18, but I'd receive $9
 - At 12%, it's an ordinary, competent company. A plan to double its sales is worth *nothing* to me
@@ -501,6 +511,14 @@ It makes kettles. It has 20 million shares.
 - Four rules for that number: above $1 only with a moat; if most profit is paid out, precision hardly matters; if a company keeps a third of its profit and grows no faster than its market, use zero; idle cash is worth about 80 cents
 - The book's own example, Consolidated General: $240 million of profit at a price of $4 billion. Cash 3.6% + growth 3.5% + reinvestment 3.7% = 10.8%, against about 7% elsewhere
 - If I pay more than the business is worth, its growth works on the *value* and not on my price. I pay $200 for something worth $100 that grows 8%: I gain $8, which is 4%
+- The same business growing 8%, at three prices:
+
+| I pay | What the growth adds to my yearly return |
+|---|---|
+| Half of value | 16% |
+| Full value | 8% |
+| Twice the value | 4% |
+
 - **Fade:** the yearly chance that the moat breaks. **72 ÷ the years until I'd give it a 50% chance of being dead.** Fifty years costs 1.4 points a year. Eighteen years costs 4
 - The past can't show fade, because the companies I can study are still alive
 - Compare the result with what similar risk pays elsewhere. That gap is the margin of safety
@@ -524,8 +542,10 @@ It makes kettles. It has 20 million shares.
   - In 2018 the same method gave 5.5%. Same blue can, wrong price
 - **Intel.** The tool had to change with the company: assets in the 1980s, earnings power around 1990, return after that
   - Near asset value in 1986 it made 31% a year for five years
+  - At the end of 1988 the market value was about $4.3 billion, below an earnings power value of $4.8 billion. The fastest-growing part of the company cost nothing
   - In March 1999 the method gave about 5.5% after fade. Over the next fifteen years, a great company paid its shareholders 0.7% a year
   - *Note: some printed figures in this chapter don't add up, above all for 1987, so I use the lesson more than the numbers*
+![Intel, 1988 to 1991: market value against earnings power value and rebuilt assets](./intel-price-against-value.png)
 
 ## More about moats and growth
 *[Business quality analysis](/business-quality-analysis) covers moats in detail. These are Greenwald's own points.*
@@ -541,6 +561,10 @@ It makes kettles. It has 20 million shares.
 2. **Technology** others can't get. Best when the field changes at *medium* speed. Fast change replaces it, and slow change lets everybody learn
 3. **Captive customers:** habit, the trouble of searching, the cost of switching
 4. **Size in one market, together with 3.** Size alone can be copied. Captive customers alone get old. Together they win the *next* customer and the next technology
+- Economists call size here **economies of scale**: the fixed cost is spread over more customers, so each one costs less
+- **Network effects** are the same thing seen from the customer's side. The more people use a card, a marketplace or an operating system, the more it is worth to each of them
+- Every item on this list is a **barrier to entry**: something the company inside can do and a newcomer can't. Without one, Greenwald's answer is always case two
+- Intel in the 1990s shows the sum. AMD spent about a fifth of Intel's research money, and to match it would have needed 50–100% of its own sales
 
 - **Size is local.** With 60% of Arkansas, Walmart had shorter routes, cheaper advertising and managers who travelled less. That didn't travel to other countries
 - It has to be defended. Match every price cut and feature early
@@ -712,7 +736,7 @@ It makes kettles. It has 20 million shares.
 
 ### Too hard
 - Some businesses can't be valued. In 1940 Graham and Dodd already said that a *typical* share, picked at random, won't give a dependable value. Analysis is for finding the few that do
-- Nobody calls strikes. I can let a hundred go by
+- Nobody calls strikes. I can let a hundred go by, and wait for the **fat pitch**, the easy ball right over the plate
 - Two readings of the same question. Baldwin Locomotive had better prospects at the end of 1933, and an advisory service said to hold it and sell Beatrice Creamery. Nobody had asked what either was *worth*. Beatrice had six times the sales and nine times the past earnings per share, at almost the same price. Baldwin went bankrupt in 1935, and Beatrice more than doubled
 
 ## Research and managers
@@ -755,8 +779,8 @@ It makes kettles. It has 20 million shares.
 ### The daily work
 - **Liquidity** is the right to change my mind. If I give it up, I should be paid for it, and more for ten years than for two months. It disappears when everybody wants it
 - **Hedge** when it's cheap. In 1988–90 Japanese institutions sold insurance against their own market for almost nothing, and it fell 40%. An overpriced hedge is as bad as an overpriced share
-- **Buy in parts.** The test before the first purchase: *would I want more at a lower price?* If not, I'm speculating, or I don't trust the company
-- Prices can change value too. A weak bank with a high share price can sell shares and become strong. With a low one it may fail
+- **Buy in parts.** The test before the first purchase: *would I want more at a lower price?* If not, I'm speculating, or I don't trust the company. Buying something that is still dropping is called *catching a falling knife*, so nobody gets the bottom, and buying in steps is the honest answer
+- Prices can change value too. George Soros calls it **reflexivity**. A weak bank with a high share price can sell shares and become strong. With a low one it may fail
 - **Inside information:** stay well inside the law, even if others don't
 
 ### If I don't have the time
@@ -867,14 +891,14 @@ It makes kettles. It has 20 million shares.
 
 ### The balance sheet as a warning
 - It's used more often to find danger than bargains. Three questions: enough cash, current assets well above current debts, and nothing large falling due soon?
-- Usual tests: current assets at least **twice** current debts, and, without inventory, at least **equal**
+- Usual tests: current assets at least **twice** current debts, and, without inventory, at least **equal** (the **acid test**)
 - A failed test needs a reason. A grain company borrows heavily every season. Douglas Aircraft borrowed for real orders
 - **Bank loans are often the first sign.** Trouble rarely starts with suppliers
 - **A bond about to mature** can kill a company that earns enough. Fisk Rubber couldn't pay $8 million at the end of 1930. In June 1933 a Colorado Fuel bond due in 14 months sold at 45, and its *preferred share* at 54. Both prices couldn't be right
 - **Compare over years.** Profit − dividends should equal the growth in the owners' account. For U.S. Industrial Alcohol there was a hole of $8.8 million in ten years
 - **A loss can make a company safer.** If inventory falls by more than the loss, the rest has turned into cash. Plymouth Cordage lost money and doubled its cash. Mallinson lost money and ended with $20,000
 - The opposite happened in 1919–20: large profits, all of them in overpriced stock bought with bank loans
-- Over decades, ask whether the new money earned anything. U.S. Steel's didn't earn much
+- Over decades, ask whether the new money earned anything. U.S. Steel's capital more than doubled between 1902 and 1932, from $987 million to $2,112 million, and earned 8.1% a year in the first decade, 9.6% in the second and 5.2% in the third
 
 ### What the balance sheet is for today
 - **Klarman**'s essay admits that as a young man he read the book too literally: find shares below liquidation value, buy, wait. Few exist, everybody has the same screen, and many debts aren't on the page: leases, pensions, warranties, promises to staff
@@ -977,6 +1001,7 @@ It makes kettles. It has 20 million shares.
 - **Westmoreland Coal** had $2.8 million in cash and a price of $1.4 million. "Stocks sell on earnings and dividends and not on cash-asset values"
 - **A buyer may need it more than I do.** Standard Oil of Nebraska cost $6 a share in 1939, about its net cash. Its supplier paid $17.50 to keep the outlets from a rival
 - Voluntary closures nearly always paid more than the market price before. *Note: these are chosen examples*
+  - American Glue went from $53 to over $139, Lyman Mills from $112 to $220, Federal Knitting Mills from $20 to $34
 - Owning everything can't be less safe than owning a limited claim on it. American Laundry's shares cost $4.3 million in 1933, with $4 million in cash. People would have called a *bond* of that size safe, and the shares not
 - They compared cheap and dear shares in eight yearly tests from 1924 to 1931 as well. The result leaned towards the cheap ones and proved nothing, and they said so
 - They also studied 648 companies at the end of 1938. Together they cost 47% more than their assets, but nearly half cost less. The averages hid the typical share
@@ -1145,9 +1170,9 @@ It makes kettles. It has 20 million shares.
 | **Convertible** | Early gains | More income only if I give up my protection |
 | **With warrants** | A rising market. Sell the warrant, keep the bond | Buyers overpay for them |
 
-
 ### The small print of a convertible
 - **Dilution.** If the company splits its shares or sells new ones cheaply, my conversion price should fall too. Check that the clause exists, and that it protects the face value only, not my profit
+  - Their formula: new conversion price = (old price × old shares + issue price × new shares) ÷ all shares. With 100 shares at $50 and 100 new ones sold at $30, it falls to $40
 - The price may also **go up** on dates, or as other holders convert. Anaconda had five blocks, from $53 to $65. That pushes people to convert early, which is its purpose
 - Bad versions: a right that only the *company* can use, a "bond" that turns into preferred shares, a right that starts years later, and a convertible first sold far above par. At 142, AT&T's was a share with a bond's name
 - *Note: start-up investors use the same two clauses today, "weighted average" and "full ratchet"*
@@ -1194,7 +1219,7 @@ It makes kettles. It has 20 million shares.
 - *If I can't say why I'm on the right side, the authors tell me to buy the index*
 
 ### The evidence for cheapness
-- Sort all shares from cheap to dear, wait, repeat. The cheap group has won over nearly all long periods and in most countries. In 1927–2018, cheap minus dear made 3.35% a year
+- Sort all shares from cheap to dear, wait, repeat. The cheap group has beaten the expensive one, the **glamour stocks**, over nearly all long periods and in most countries. In 1927–2018, cheap minus dear made 3.35% a year
 - In the bear market of the early 2000s the cheapest fifth fell 19% and the market 45%. In 2007–09 both fell 51%
 - **The gain is at the extremes.** Avoid the dearest tenth, look in the cheapest. The middle doesn't matter
 - **Losers become winners, slowly.** One bad year isn't enough. After two or three bad years, the worst shares did better than the best
@@ -1211,7 +1236,7 @@ It makes kettles. It has 20 million shares.
 - *Graham saw all of this. James Grant thinks he'd have laughed at the idea that "behavioural" finance is a separate subject*
 
 ### Where should I look?
-- **Specialise first.** A man from Europe who thinks US oil is a good idea buys a lease from a man who has studied that coast for twenty years. Who wins?
+- **Specialise first.** This is the **circle of competence**, and Greenwald's version is active: not only staying out of what I don't know, but building one small field I know better than the seller. A man from Europe who thinks US oil is a good idea buys a lease from a man who has studied that coast for twenty years. Who wins?
 - At least 1,000 hours for one industry. Grow outward from what I know, one step at a time
 - By industry, or by region. For small companies a region works well: I can talk to the customers
 - Inside my field: **ugly, boring, obscure, disappointing**. Trouble in the industry, no analysts, bankruptcy, lawsuits, spinoffs, one bad division hiding good ones
@@ -1243,7 +1268,7 @@ It makes kettles. It has 20 million shares.
 - The market also exaggerates good words. A split or a merger adds nothing by itself
 
 ### Liquidations
-- Most people refuse to own something that is ending, so the last puff can be free
+- Most people refuse to own something that is ending, so the last puff can be free. That's where the name **cigar butt** comes from. Buffett later warned against buying whole *businesses* that way: the bad business eats the bargain
 - **City Investing Liquidating Trust**, 1985: about $5 of assets for $3, with no ticker, no analyst and tired holders. It paid out about $9 by 1991
 
 ### Spinoffs
@@ -1258,6 +1283,7 @@ It makes kettles. It has 20 million shares.
 
 ### Rights
 - If I do nothing, I pay. A fund has 1 million shares worth $25, and each may buy one more at $15. Afterwards everything is worth $20. Use the right or sell it. Ignoring it costs 20%
+  - What one right is worth, before the shares trade without it: (share price − price of the new share) ÷ (rights needed for one new share + 1). Here (25 − 15) ÷ (1 + 1) = $5
 - *Note: this one matters for Vietnamese shares, where rights issues are common*
 
 ### Odd papers
@@ -1272,9 +1298,10 @@ It makes kettles. It has 20 million shares.
 ### Bankrupt companies
 - They fail from bad operations, legal trouble or **too much debt**. The third is the best for a buyer, since the business may be fine
 - In a US bankruptcy the company goes on working. Interest and dividends stop, bad contracts end, and cash builds up
-- Voluntary debt swaps often fail, because each holder does best if *the others* accept. A condo building that needs everyone's money for a repair has the same problem
+- Voluntary debt swaps often fail, because each holder does best if *the others* accept. Klarman compares it to the **prisoner's dilemma**. A condo building that needs everyone's money for a repair has the same problem
 - Three stages: just filed (most confusion, best prices), negotiating, and agreed (small and predictable)
-- **Method:** value the whole pie, correct the accounts, look for hidden assets and debts, then share it out from the top: secured, senior, junior, preferred, common. The class that is only *partly* covered gains and loses the most
+- **Method:** value the whole pie, correct the accounts, look for hidden assets and debts, then share it out from the top: secured, senior, junior, preferred, common. The class that is only *partly* covered gains and loses the most. It's called the **fulcrum security**
+- **Who can block the plan?** A third of one class is often enough to stop it. Whoever holds that third can ask for something in return for not delaying everyone else
 - **Harcourt Brace Jovanovich**, 1990: the business was worth $1.4–1.7 billion, and junior bonds that might get 63–95 cents sold for 25
 - **Bank of New England**, 1990: its junior bonds sold at about 10 cents while the *shares*, paid after them, were still worth $250 million. **Before I buy a troubled company's shares, I look at the price of its bonds**
 - Avoid the common shares of a bankrupt company at almost any price
@@ -1287,12 +1314,25 @@ It makes kettles. It has 20 million shares.
 - Aim to avoid a serious loss over several years, and compare everything with the safe rate
 - 16% a year for ten years beats 20% for nine years and one loss of 15%: $4,411 against $4,386 on $1,000. The second investor looks better in nine years out of ten
 - After a fall of 50% I need 100%
+- Klarman's reason is **compounding**. $1,000 becomes:
+
+| Yearly return | 5 years | 10 years | 20 years | 30 years |
+|---|---|---|---|---|
+| 6% | $1,338 | $1,791 | $3,207 | $5,743 |
+| 8% | $1,469 | $2,159 | $4,661 | $10,063 |
+| 10% | $1,611 | $2,594 | $6,727 | $17,449 |
+| 12% | $1,762 | $3,106 | $9,646 | $29,960 |
+| 16% | $2,100 | $4,411 | $19,461 | $85,850 |
+| 20% | $2,488 | $6,192 | $38,338 | $237,376 |
+
+- A modest rate kept for a long time does the work. One large loss can undo years of it
 - Judge in absolute terms: "you cannot, after all, spend relative performance"
 - Work **from the bottom up**. Top-down needs five guesses in a row to be right. At 80% each, that's a 33% chance
 - Risk doesn't create return. A low price does. High return with low risk exists where others won't look, and high risk with low return is anything popular
 - **Beta** knows nothing about the business, the price or whether I must sell. Price swings matter in three cases: I have to sell, the company has to raise money, or I want to buy and have no cash
 - Be ready for futures unlike the present. I insure a house against a flood that may never come
 - **Keep cash coming in.** Holdings that end, pay or get bought give me money when prices are low
+- Cash also has a hidden use. Being fully invested, or stuck in something I can't sell, has an **opportunity cost**: the good purchase I can't make later
 
 ## Who is on the other side, and what do they want?
 *The first third of* Margin of Safety *is about everybody who makes me lose money, beginning with me. It explains where bargains come from: the foolishness here is the opportunity later.*
@@ -1301,7 +1341,7 @@ It makes kettles. It has 20 million shares.
 - Traders bid up some tins of sardines. A buyer opened one and became ill. The seller explained that these were for trading, not for eating
 - If the market closed for ten years, would I still want it?
 - A factory, a rented house and a forest give their owner cash. Paintings, coins and baseball cards depend on the next buyer. A savings bank that later failed paid $13 million for one painting
-- An investor can gain from three things: the cash the business makes, a higher multiple, and a smaller gap to value. A speculator needs somebody to pay more
+- An investor can gain from three things: the cash the business makes, a higher multiple, and a smaller gap to value. A speculator needs somebody to pay more: a **greater fool**, and if nobody comes, it's me
 - **Disk drives**, 1983: twelve companies were worth $5.4 billion together, and $1.5 billion by the end of 1984. The industry was real and grew enormously. Most of its investors lost
 - **The Spain Fund**, 1989, rose to more than double the value of the shares it owned. Anybody could buy the same shares in Spain
 - Mr. Market's trap is **feedback**: a rising price feels like proof that I'm right
@@ -1329,6 +1369,18 @@ It makes kettles. It has 20 million shares.
 - They ask what others will buy next, while the others ask the same. Clients demand it, so both are to blame
 - Would I eat in a restaurant where the chef eats elsewhere? A Roman engineer stood under his own arch when the supports came away
 - Their rules: always fully invested, no small companies, no bankrupt ones, no shares without a dividend, one narrow box. A fund of $1 billion with twenty positions couldn't look at a company worth less than $1 billion. In 1991 only 559 were bigger
+- **Window dressing:** before the quarterly report, some sell the embarrassing shares and buy the winners, so that the list looks good. It makes cheap shares cheaper
+- Professionals time the market as badly as everybody else. Graham and Dodd added up the cash of twelve investment funds:
+
+| Date | Dow | Cash and government bonds |
+|---|---|---|
+| September 1937 | 154.5 | $35 million |
+| March 1938 | 99 | **$83 million** |
+| December 1938 | 154.8 | $27 million |
+| June 1939 | 130.6 | $36 million |
+| September 1939 | 152.5 | $24 million |
+
+- They held the most cash when shares were cheapest
 - *For a small investor, that's an advantage that costs nothing*
 - **Portfolio insurance** promised safety by selling when prices fell. In October 1987 everybody's program sold at once. A rule that is safe for one can be dangerous when all follow it. *Any developer who has seen a thousand clients retry at the same second knows this*
 - **Index funds:** he called them a fad, because if everybody indexes, nobody sets prices, and because changes in the index force purchases at any price. *Note: this is the book's clearest mistake. His own evidence against professionals is the best argument for the index*
@@ -1430,7 +1482,7 @@ It makes kettles. It has 20 million shares.
 - The best businesses almost never sell below book value. Carefully estimated future earnings can be a margin of safety too
 - **Microsoft**, 2010: ten years of growing earnings and a falling price, while everybody feared tablets
 - **CVS**, 2010: split it into two businesses, value one, and see what the other costs
-- **Mortgages**, 2009: everybody hated them. The question was whether the price assumed something even worse than the facts
+- **Mortgages**, 2009: everybody hated them. The question was whether the price assumed something even worse than the facts. One group of 246 loans, on homes once appraised at $71.4 million and by then worth about $38.6 million, cost $24.3 million. His average return on these mortgages was 12.5%
 - Paying 50 times earnings: at 30% growth I make 17% a year, if the multiple ends at 30. At 15% growth, and a multiple of 20, I *lose* 4% a year
 - Cash is what is left when nothing qualifies. And one fund made 18% a year while its average investor lost money, because of when they came and went
 
@@ -1456,6 +1508,7 @@ It makes kettles. It has 20 million shares.
 - Quality helps in a storm. The Argentine brewer **Quilmes** could raise prices after the peso lost 75%
 - Choose companies, not the index, which is often full of banks and state groups. *Note: they are stock pickers. For most people a cheap broad fund is still the honest choice*
 - Go when nobody wants to: India in 2001, Vietnam in 2010. They found good consumer companies while the banks and property companies were in crisis
+- Emerging markets swing far more. Their P/E was 50–60% below the American one in 1998–99 and 2001–02, equal or higher in 1995–96 and around 2013, and 40–50% below when the essay was written in 2022
 - A safer road is a global company with strict rules at home. In 2009 Heineken cost 17 times earnings, and its Indian partner 46
 - *Note: for my Vietnamese shares, three points go on the checklist: who controls it, what do they want, and what happens to small owners when money is raised*
 
@@ -1502,6 +1555,16 @@ It makes kettles. It has 20 million shares.
   3. *How much do interest rates matter?*
   4. *When do I buy?*
 - Bonds had three problems in place of one: is it safe, what will rates do, and what will the money be worth?
+- Their first table asks what a "normal" price even is. Three calm periods, on average:
+
+| | 1911–13 | 1923–25 | 1936–38 |
+|---|---|---|---|
+| Dow, price ÷ earnings | 10.1 | 9.5 | 16.3 |
+| Dow, dividend yield | 6.3% | 5.5% | 4.5% |
+| U.S. Steel, price ÷ earnings | 8.6 | 8.1 | 28.8 |
+| Good railway bonds, yield | 4.1% | 4.7% | 3.7% |
+
+- Twenty-five years of history gave no fixed normal. The market paid much more for each dollar of profit in the third period, when business was worse than in the second
 - Their answer: for leading companies, wait for a depressed market. For the unpopular ones, there is something to find at almost any time, except perhaps at the top of a boom
 
 ### Does it still work?
@@ -1582,24 +1645,37 @@ It makes kettles. It has 20 million shares.
 - Why can't a franchise shrink safely?
 
 # Words
+- **Acid test:** cash and receivables at least equal to current debts
+- **Barrier to entry:** something the company inside can do and a newcomer can't
 - **Book value:** what the accounts say the owners have
 - **Catalyst:** an event that turns value into money for the owners
+- **Circle of competence:** the field I know better than the person I trade with
 - **Convertible:** a bond or preferred share that can be exchanged for common shares
 - **Coverage:** how many times profit pays all the fixed charges
 - **Cumulative:** missed dividends add up and must be paid later
 - **Current-asset value (net-net):** cash, receivables and inventory, minus every debt
+- **Dilution:** what present owners lose when others get shares cheaply
 - **Earning power:** profits shown over several years, plus a good reason to expect them to continue
 - **Earnings power value (EPV):** today's normal profit ÷ the return I require. No growth
+- **Economies of scale:** lower cost per unit for the largest company in a market
+- **Enterprise value:** the price of the whole business, debt included and spare cash taken out
 - **Fade:** the yearly chance that a franchise loses its protection
 - **Fallen angel:** a bond that was good when issued and has weakened since
 - **Franchise:** a business that competitors can't enter on equal terms. Nothing to do with restaurants
+- **Fulcrum security:** the class of claims only partly covered by a bankrupt company's value
+- **Glamour stock:** popular and expensive, the opposite of a value stock
+- **Greater fool:** the person a speculator needs, who will pay even more
 - **Hedge:** something that should rise when my holding falls
 - **Income bond:** pays interest only if it's earned
 - **Intrinsic value:** the value supported by facts. Always a range
 - **Liquidation value:** what the assets would bring if the business closed
 - **Margin of safety:** the distance between value and price that pays for my mistakes
+- **Mr. Market:** Graham's name for the moods behind daily prices
+- **Network effect:** a product becomes more useful as more people use it
+- **Opportunity cost:** what I lose because I can't take the next chance
 - **Private market value:** what an informed industrial buyer would pay for the whole
 - **Pyramid:** companies stacked on companies, with debt at every level
+- **Reflexivity:** a price that changes the business behind it
 - **Reproduction value:** what a rival would spend to build the same business today
 - **Rights:** a chance for present owners to buy new shares first, usually cheaply
 - **Sinking fund:** money used each year to repay part of a debt
@@ -1607,9 +1683,14 @@ It makes kettles. It has 20 million shares.
 - **Value trap:** cheap against its assets, and it stays that way because managers waste them
 - **Warrant:** a long right to buy shares at a fixed price
 - **Watered stock:** shares issued for more than was really paid in
+- **Window dressing:** changing a portfolio just before a report, for its looks
 
 # Quotes
 **Graham and Dodd**
+- "Many shall be restored that now are fallen, and many shall fall that now are in honor." The line from the Roman poet Horace that opens the book
+- "We must recognize, however, that intrinsic value is an elusive concept."
+- "Where growth is generally expected, the price is rarely reasonable."
+- "only strong companies have strong bonds"
 - "to regard investment quality as something independent of price is a fundamental and dangerous error"
 - "while a trend shown in the past is a fact, a 'future trend' is only an assumption"
 - "the liabilities are real but the value of the assets must be questioned"
@@ -1620,15 +1701,25 @@ It makes kettles. It has 20 million shares.
 - "You cannot make a quantitative deduction to allow for an unscrupulous management; the only way to deal with such situations is to avoid them."
 
 **Klarman**
+- "loss avoidance must be the cornerstone of your investment philosophy"
+- "By itself risk does not create incremental return; only price can accomplish that."
+- "Price decline alone does not make a security a bargain"
+- "the marriage of a contrarian streak and a calculator", his description of value investing in the new preface to *Security Analysis*
 - "you cannot, after all, spend relative performance"
 - "the avoidance of loss is the surest way to ensure a profitable outcome"
 - "The trick of successful investors is to sell when they want to, not when they have to."
 - "Diversification, after all, is not how many different things you own, but how different the things you do own are in the risks they entail."
 
 **Greenwald and co-authors**
+- "It is not size but size in a specific market that matters."
+- "The irrationality of others creates opportunities; your own irrationality creates losses."
 - "The ideal price for growth is zero: pay in full for the current assets or earnings power and get the growth for free."
 - "The moment of purchase is the time of maximum risk if by risk you mean a permanent loss."
 - "No franchise is eternal."
+
+**The modern essays**
+- "if we avoid the losers, the winners will take care of themselves" (Howard Marks, the motto of his firm)
+- "a spreadsheet, no matter how good, is not business reality" (Steven Romick)
 
 # References
 - *Security Analysis: Principles and Technique* (7th ed.), Benjamin Graham and David L. Dodd, edited by Seth A. Klarman
