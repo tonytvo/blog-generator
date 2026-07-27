@@ -13,7 +13,7 @@ tags: ["valueinvesting", "investing", "learning"]
 
 # [Passive or Active Investing](/passive-or-active-investing)
 - [Passive or Active Investing](/passive-or-active-investing): should I pick stocks at all?
-  - *A Random Walk Down Wall Street: The Best Investment Guide That Money Can Buy* (13th ed.), Burton G. Malkiel
+  - Winning the Loser's Game: Timeless Strategies for Successful Investing (8th ed., 2021), Charles D. Ellis
   - *The Intelligent Investor: The Definitive Book on Value Investing* (3rd ed.), Benjamin Graham, with Jason Zweig
   - [*The Intelligent Asset Allocator*](/asset-allocation-summary), William Bernstein
 
@@ -45,6 +45,7 @@ tags: ["valueinvesting", "investing", "learning"]
   - *The Most Important Thing: Uncommon Sense for the Thoughtful Investor*, Howard Marks
   - *The Psychology of Money: Timeless Lessons on Wealth, Greed, and Happiness*, Morgan Housel
   - *The Little Book of Behavioral Investing: How Not to Be Your Own Worst Enemy*, James Montier
+  - *The Art of Execution: How the World's Best Investors Get It Wrong and Still Make Millions*, Lee Freeman-Shor
 
 # [Special Situations and Crises](/special-situations-and-crises)
 - [Special Situations and Crises](/special-situations-and-crises): what do I do when something unusual happens?
