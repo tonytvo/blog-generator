@@ -51,4 +51,4 @@ tags: ["valueinvesting", "investing", "learning"]
 - [Special Situations and Crises](/special-situations-and-crises): what do I do when something unusual happens?
   - *You Can Be a Stock Market Genius: Uncover the Secret Hiding Places of Stock Market Profits*, Joel Greenblatt
   - *Manias, Panics, and Crashes: A History of Financial Crises* (8th ed.), Robert Z. Aliber, Charles P. Kindleberger and Robert N. McCauley
-  - *Principles for Dealing with the Changing World Order: Why Nations Succeed and Fail*, Ray Dalio
+  - *Principles for Navigating Big Debt Crises*, Ray Dalio

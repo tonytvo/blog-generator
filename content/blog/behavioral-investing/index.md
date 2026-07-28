@@ -211,7 +211,7 @@ Together they make one chain of questions:
 - **What I live through convinces me more than what I read.** John F. Kennedy said that he learned about the Depression at Harvard, because his family was richer than ever
 - **Ulrike Malmendier and Stefan Nagel** studied fifty years of surveys. How much risk people took all their lives depended on what happened to them **early in adult life**, not on intelligence or education
 
-![Two charts of growth from age 13. Shares: for someone born in 1970 $1 became over $9, for someone born in 1950 it stayed near $1. Prices: nearly tripled for someone born in 1960, and rose by two fifths for someone born in 1990](./born-when.png)
+![Two charts of growth from age 13. Shares: for someone born in 1970 $1 became over $9, for someone born in 1950 it stayed near $1. Prices: nearly tripled for someone born in 1960, and rose by two fifths for someone born in 1990](https://tonytvo.github.io/images/behavioral-investing/born-when.png)
 
 - In November 2009 unemployment was about 10% in America. For young Black men without a high school diploma it was 49%, and for white women over 45 with a degree it was 4%. One country, three economies
 - German and Japanese shares were wiped out by the war, while American shares more than doubled
@@ -333,7 +333,7 @@ Together they make one chain of questions:
 ### The number game
 - Pick a number from 0 to 100. The winner is closest to **two-thirds of the average**. Montier played it with over 1,000 professionals
 
-![Bar chart of the numbers chosen, with peaks at 0, 1, 22, 33 and 50, and the winning number 17 marked](./two-thirds-of-the-average.png)
+![Bar chart of the numbers chosen, with peaks at 0, 1, 22, 33 and 50, and the winning number 17 marked](https://tonytvo.github.io/images/behavioral-investing/two-thirds-of-the-average.png)
 
 - 50 is no thought at all. 33 expects everyone else to say 50. 22 expects everyone else to say 33. 0 is the logical end, and the choice of economists. Above 67 can't win, and quite a few chose it
 - The average was 26, so the answer was **17**. **Three** people chose it
@@ -377,7 +377,7 @@ Together they make one chain of questions:
 - **The price I paid is an anchor too.** I buy a gold bar for £1,000. Next day someone offers £500. I refuse, even when I learn that the market price is only £250. In ten years I'll have forgotten the £1,000, and £500 will look generous. The gold hasn't changed
 - **Analysts** show the same thing. Their forecasts have the shape of the profits, moved to the right
 
-![Two charts. Left: analysts' forecasts follow company profits up and down with a delay from 1986 to 2009. Right: in 2008 forecasts for mining profits shot upward from the peak while later figures fell back](./forecasts-follow.png)
+![Two charts. Left: analysts' forecasts follow company profits up and down with a delay from 1986 to 2009. Right: in 2008 forecasts for mining profits shot upward from the peak while later figures fell back](https://tonytvo.github.io/images/behavioral-investing/forecasts-follow.png)
 
 - In 2008 his firm's analysts agreed that they were always late. Then they called the companies, who said the recession wouldn't touch them, and came back: "We can't cut our numbers!"
 - We also **react too little at a turning point, and too much to noise in a calm trend**
@@ -421,7 +421,7 @@ Together they make one chain of questions:
 - **The mining super cycle.** China was growing, which was true, so analysts drew the line straight up from the peak. A straight line from the top of a boom is a warning I can see **at the time**
 - **The same share, told twice.** Company A is a big winner and company B a big loser. They are one share, ending on the same day. Only the time span differs:
 
-![Left: a rising line called company A. Right: a long fall followed by a small recovery, called company B, with company A shown to be only its last part](./same-share-two-charts.png)
+![Left: a rising line called company A. Right: a long fall followed by a small recovery, called company B, with company A shown to be only its last part](https://tonytvo.github.io/images/behavioral-investing/same-share-two-charts.png)
 
 - When my share falls, I pick the time span and the story that keep it attractive. Freeman-Shor calls it **NaFF-Bee**, for "narrative fallacy framing bias". The story isn't broken, I say, only late
 - **Learn the excuses in advance**, and check the list when I'm losing: "If only"; "I would have been right but for"; "It just hasn't happened yet"; "Who could have foreseen". Peter Lynch adds: it's already down so much; you can tell when it hits the bottom; they always come back; I'll sell when it recovers a little
@@ -448,7 +448,7 @@ Together they make one chain of questions:
 - Very good and very bad conditions rarely last, because supply and demand answer them
 - **Progress is slow and setbacks are fast.** The Wright brothers flew in 1903, and the press took real notice in **1908**. Deaths from heart disease have fallen by over 70% since 1965, and no headline says so, because no day looked different
 
-![Line of US output per person since 1850 on a log scale, rising about twentyfold, with grey bands for each recession](./growth-and-recessions.png)
+![Line of US output per person since 1850 on a log scale, rising about twentyfold, with grey bands for each recession](https://tonytvo.github.io/images/behavioral-investing/growth-and-recessions.png)
 
 - In those 170 years, Housel counts nine major wars, a flu that killed 675,000 Americans, four murdered presidents, 33 recessions and at least 12 falls of a third or more in shares. And people became about **twenty times** richer
 - **Growth takes compounding. Destruction needs one point of failure**
@@ -555,7 +555,7 @@ Together they make one chain of questions:
 - "Everything in investing is a two-edged sword and operates symmetrically, with the exception of superior skill."
 - "In good years in the market, it's good enough to be average." In bad years, do better
 
-![Two diagrams of risk and return. Left: a portfolio above the market line, more return for the same risk. Right: a portfolio to the left of the line, less risk for the same return](./two-ways-to-be-good.png)
+![Two diagrams of risk and return. Left: a portfolio above the market line, more return for the same risk. Right: a portfolio to the left of the line, less risk for the same return](https://tonytvo.github.io/images/behavioral-investing/two-ways-to-be-good.png)
 
 - Most people notice only the first kind of skill. Marks thinks that the second may be the better one, and in good times nobody can see it
 - *Note: his example of a manager with "a ton" of skill has almost none by his own formula. It takes twice the market's loss for a little less than twice its gains*
@@ -571,7 +571,7 @@ Together they make one chain of questions:
 - **But movement can become loss.** People say that they can live with a fall. They find out at the bottom that they can't, sell, and miss the recovery. A paper loss becomes a real one. Marks calls it **the greatest error in investing**. Housel separates the two: what I can bear **financially** and what I can bear **emotionally**
 - **Deep losses rarely heal.** The arithmetic is against me:
 
-![Gain needed to get back to the starting price: 11% after a loss of 10%, 25% after 20%, 50% after 33%, 100% after 50%, 300% after 75% and 900% after 90%](./what-a-loss-needs.png)
+![Gain needed to get back to the starting price: 11% after a loss of 10%, 25% after 20%, 50% after 33%, 100% after 50%, 300% after 75% and 900% after 90%](https://tonytvo.github.io/images/behavioral-investing/what-a-loss-needs.png)
 
 - In Freeman-Shor's data, 131 investments fell by more than 40%. Only 21 of them later more than doubled, and **not one** got back to the price paid
 - **Small losses hurt slowly.** I want to double my money in eight years, which takes about 9% a year. After two years I'm down 10%, and now I need 14% a year. After two more flat years I need **22%**. "Large losses kill you quickly, while small losses kill you slowly."
@@ -590,7 +590,7 @@ Together they make one chain of questions:
 ## More risk doesn't mean more return
 - The usual graph goes up and to the right, so people think that more risk makes more money. But if risky things could be counted on to pay more, **they wouldn't be risky**. They have to *look* as if they'll pay more, or nobody would buy them
 
-![Left: the usual line, with return rising with risk. Right: the same line with bell curves that grow wider as risk rises, the last one reaching below zero](./risk-and-return.png)
+![Left: the usual line, with return rising with risk. Right: the same line with bell curves that grow wider as risk rises, the last one reaching below zero](https://tonytvo.github.io/images/behavioral-investing/risk-and-return.png)
 
 - As I move right, the expected return rises, **and so does the width of what can happen**, until it includes a loss
 - **High return with low risk is possible**, and it comes from paying less than a thing is worth. The method is in [valuation fundamentals](/valuation-fundamentals)
@@ -601,7 +601,7 @@ Together they make one chain of questions:
 - **"Worst case" usually means the worst so far.** Housel: when the Depression came, nothing like it had ever happened. Egyptians marked the Nile's highest flood and took it for the limit. The Fukushima reactor was built for the worst past earthquake. That is a failure of **imagination**
 - Marks's father told of a gambler who heard about a race with only one horse, and bet the rent. Halfway round, the horse jumped the fence and ran away
 
-![A bell curve with a large normal zone, worse and better zones on each side, thin outer zones outside the usual range, and an edge marked never seen](./how-bad-is-bad.png)
+![A bell curve with a large normal zone, worse and better zones on each side, thin outer zones outside the usual range, and an edge marked never seen](https://tonytvo.github.io/images/behavioral-investing/how-bad-is-bad.png)
 
 - **Averages kill.** The six-foot man drowned crossing a stream five feet deep **on average**. If 2% of loans fail in an average year, one bad year can still sink someone with debt. A 5% vacancy rate hides the year with no tenant for five months
 - Double sixes should come once in 36 rolls. They can come five times in a row and then not for 175 rolls, and still be on average. What "should happen" can ruin me first
@@ -622,7 +622,7 @@ Together they make one chain of questions:
 ## What is the market paying for risk?
 - Each step up in risk should pay more than the last. Marks compared a normal market with 2004:
 
-![Return demanded for ten investments from cash to venture capital. The 2004 line starts lower and rises more slowly than the normal line](./the-price-of-risk.png)
+![Return demanded for ten investments from cash to venture capital. The 2004 line starts lower and rises more slowly than the normal line](https://tonytvo.github.io/images/behavioral-investing/the-price-of-risk.png)
 
 - The 2004 line is **lower**, because cash paid only 1%. It is also **flatter**, so each step paid less. From ten-year Treasuries to high yield bonds, the normal gap is six points. In 2004 it was three
 - "I wouldn't touch it at any price" had become "looks like a solid investment to me". He calls the process **richening**
@@ -790,7 +790,7 @@ Together they make one chain of questions:
 - **They're common.** GMO found more than 30 since 1925, about one every three years, and every one burst
 - **They're predictable surprises, not black swans.** Some people know, it gets worse with time, and it ends in a shock. **That** it will end is sure. **When** isn't. "If something can't go on forever, it won't." — Herb Stein
 
-![Five boxes joined by arrows: displacement, credit creation, euphoria, distress and revulsion](./five-stages-of-a-bubble.png)
+![Five boxes joined by arrows: displacement, credit creation, euphoria, distress and revulsion](https://tonytvo.github.io/images/behavioral-investing/five-stages-of-a-bubble.png)
 
 - The pattern comes from a paper of 1867. A crisis is a matter of the mind, not the purse. People speculate most exactly when it is most dangerous. "Panics do not destroy capital; they merely reveal the extent to which it has been previously destroyed"
 - *Note: Montier says that John Stuart Mill wrote it, and so did my old post. It was [John Mills](https://hetwebsite.net/het/profiles/mills.htm), a banker from Manchester*
@@ -815,7 +815,7 @@ Together they make one chain of questions:
 ### Trading out of boredom
 - In a laboratory, people traded one simple share whose true value was known and fell each round. They **couldn't resell it**, so there was no greater fool to hope for. They still made a bubble
 
-![Price paid against true value over twelve rounds. The price starts below value, rises to more than twice the value by round five, and falls toward it at the end](./trading-out-of-boredom.png)
+![Price paid against true value over twelve rounds. The price starts below value, rises to more than twice the value by round five, and falls toward it at the end](https://tonytvo.github.io/images/behavioral-investing/trading-out-of-boredom.png)
 
 ## Seven forces that work on everyone
 *Marks's list. The information is the same for all of us. These decide what we do with it.*
@@ -835,7 +835,7 @@ Together they make one chain of questions:
 
 ## The crowd
 
-![One line on the left, and three lines of different lengths on the right, marked A, B and C. B matches](./pick-the-line.png)
+![One line on the left, and three lines of different lengths on the right, marked A, B and C. B matches](https://tonytvo.github.io/images/behavioral-investing/pick-the-line.png)
 
 - It's B. Now imagine that seven other people have just said A. In **Solomon Asch's** experiments, people went along with the wrong group about a **third** of the time, and three-quarters did it at least once. **Three** people who are wrong together are enough
 - *Note: turn it round, and two-thirds of the answers were independent*
@@ -926,7 +926,7 @@ Together they make one chain of questions:
 - **After a loss it gets stronger.** Two coaches lost last week. One changes the team and the other doesn't, and both lose again. Nearly 70% say that the one who did **nothing** regrets it more. If they had won last week, 90% say the one who made changes. So after a bad quarter, the urge to "do something" is about regret, not about the shares
 - **We hold for less and less time:**
 
-![Average time a share was held on the New York Stock Exchange, from about one to two years in the 1920s to ten around 1940, seven or eight in the 1950s and early 1960s, and under one year by the late 2000s](./holding-period.png)
+![Average time a share was held on the New York Stock Exchange, from about one to two years in the 1920s to ten around 1940, seven or eight in the 1950s and early 1960s, and under one year by the late 2000s](https://tonytvo.github.io/images/behavioral-investing/holding-period.png)
 
 - Over one year, most of my return is mood. Over five, **80%** comes from the price I paid and the growth in cash. What I can study matters only if I stay
 - **The fat pitch.** Ted Williams divided the strike zone into **77 cells**, and swung only at balls in his best ones. He could still be called out. An investor can't. Buffett: nobody calls a strike. Marks: "You simply cannot create investment opportunities when they're not there."
@@ -943,7 +943,7 @@ Together they make one chain of questions:
 
 - The Dow made about 11% a year with dividends from 1950 to 2019. The price was fear, doubt and regret:
 
-![The Dow Jones from 1950 to 2019, with grey bands covering most of the chart, when it was more than 5% below its last peak](./the-fee.png)
+![The Dow Jones from 1950 to 2019, with grey bands covering most of the chart, when it was more than 5% below its last peak](https://tonytvo.github.io/images/behavioral-investing/the-fee.png)
 
 - **Netflix** gained over 35,000% from 2002 to 2018, and was below an earlier high on 94% of days. **Monster Beverage** gained 319,000%, and was below one 95% of the time
 - **There are three ways to get a $30,000 car:** pay, buy a cheaper used one, or steal it. For a return: accept the falls, take a safer asset that pays less, or try to get the return **without** the falls. Many try the third. Of 112 funds built to do it, **nine** beat a simple mix of shares and bonds in 2010–2011
@@ -981,7 +981,7 @@ Together they make one chain of questions:
 - **Carolco** made *Terminator 2* and *Rambo*, earned half a billion dollars in 1991, and was bankrupt by 1996. Housel tells its story because it's ordinary
 - There are tails inside the tails. Amazon made 6% of the index's return in 2018, almost all from two of its businesses
 
-![Share of companies that lost at least 70% and never recovered, by sector, from 57% in technology to 13% in utilities](./companies-that-never-came-back.png)
+![Share of companies that lost at least 70% and never recovered, by sector, from 57% in technology to 13% in utilities](https://tonytvo.github.io/images/behavioral-investing/companies-that-never-came-back.png)
 
 - A later study says the same: since 1926 the best [4% of American companies](https://econpapers.repec.org/RePEc:eee:jfinec:v:129:y:2018:i:3:p:440-457) made all of the market's gain over Treasury bills
 - **Buffett** said in 2013 that he had owned 400 to 500 shares and made most of his money on ten. Peter Lynch: a great investor is right six times out of ten. George Soros: it isn't how often I'm right, but how much I make when right and lose when wrong
@@ -1196,7 +1196,7 @@ Together they make one chain of questions:
 - **Hit rate** is how often I'm right. It says nothing about how much I earn when I am. "Any approach that does not embrace the possibility of winning big is doomed."
 - It is "like picking up pennies in front of an oncoming train". The many small gains don't pay for the few big losses:
 
-![A curve with a long tail of a few big losers on the left, many small losers and many small winners in the middle, and nothing on the right where the big winners should be](./what-losing-looks-like.png)
+![A curve with a long tail of a few big losers on the left, many small losers and many small winners in the middle, and nothing on the right where the big winners should be](https://tonytvo.github.io/images/behavioral-investing/what-losing-looks-like.png)
 
 - "Some people automatically sell the winners and hold on to their losers which is about as sensible as pulling out the flowers and watering the weeds." — Peter Lynch
 - **Why I sell too soon:**
