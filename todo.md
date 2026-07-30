@@ -13,8 +13,7 @@
 - The Creature from Jekyll Island
 - write summary for how economics explains the world + economics facts and fallacies
 - write summary for building wealth one house at a time + long distance investing
-- write summary for continuous delivery book + accelerate
-- write summary for stocks for the long run + winning the loser's game (charles D. Ellis)
+- write summary for stocks for the long run
 - write summary for Business Adventures: Twelve Classic Tales from the World of Wall Street + how to make a few billions dollars
 - write summary on money: story of humanity + ascent of money
 - write summary for the beginning of infinity
@@ -30,8 +29,6 @@
 
 # wip
 
-- <https://tonytvo.github.io/little-book-valuation-summary/>
 - <https://tonytvo.github.io/refactor-legacy-code-to-patterns/>
-- <https://tonytvo.github.io/financial-statement-analysis/>
 - <https://tonytvo.github.io/practical-guide-oop-summary/>
 - https://tonytvo.github.io/site-reliability-engineer-summary/

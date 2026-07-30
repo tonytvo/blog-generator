@@ -540,7 +540,7 @@ Together they make one chain of questions:
 - **So a call is borrowing to buy a share, with insurance.** The loan costs interest, and I may walk away from it
 
 ### LEAPS: options for two years
-- Recapitalizations became rare. **LEAPS:** options of up to two and a half years — do something similar for hundreds of large companies
+- Recapitalizations became rare. **LEAPS**, options of up to two and a half years, do something similar for hundreds of large companies
 - **Like a stub:** leverage, and the loss is limited. **Unlike a stub:** they end on a date, they give no tax gain to the company and no new motive to managers
 - **The order of work:** first find a share that is good by itself. Only then look for its LEAPS
 
