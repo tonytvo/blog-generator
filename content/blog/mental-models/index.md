@@ -9,13 +9,14 @@ tags: ["productivity", "learning"]
 
 - **Not sure which one?** [which model do I need](#which-model-do-i-need). **Can I trust these stories?** [where these books are weak](#where-these-books-are-weak)
 - **How do I use mental models?** [what a mental model is](#what-a-mental-model-is), [the top 12 most useful and universal mental models](#the-top-12-most-useful-and-universal-mental-models), [why we stay wrong](#why-we-stay-wrong), [which model do I need](#which-model-do-i-need), [how to practice](#how-to-practice), [avoid rut think](#avoid-rut-think)
-- **Do I know enough to decide?** [the map is not the territory](#the-map-is-not-the-territory), [circle of competence](#circle-of-competence), [work required to have an opinion](#work-required-to-have-an-opinion), [falsifiability](#falsifiability-what-would-prove-me-wrong), [sampling](#sampling-who-is-missing), [distributions](#distributions-how-extreme-can-it-get)
+- **Do I know enough to decide?** [the map is not the territory](#the-map-is-not-the-territory), [relativity](#relativity-who-sees-what-you-cant), [circle of competence](#circle-of-competence), [work required to have an opinion](#work-required-to-have-an-opinion), [falsifiability](#falsifiability-what-would-prove-me-wrong), [sampling](#sampling-who-is-missing), [distributions](#distributions-how-extreme-can-it-get)
 - **What is really true here?** [first principles thinking](#first-principles-thinking), [techniques for establishing first principles](#techniques-for-establishing-first-principles), [irreducibility](#irreducibility-what-cant-be-removed), [Occam's razor](#occams-razor), [Hanlon's razor](#hanlons-razor), [causation and correlation](#causation-and-correlation), [regression to the mean](#regression-to-the-mean), [randomness](#randomness-is-there-a-pattern-at-all)
 - **How do I choose?** [thought experiment](#thought-experiment), [second-order thinking](#second-order-thinking), [probabilistic thinking](#probabilistic-thinking), [inversion](#inversion), [necessity and sufficiency](#necessity-and-sufficiency), [trade-offs](#trade-offs-what-do-i-give-up), [optimization](#optimization-the-most-of-what), [local and global maxima](#local-and-global-maxima), [equivalence](#equivalence-is-there-another-way), [algorithms](#algorithms-find-a-process-you-can-trust), [order of magnitude](#order-of-magnitude)
-- **Where should I put my effort?** [Pareto 20/80 principle](#pareto-2080-principle), [bottlenecks](#bottlenecks), [multiplying by zero](#multiplying-by-zero), [diminishing returns](#diminishing-returns), [compounding](#compounding), [critical mass](#critical-mass), [network effects](#network-effects), [scale](#scale-what-changes-when-it-grows)
+- **How do I change something, and make it last?** [inertia](#inertia-why-is-it-so-hard-to-change), [friction](#friction-what-is-in-the-way), [activation energy](#activation-energy-have-you-enough-to-finish), [catalysts](#catalysts-what-would-speed-it-up), [entropy](#entropy-what-does-order-cost), [replication](#replication-what-must-stay-the-same)
+- **Where should I put my effort?** [Pareto 20/80 principle](#pareto-2080-principle), [bottlenecks](#bottlenecks), [multiplying by zero](#multiplying-by-zero), [diminishing returns](#diminishing-returns), [compounding](#compounding), [critical mass](#critical-mass), [network effects](#network-effects), [scale](#scale-what-changes-when-it-grows), [velocity](#velocity-is-it-the-right-direction), [leverage](#leverage-where-does-a-small-push-move-a-lot), [alloying](#alloying-what-is-worth-mixing)
 - **How do I stay safe when things go wrong?** [margin of safety](#margin-of-safety), [efficiency](#efficiency-what-does-the-waste-protect), [slack](#slack-keep-some-spare), [debt](#debt-what-will-this-cost-me-later), [surface area](#surface-area-how-much-is-exposed), [churn](#churn-how-much-turnover-is-healthy), [equilibrium](#equilibrium-what-keeps-it-steady)
-- **Why do people and systems behave like this?** [incentives](#incentives-what-does-this-teach-people-to-do-next), [Gresham's law](#greshams-law), [game theory](#game-theory-what-will-the-others-do), [externalities](#externalities), [interdependence](#interdependence-whom-do-we-need), [emergence](#emergence), [complex adaptive systems](#complex-adaptive-systems), [chaos](#chaos-why-cant-we-predict-it)
-- **How do markets and work change?** [scarcity](#scarcity), [supply and demand](#supply-and-demand), [specialization](#specialization), [monopoly and competition](#monopoly-and-competition), [creative destruction](#creative-destruction), [bubbles](#bubbles)
+- **Why do people and systems behave like this?** [incentives](#incentives-what-does-this-teach-people-to-do-next), [Gresham's law](#greshams-law), [game theory](#game-theory-what-will-the-others-do), [externalities](#externalities), [reciprocity](#reciprocity-who-goes-first), [cooperation](#cooperation-what-can-we-only-do-together), [hierarchy](#hierarchy-where-is-the-ladder), [self-preservation](#self-preservation-what-are-people-protecting), [least effort](#least-effort-what-is-the-easy-path), [interdependence](#interdependence-whom-do-we-need), [emergence](#emergence), [ecosystems](#ecosystems-what-else-will-this-touch), [complex adaptive systems](#complex-adaptive-systems), [chaos](#chaos-why-cant-we-predict-it)
+- **How do markets and work change?** [scarcity](#scarcity), [supply and demand](#supply-and-demand), [specialization](#specialization), [monopoly and competition](#monopoly-and-competition), [creative destruction](#creative-destruction), [natural selection](#natural-selection-what-does-this-environment-keep), [the Red Queen](#the-red-queen-is-anyone-getting-ahead), [exaptation](#exaptation-what-else-could-this-be-for), [niches](#niches-specialist-or-generalist), [bubbles](#bubbles)
 - **How do I get an idea across?** [audience](#audience-who-is-it-for), [genre](#genre-what-do-they-expect), [contrast](#contrast-compared-with-what), [framing](#framing-what-has-been-left-out), [rhythm](#rhythm-what-is-the-pace), [melody](#melody-what-ties-it-together), [representation](#representation-why-was-it-made-this-way), [balance](#balance), [plot](#plot-what-leads-to-what), [character](#character-who-is-telling-this), [setting](#setting-what-does-this-place-allow), [subtext](#subtext), [performance](#performance-what-changes-when-its-live)
 - **How do I think about a problem in a group, or decide in time?** See [wear six hats](/effective-learning#wear-six-hats) and [decide, and learn from it](/effective-learning#decide-and-learn-from-it).
 - **How do loops, delays and traps work?** See [Learning Organization](/learning-organization).
@@ -23,9 +24,9 @@ tags: ["productivity", "learning"]
 **How to use this page:** find your question above and read that one section. Each ends with where it comes from. "Original notes" means what was on this page before. "Oakley notes" means notes that used to be on [learning how to learn](/learn-how-to-learn), taken from an online summary. Anything marked *added* comes from neither the notes nor the books. An example without that mark comes from the book.
 
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 1: General Thinking Concepts*, tests what you believe and helps you avoid trouble.
+- Rhiannon Beaubien and Shane Parrish, *The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*, looks at the forces behind change, and at how living things adapt, compete and work together.
 - Rhiannon Beaubien and Rosie Leizrowice, *The Great Mental Models, Volume 3: Systems and Mathematics*, shows why results are rarely in proportion to effort.
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 4: Economics and Art*, covers what you give up, and how a message is received.
-- Volume 2, on physics, chemistry and biology, isn't on this page.
 
 # How do I use mental models?
 
@@ -86,6 +87,10 @@ This table is added. It isn't from the books.
 | A great result, then an ordinary one | [regression to the mean](#regression-to-the-mean) | [diminishing returns](#diminishing-returns): a steady decline |
 | You want to cut something that looks spare | [irreducibility](#irreducibility-what-cant-be-removed) | [margin of safety](#margin-of-safety): it may be the buffer |
 | Good people behave badly together | [Gresham's law](#greshams-law) | [Hanlon's razor](#hanlons-razor): one person, probably a mistake |
+| Everyone agrees, and nothing changes | [inertia](#inertia-why-is-it-so-hard-to-change) | [friction](#friction-what-is-in-the-way): people are trying, and something blocks them |
+| A change starts well and slips back | [activation energy](#activation-energy-have-you-enough-to-finish) | [entropy](#entropy-what-does-order-cost): it worked, and nobody kept it up |
+| Everyone is busy and nothing gets closer | [velocity](#velocity-is-it-the-right-direction) | [the Red Queen](#the-red-queen-is-anyone-getting-ahead): you're improving, and so are your rivals |
+| Copying a success didn't work | [replication](#replication-what-must-stay-the-same) | [necessity and sufficiency](#necessity-and-sufficiency): it may have been luck |
 | A plan looks perfect | [inversion](#inversion), [second-order thinking](#second-order-thinking) | |
 | People don't understand you | [audience](#audience-who-is-it-for), [framing](#framing-what-has-been-left-out) | |
 
@@ -107,10 +112,11 @@ This table is added. It isn't from the books.
 - **If a model fails, ask why before you drop it.** Did you misunderstand it, or did it not fit?
 - If it helps, ask why too, so that you know when to use it again.
 - At the start, the process matters more than the result.
+- **Experience alone doesn't teach. Reflecting on it does,** and that takes effort. This is what the journal is for.
 
 **Goes with:** [decide, and learn from it](/effective-learning#decide-and-learn-from-it), [reflect on what happened](/effective-learning#reflect-on-what-happened)
 
-*Source: Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts; Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
+*Source: Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts; Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology; Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
 
 ## Avoid rut think
 
@@ -147,6 +153,31 @@ This table is added. It isn't from the books.
 **Goes with:** [representation](#representation-why-was-it-made-this-way), [framing](#framing-what-has-been-left-out)
 
 *Source: Parrish and Beaubien, The Great Mental Models, Volume 1: General Thinking Concepts*
+
+## Relativity: who sees what you can't?
+
+**The idea:** you always look from one place. You can be honest, careful and still incomplete.
+
+- **Galileo's ship:** below deck, a scientist drops a ball and sees it fall straight down. A fish outside sees that it also moves forward with the ship. Nothing inside the ship tells him so.
+- **Einstein's train:** lightning strikes both ends of a moving train. From the ground, the flashes come together. To a passenger in the middle, the front one comes first. Both are right.
+- **Memory isn't a video.** We mix up sources, and change what we remember to fit what we believe.
+- **This isn't relativism.** Every view is partial, but some are much closer to the truth than others.
+
+**What to do:**
+
+1. When someone's action makes no sense, ask what the world would have to look like for it to make sense.
+2. When you get a report, ask who made it and where they stand.
+3. Zoom in, zoom out, and look at it again as if a year had passed.
+
+**Example:** at a murder trial in Washington State in 2000, a dozen witnesses contradicted each other. Some described things that they couldn't have seen from where they stood.
+
+**Example:** Rifa'a al-Tahtawi came from Egypt to Paris in the 1820s and wrote down everything he saw. It taught him as much about Egypt as about France.
+
+**Example (added):** in an incident review, the developer saw a bad commit, support saw angry users, and the customer lost a morning. Collect all three before you name a cause.
+
+**Goes with:** [the map is not the territory](#the-map-is-not-the-territory), [why we stay wrong](#why-we-stay-wrong), [framing](#framing-what-has-been-left-out)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 ## Circle of competence
 
@@ -547,6 +578,122 @@ This table is added. It isn't from the books.
 
 *Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics*
 
+# How do I change something, and make it last?
+
+## Inertia: why is it so hard to change?
+
+**The idea:** things go on as they are until a force acts on them. Doing nothing costs no effort and holds no surprises, so it usually wins.
+
+- **The longer a habit has lasted, the heavier it is.** The same is true of a product or a belief.
+- **Proof isn't force.** Knowing that something is bad rarely moves it.
+- **Starting is the hardest part, so make the start tiny.** One push-up. One tooth flossed.
+- **It can work for you.** Small wins in one direction build momentum. Strong values carry you through bad times, as long as they stay open to new facts.
+
+**Example:** lead was suspected of being a poison two thousand years ago, and paint with lead is still sold in some countries. Absinthe was banned within about fifty years, on weak evidence. Lead was built into hundreds of products. Absinthe stood alone.
+
+**Example:** Lise Meitner worked unpaid, was named second on work that was largely hers, and had to flee the Nazis. Her belief in the work kept her going, and she explained nuclear fission.
+
+**Example (added):** don't ask a team for 80 percent test coverage. Ask for one test with each bug fix.
+
+**Example (added):** to check a thing you own, ask whether you'd buy it today.
+
+**Goes with:** [friction](#friction-what-is-in-the-way), [critical mass](#critical-mass), [make it small, and make it a habit](/effective-learning#make-it-small-and-make-it-a-habit)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Friction: what is in the way?
+
+**The idea:** when something moves slowly, look at what it has to move through. **Removing resistance is often easier than pushing harder.** Doing both is better still.
+
+- **Information needs a path too.** Slow news often says more about the path than about the news.
+- **What slows the front line isn't what slows the top.** Water is like syrup to plankton, and nothing to a whale. A vision moves directors. Tools, safety and being heard move the people who do the work.
+- **Friction is also useful.** Without it you couldn't walk. Add some to the habits you want less of. *(The last part is added.)*
+
+**Example:** before and after the Chernobyl accident, bad news was dangerous to pass on, and false good news moved easily. People nearby weren't told what had happened.
+
+**Example:** Toyota let any worker stop the whole line with a cord. At first that costs time. Later the line almost never stopped, because each problem was solved once, at its cause.
+
+**Example (added):** if every red project turns green on the slide for the directors, ask what happened to the last person who reported red.
+
+**Goes with:** [bottlenecks](#bottlenecks), [inversion](#inversion), [least effort](#least-effort-what-is-the-easy-path)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Activation energy: have you enough to finish?
+
+**The idea:** a reaction needs a minimum of energy to start, and enough to reach the point where going back is hard. **Plan for the whole fire, not for the match.** One sheet of newspaper burns well for ten seconds and leaves the logs cold.
+
+- **Breaking the old thing is half the work.** If nothing new takes its place, the old one comes back.
+- It usually takes more than you expect, and then it gets easier.
+- A failed attempt may mean too little energy, not that change is impossible.
+- **Fighting and governing are different skills.** This is why many revolutions fail.
+
+**Example:** Thomas Sankara changed Burkina Faso very quickly in the 1980s, with vaccination, schools and land for farmers. But he pushed critics aside, and too little of the energy came from the people. After he was killed, the old order returned.
+
+**Example:** Joe Studwell argues that Japan, South Korea and Taiwan got rich, and stayed rich, by combining three things: land for small farmers, factories that had to export, and banks that served both. Indonesia, the Philippines and Thailand also grew fast, and fell back in a crisis. *Added:* economists still debate this.
+
+**Example (added):** one strong developer replaces the build system over a weekend, alone. When he leaves, the team goes back to the old one.
+
+**What to do:** write down what must be true for the change to run without you. That is the finish line.
+
+**Goes with:** [inertia](#inertia-why-is-it-so-hard-to-change), [critical mass](#critical-mass)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Catalysts: what would speed it up?
+
+**The idea:** a catalyst makes a change faster by opening an easier path, and it isn't used up. **It adds speed, not direction,** so it can speed up bad changes too.
+
+- **You don't have to invent the thing. You can make it acceptable.**
+- The best kind feeds itself. A good night's sleep makes the next one more likely.
+- A person can be one: a mentor, or a colleague who asks the question first.
+
+**Example:** the printing press made learning cheaper and faster, so many more people could start.
+
+**Example:** the Black Death killed a large part of Europe. It also sped up higher wages, labor-saving tools and a weaker Church.
+
+**Example:** Louis XV didn't invent sofas or indoor plumbing. He used them, others wanted the same, and prices fell.
+
+**Example (added):** the first senior engineer who says "I don't know" in a meeting makes questions cheaper for everyone.
+
+**Goes with:** [activation energy](#activation-energy-have-you-enough-to-finish), [critical mass](#critical-mass)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Entropy: what does order cost?
+
+**The idea:** two rules come from thermodynamics. **Order needs energy, all the time,** and **things in contact become alike.**
+
+- There are far more ways to be messy than to be tidy, so mess comes by itself. Nothing stays in order because it was tidied once.
+- **Keeping two groups apart costs energy every day.** Ideas and customs cross any border.
+- You move towards the people around you, so choose them with care.
+- Some difference is good. When everything is balanced, nothing moves.
+- **Stories are one way we fight disorder.** Most have the same shape: home is threatened, someone leaves, pays a price, and comes back changed. *Added:* this is also why we see order where there is none.
+
+**Example:** Hadrian's Wall slowed movement and controlled it, and trade went on. The Berlin Wall tried to stop everything. It took enormous effort, argued against the system that built it, and fell after 28 years.
+
+**Example (added):** give a fixed share of every sprint to upkeep. A house needs the same, before you count any profit.
+
+**Goes with:** [equilibrium](#equilibrium-what-keeps-it-steady), [debt](#debt-what-will-this-cost-me-later), [plot](#plot-what-leads-to-what)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Replication: what must stay the same?
+
+**The idea:** copying is the fastest way to a decent start. But copies pass on errors, and exact copies can't adapt. **Fix the core, and leave the rest free.**
+
+- **A copy of a copy gets worse.** Go back to the original, or to the reason behind it.
+- **Fresh input is a cost worth paying.** The Spanish Habsburgs married their relatives to keep power in the family, until the line died out.
+- **Commander's intent:** say what must be achieved and why, and what is off limits. Let the person on the spot decide how. Ask for feedback often.
+
+**Example:** tea spread across the world. The core never changed: one plant, in hot water. Everything around it could: milk or spice, a ceremony in Japan, a samovar in Russia.
+
+**Example (added):** "Pages load in under a second on a cheap phone, because we're losing buyers there. Don't touch checkout." This is better than twelve tickets.
+
+**Goes with:** [melody](#melody-what-ties-it-together), [first principles thinking](#first-principles-thinking), [don't copy best practices](/learning-organization#dont-copy-best-practices)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
 # Where should I put my effort?
 
 ## Pareto 20/80 principle
@@ -581,12 +728,13 @@ This table is added. It isn't from the books.
 - A **bottleneck** can be relieved. A **constraint** can't, like 24 hours in a day.
 - **Money without quality checks moves the problem into the future.** The Trans-Siberian Railway was built in a hurry by overpaid contractors, and parts had to be rebuilt almost at once.
 - Shortage can also push people to invent.
+- **The law of the minimum** says the same about crops: the scarcest nutrient sets the harvest, however much there is of the others. If you cut sleep to gain time, sleep becomes the limit.
 
 **Example (added):** "We need more developers." If finished work waits four days for review, new developers will only lengthen the queue.
 
 **Goes with:** [multiplying by zero](#multiplying-by-zero), [limits to growth](/learning-organization#limits-to-growth), [find out what is limiting you](/effective-learning#find-out-what-is-limiting-you)
 
-*Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics*
+*Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 ## Multiplying by zero
 
@@ -680,6 +828,65 @@ This table is added. It isn't from the books.
 **Goes with:** [specialization](#specialization), [interdependence](#interdependence-whom-do-we-need)
 
 *Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics*
+
+## Velocity: is it the right direction?
+
+**The idea:** speed is how fast you move. Velocity is how fast you move **towards something**. Run in a circle, and you have speed without velocity.
+
+- **Slowly in the right direction beats fast in the wrong one.**
+- Decide what arriving looks like. "Free of debt at forty" doesn't mean at the cost of your health and friends.
+- You gain velocity with more force, or with less in the way.
+- The bigger you are, the harder it is to turn.
+
+**Example:** in Italy, the young Napoleon moved so fast that the Austrians had no time to react. He knew the country, gave clear orders and carried little. In Russia the same habits left him with no reserves. He reached Moscow with 90,000 of at least 400,000 men, and Moscow wasn't the real goal.
+
+**Example:** Mae West refused roles that were a step back, and wrote her own. It was slow, and by 1935 she earned more than any other woman in the world.
+
+**Example (added):** a team that closes forty tickets a sprint and still loses customers has speed.
+
+**Goes with:** [optimization](#optimization-the-most-of-what), [friction](#friction-what-is-in-the-way)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Leverage: where does a small push move a lot?
+
+**The idea:** a lever turns a small force into a large result. **Find the right place before you add effort.** Writing, code, tools and good judgment are levers.
+
+- **Between people, leverage is perception.** It exists only if the other side wants what you have.
+- The best position in a deal is not to need it.
+- **Don't use it to the limit every day.** People who feel squeezed organize, or leave.
+- **It multiplies losses too,** as anyone who borrowed too much against a house knows.
+
+**What to do:** ask three questions. Do I have any? Where should I use it? How do I keep it?
+
+**Example:** Eleanor of Aquitaine used her rich duchy to influence two kings she married and sons who became kings. She kept it valuable by living there, building and settling disputes. She knew that land is a lever only if its people support you.
+
+**Example:** coal companies in West Virginia paid miners in tokens that only the company shop accepted. If wages rose, so did prices. It ended in brutal disputes and unions.
+
+**Example (added):** with 20 percent down on a house, a 10 percent fall in price takes half of what you put in.
+
+**Goes with:** [Pareto 20/80 principle](#pareto-2080-principle), [debt](#debt-what-will-this-cost-me-later)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Alloying: what is worth mixing?
+
+**The idea:** the right mix can do what none of its parts can. Bronze is harder than copper or tin. **Add what is missing, not more of what you have.**
+
+- **Ordinary skills can make a rare mix.** Engineering plus clear explanation is worth more than engineering alone.
+- **Knowledge is a mix too.** Books alone don't know your team. Experience alone repeats everyone's mistakes. Curiosity, imagination and sharing make it stronger.
+- Proportion matters. Too much of one part makes it brittle.
+- Put the strong material where the wear is, not everywhere.
+
+**Example:** in 1812, the Shawnee leader Tecumseh and the British general Isaac Brock took Fort Detroit without a real battle. One brought speed and knowledge of the land, the other guns and discipline, and together they made the Americans believe that they faced thousands more.
+
+**Example:** Leonardo da Vinci watched, guessed, tested and asked other people. He also lived in Florence, where trades and arts mixed.
+
+**Example (added):** you don't need full test coverage. You need it on payments and login.
+
+**Goes with:** [emergence](#emergence), [avoid rut think](#avoid-rut-think), [scarcity](#scarcity)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 # How do I stay safe when things go wrong?
 
@@ -796,13 +1003,20 @@ This table is added. It isn't from the books.
 - **Before you decide, ask what it encourages.** Paying a ransom saves one person, and tells every kidnapper that it works.
 - **Look at small shifts.** A price rise loses the newest customers first. A tax on sugary drinks moves some people a little.
 - **Leave penalties room to rise.** If theft already carries the death penalty, a thief loses nothing by killing the witness.
+- **Rewards that come only sometimes hold us longest.** A rat goes on pressing a lever that pays now and then.
+- **Short-term rewards win unless you plan for it.** Federal agencies that lose what they don't spend use 8.7 percent of the year's budget in its last week, and that work is more often of low quality.
+- **We protect our picture of ourselves.** "I'm a good person, I recommended this, so it must be good." After the first small reward, we defend it without noticing.
 - **People copy each other when they're unsure.** A crowd draws a crowd. Such a wave is fragile, and better information breaks it.
+
+**Example:** thalidomide was sold as completely safe, and harmed thousands of babies. The inventors got a share of the profits, partners saved the cost of testing, and doctors were paid for their support. In the United States, Frances Kelsey had nothing to gain by saying yes. She kept asking for proof, and it was never approved there.
+
+**What to do:** before you take advice, ask how the adviser is paid. For an important check, choose someone who gains nothing by agreeing. *(Added.)*
 
 **Example (added):** if skipping tests is always forgiven at a deadline, the next deadline has already been decided.
 
 **Goes with:** [second-order thinking](#second-order-thinking), [Gresham's law](#greshams-law), [rule beating](/learning-organization#rule-beating). For how loops and delays work, see [reinforcing loops](/learning-organization#reinforcing-loops-small-changes-grow), [balancing loops](/learning-organization#balancing-loops-something-pushes-back) and [delays](/learning-organization#delays-act-then-wait).
 
-*Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics, from the chapter on feedback loops*
+*Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics, from the chapter on feedback loops; Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 ## Gresham's law
 
@@ -828,13 +1042,14 @@ This table is added. It isn't from the books.
 
 - **The Prisoner's Dilemma:** each person does better by betraying the other, so both do worse than they could.
 - **Meeting again changes the game.** A simple rule did best in Robert Axelrod's tournaments: cooperate first, then copy the other player's last move.
+- **Add some forgiveness.** Two players who only copy each other can punish each other forever. Now and then, cooperate anyway.
 - **A group can be stuck with a poor choice,** because nobody gains by changing alone. Then everyone has to move together.
 
 **Example (added):** everyone dislikes the old ticket system, and nobody will leave it alone. Set one date for all.
 
 **Goes with:** [interdependence](#interdependence-whom-do-we-need), [tragedy of the commons](/learning-organization#tragedy-of-the-commons), [escalation](/learning-organization#escalation)
 
-*Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology; Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics; Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
 
 ## Externalities
 
@@ -851,6 +1066,97 @@ This table is added. It isn't from the books.
 **Still to read and summarize:** [why we can never do one thing](https://fs.blog/externalities-why-we-can-never-do-one-thing/), on Farnam Street
 
 *Source: original notes (the link); Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
+
+## Reciprocity: who goes first?
+
+**The idea:** what you do to others tends to come back. In physics it always does. Among people it does more often than not, so **go first, and go positive**.
+
+- **Use the least force that works.** In football, the tackler feels the hit as well.
+- It can be direct (you help me back) or indirect (you help someone else, or others see that I help).
+- **Going first feels risky, because a loss hurts more than a gain pleases.** Count a whole week, not the one person who didn't smile back.
+- Self-interest is a good enough reason to start.
+
+**Example:** around 1250 BCE, Egypt and the Hittites signed the first known peace treaty. They didn't like each other. Ramesses wanted to build, Hattusili needed recognition, and each had other enemies.
+
+**Example:** the surgeon Norman Bethune gave his skill for nothing in Montreal, Spain and China. The book suggests that he didn't see it as a sacrifice, because the work itself paid him back.
+
+**Example (added):** review a colleague's pull request within the hour. In a month, yours won't wait either.
+
+**Goes with:** [game theory](#game-theory-what-will-the-others-do), [compounding](#compounding)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Cooperation: what can we only do together?
+
+**The idea:** partners who each fill a gap for the other can do things that neither could do alone. **We study the competition all day. Look for the cooperation too.**
+
+- **It needs three things:** repeated meetings, shared gains, and a way to stop cheats.
+- Strangers can work together in millions because they believe in the same things, such as money, laws and companies.
+- **Your time for people is limited.** Robin Dunbar's circles run from about 5 very close people to 15, 50 and 150. *Added:* treat the numbers as rough. A 2021 study found that no exact limit can be given.
+
+**Example:** the telegraph told railway stations where the trains were. The railway gave the telegraph land, poles and offices. Soon neither could do without the other.
+
+**Example:** in a good orchestra, nobody can say who is leading. The players can't always hear each other, so they have to trust.
+
+**Example (added):** a small tool inside a big platform reaches customers it could never find alone. It also gets a landlord.
+
+**Goes with:** [reciprocity](#reciprocity-who-goes-first), [interdependence](#interdependence-whom-do-we-need), [emergence](#emergence)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Hierarchy: where is the ladder?
+
+**The idea:** every group forms a ladder. Where people say there's none, it's only hidden. **So build a good one, and use it. Don't let it use you.**
+
+- **It has benefits:** less fighting, faster action, and strangers who know how to treat each other.
+- **It has costs:** stress, unfairness, and good ideas from the bottom that nobody hears.
+- **The skills that win the top place aren't the skills that serve the group.** Look at what the climb rewards.
+- **Authority is given to you. Leadership is what you do.** Many people have one without the other.
+
+**Example:** the French Revolution removed a king with absolute power, and within fifteen years France had an emperor with absolute power. Breaking a ladder is easier than agreeing on the next one.
+
+**Example:** when 33 miners were trapped in Chile in 2010, the foreman had the rank, and another man had the gift of leading. That man asked the others to follow the foreman. When help arrived from above, the order underground began to break down.
+
+**Example (added):** let the most junior person speak first.
+
+**Goes with:** [incentives](#incentives-what-does-this-teach-people-to-do-next), [friction](#friction-what-is-in-the-way)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Self-preservation: what are people protecting?
+
+**The idea:** we protect ourselves first, by fighting, fleeing or freezing. We protect our status and our picture of ourselves in the same way. **These instincts are made for the next minute, not for the next ten years.**
+
+- When people fear for their jobs, they hoard information to be needed. Trust breaks down, and everyone's job is in more danger.
+- **People also risk their lives for a group, for their children, or for a life with meaning.** Survival isn't only breathing.
+- Too much safety is a risk as well. You miss what is in front of you.
+
+**Example:** under Derinkuyu in Turkey lies a city 18 levels deep, with stables, schools and stone doors. It protected thousands during attacks. Nobody could live there for good.
+
+**Example:** Gioconda Belli had a comfortable life and two daughters, and joined the rebels in Nicaragua. A friend told her to do it for her daughter, so that her daughter wouldn't have to.
+
+**Example (added):** the only developer who understands the billing code feels safe. He also can't take a holiday.
+
+**Goes with:** [Hanlon's razor](#hanlons-razor), [character](#character-who-is-telling-this), [slack](#slack-keep-some-spare)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Least effort: what is the easy path?
+
+**The idea:** living things save energy, and so do we, in walking and in thinking. **Make the right thing the easy thing.**
+
+- **A desire path** is the track that people wear across the grass because the planned one is too long. It shows you where the path should have been.
+- **Mental shortcuts are fine when the world is stable, you've seen many cases, and feedback is quick.** Firefighters have all three. *Added:* investors rarely do.
+- We swap a hard question (what do I think about it?) for an easy one (do I like it?). For a decision that matters, start from the base rate and check how good the information is.
+- Save effort on small things, and spend it on the few that count.
+
+**Example:** open offices are cheap, and make moving around easy. But ignoring people is work. In one study, talking face to face fell by as much as 70 percent, and messages took its place.
+
+**Example (added):** if everyone copies a password from a pinned message, you're looking at a desire path. Build a way that is just as easy, and safe.
+
+**Goes with:** [friction](#friction-what-is-in-the-way), [setting](#setting-what-does-this-place-allow), [probabilistic thinking](#probabilistic-thinking)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 ## Interdependence: whom do we need?
 
@@ -883,6 +1189,27 @@ This table is added. It isn't from the books.
 **Goes with:** [irreducibility](#irreducibility-what-cant-be-removed), [let it organize itself](/learning-organization#let-it-organize-itself)
 
 *Source: Beaubien and Leizrowice, The Great Mental Models, Volume 3: Systems and Mathematics*
+
+## Ecosystems: what else will this touch?
+
+**The idea:** everything in a system is connected, and many systems look after themselves. **Be slow to interfere, and first find out what each part does for the others.**
+
+- **Intervention bias** is acting because doing nothing feels wrong. Put out every small forest fire, and dead wood builds up for a huge one.
+- **A keystone** is a small part that holds up the rest. Sea otters eat the urchins that eat the kelp. Without otters, the forest goes.
+- **Resistance** is hardly moving when hit. **Resilience** is coming back quickly. Either can be strength.
+- **The same method in another place gives another result.**
+
+**Example:** China once banned foreign trade, and got smugglers and pirates. Later it opened up to Spanish silver, and farmers and workshops adapted quickly. The government did worse, because it controlled neither the trade nor the silver.
+
+**Example:** Bill Walsh took over the worst team in American football and won three Super Bowls in ten years. He built a culture in which everyone had a role, from the janitors on up. Rivals who hired his assistants and copied his plays mostly failed.
+
+**Example (added):** your keystone may be the quiet person who answers everybody's questions and closes few tickets.
+
+**Watch out (added):** this is about systems that work. [Activation energy](#activation-energy-have-you-enough-to-finish) is about ones that don't.
+
+**Goes with:** [equilibrium](#equilibrium-what-keeps-it-steady), [second-order thinking](#second-order-thinking), [protect resilience](/learning-organization#protect-resilience)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 ## Complex adaptive systems
 
@@ -990,6 +1317,75 @@ This table is added. It isn't from the books.
 **Goes with:** [local and global maxima](#local-and-global-maxima), [churn](#churn-how-much-turnover-is-healthy)
 
 *Source: Parrish and Beaubien, The Great Mental Models, Volume 4: Economics and Art*
+
+## Natural selection: what does this environment keep?
+
+**The idea:** nobody chooses. What doesn't fit the environment is removed, and what fits is passed on. **Adapt, or disappear.**
+
+- A trait has to help **now**. Nothing is kept because it will be useful later.
+- **The better you fit today, the more a change can hurt you.** A rat can live almost anywhere. A panda can't.
+- You can be lost before the end comes, when too few are left to recover.
+
+**Example:** French took words from many languages, set clear rules and became easier to learn, and it spread. Latin was hard, and after Rome fell nobody held it together. It broke up into French, Italian, Spanish and others. Freezing a language is a way to lose it.
+
+**Example (added):** ask which change in the world your company, or your best skill, wouldn't survive.
+
+**Goes with:** [optimization](#optimization-the-most-of-what), [niches](#niches-specialist-or-generalist), [creative destruction](#creative-destruction)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## The Red Queen: is anyone getting ahead?
+
+**The idea:** in *Through the Looking-Glass*, the Red Queen tells Alice that it takes all the running you can do to stay in the same place. Your rivals improve too, so **standing still means falling behind, and a long success doesn't protect you.**
+
+- You don't have to be perfect. You have to be better than the others, here and now.
+- **Winning slows you down,** because you start to protect what you have.
+- If everyone pays and nobody gains, as in an arms race, **change the game** and don't run faster.
+- It's no excuse for burnout. A change that costs you your health isn't adapting.
+
+**Example:** in 1940 France had more divisions than Germany, and modern tanks. It had prepared for the war of 1918. Heinz Guderian used a new idea, tanks driving deep behind the front, although his superiors had doubts.
+
+**Example (added):** if every competitor buys the same new machine, the savings go to the customers.
+
+**Goes with:** [monopoly and competition](#monopoly-and-competition), [game theory](#game-theory-what-will-the-others-do), [escalation](/learning-organization#escalation)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Exaptation: what else could this be for?
+
+**The idea:** an old thing can get a new job. Feathers kept dinosaurs warm long before anything flew. **You rarely start from nothing, and you can't know in advance what will be useful.**
+
+- We suffer from **functional fixedness**: we see only the use that a thing was made for.
+- Keep a box of different skills and tools. Some will never be used, and some will change everything.
+
+**Example:** Bubble Wrap was first sold as wallpaper, and Play-Doh as a wallpaper cleaner.
+
+**Example:** in the 1940s, the actress Hedy Lamarr and the composer George Antheil designed a radio signal that couldn't be jammed, because it jumped between frequencies. They kept both ends in step with a paper roll, like the one in a player piano.
+
+**Example (added):** list five things you learned for one purpose. Find a second use for one of them.
+
+**Goes with:** [equivalence](#equivalence-is-there-another-way), [randomness](#randomness-is-there-a-pattern-at-all), [avoid rut think](#avoid-rut-think)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
+
+## Niches: specialist or generalist?
+
+**The idea:** a specialist has a small territory and little competition, until the environment changes. A generalist fights every day, and adapts. **Ask how stable your world is before you choose.**
+
+- Two species that need exactly the same things can't share a place. One wins, and the other must change or go.
+- **A protected niche gives a weak new idea time to grow up.**
+- **Success belongs partly to the place.** This is why hiring a rival's star often disappoints.
+- **The same problem tends to produce the same answer.** Wings appeared separately in birds, bats and insects. Your problem is probably less special than you think, so look for someone who has solved it.
+
+**Example:** the fax was invented in the 1840s and couldn't compete with the telegraph. It lived in niches, first newspaper photographs and then the military, until it became common in the 1980s.
+
+**Example:** Coca-Cola became a generalist by selling an idea, not a taste. "Things go better with Coke" never said what things.
+
+**Example (added):** be known for one thing, and keep enough other skills to move.
+
+**Goes with:** [specialization](#specialization), [natural selection](#natural-selection-what-does-this-environment-keep), [monopoly and competition](#monopoly-and-competition)
+
+*Source: Beaubien and Parrish, The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*
 
 ## Bubbles
 
@@ -1202,17 +1598,18 @@ This table is added. It isn't from the books.
 *This section is added. Some of it was looked up while outlining the books, and the rest comes from general knowledge. Check it before you rely on it.*
 
 - **The stories illustrate. They don't prove.** Most are about people who succeeded. Others did the same and failed.
-- **Many small facts are wrong.** Check a date or an outcome before you repeat it in a talk. Volume 4 says that Apollo 13 landed on the moon (it was Apollo 11), and Volume 3 that seat belts may not reduce deaths (they do).
+- **Many small facts are wrong.** Check a date or an outcome before you repeat it in a talk. Volume 4 says that Apollo 13 landed on the moon (it was Apollo 11), Volume 3 that seat belts may not reduce deaths (they do), and Volume 2 that the Chilean miners were 700 feet down (it was about 700 meters).
 - **Some famous stories are doubtful,** so the doubtful claim was left out here:
   - the cobra bounty in Delhi (Volume 1)
   - tigers fooled by masks (Volume 1)
   - hunters who chose random routes from cracked bones (Volume 3)
+  - Zildjian cymbals having no real competition (Volume 2). [Sabian](https://reverb.com/brand/sabian) was started by a member of the same family.
   - Walter Cronkite's broadcast as the turning point of public opinion (Volume 4). Polls had already shifted.
-- **Some models are stretched.** The mathematics models are often metaphors, as the authors say. A metaphor can raise a question. It can't settle one.
-- **Models can disagree.** [margin of safety](#margin-of-safety) says to add spare parts, and [surface area](#surface-area-how-much-is-exposed) says to remove them. [critical mass](#critical-mass) says to keep pushing, and [diminishing returns](#diminishing-returns) says to stop. The books don't tell you how to choose.
+- **Some models are stretched.** The physics and mathematics models are often metaphors, as the authors say. A metaphor can raise a question. It can't settle one.
+- **Models can disagree.** [margin of safety](#margin-of-safety) says to add spare parts, and [surface area](#surface-area-how-much-is-exposed) says to remove them. [critical mass](#critical-mass) says to keep pushing, and [diminishing returns](#diminishing-returns) says to stop. [Inertia](#inertia-why-is-it-so-hard-to-change) says to start tiny, and [activation energy](#activation-energy-have-you-enough-to-finish) says to put in enough to finish. The books don't tell you how to choose.
 - **There is no evidence that learning a list of models makes people decide better.** The claim comes from people who sell books, a newsletter and a podcast about it.
 
-*Source: added, after reading the three volumes*
+*Source: added, after reading the four volumes*
 
 # Quotes
 
@@ -1292,6 +1689,7 @@ you shall receive when you ask questions — author not traced
 
 # References
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 1: General Thinking Concepts*, 2019, revised 2024
+- Rhiannon Beaubien and Shane Parrish, *The Great Mental Models, Volume 2: Physics, Chemistry, and Biology*, 2020, revised 2024
 - Rhiannon Beaubien and Rosie Leizrowice, *The Great Mental Models, Volume 3: Systems and Mathematics*, 2021
 - Shane Parrish and Rhiannon Beaubien, *The Great Mental Models, Volume 4: Economics and Art*, 2024
 - Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn: How to Succeed in School Without Spending All Your Time Studying*, 2018 (through a summary)
