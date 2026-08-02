@@ -1,24 +1,26 @@
 ---
 title: How to Read
 date: "2021-12-27T22:12:03.284Z"
-description: "How to read books and code: choose what deserves your time, read it deeply, compare books, take notes, remember and find time"
+description: "How to read books and code: what happens in your mind, choose what deserves your time, read it deeply, compare books, take notes, remember, find time and help a child become a reader"
 tags: ["productivity", "learning"]
 ---
 
 # Where to look
 
-- **Why read?** [what reading does for you](#what-reading-does-for-you), [what we lose when we don't](#what-we-lose-when-we-dont), [read for understanding, not only for information](#read-for-understanding-not-only-for-information), [reading is active, like catching a ball](#reading-is-active-like-catching-a-ball), [the four questions to ask any book](#the-four-questions-to-ask-any-book), [the four levels of reading](#the-four-levels-of-reading), [do the work before you have an opinion](#do-the-work-before-you-have-an-opinion)
+- **Why read?** [what reading does for you](#what-reading-does-for-you), [what we lose when we don't](#what-we-lose-when-we-dont), [read for understanding, not only for information](#read-for-understanding-not-only-for-information), [reading is active, like catching a ball](#reading-is-active-like-catching-a-ball), [learn with a teacher who isn't there](#learn-with-a-teacher-who-isnt-there), [the four questions to ask any book](#the-four-questions-to-ask-any-book), [the four levels of reading](#the-four-levels-of-reading), [your mind can keep growing](#your-mind-can-keep-growing), [do the work before you have an opinion](#do-the-work-before-you-have-an-opinion)
+- **What happens in my mind when I read?** [print is a code for speech](#print-is-a-code-for-speech), [you read by sound and by sight](#you-read-by-sound-and-by-sight), [fluency frees your mind for meaning](#fluency-frees-your-mind-for-meaning), [a word is known by its connections](#a-word-is-known-by-its-connections), [you build a picture, and forget the words](#you-build-a-picture-and-forget-the-words), [the writer leaves out what he thinks you know](#the-writer-leaves-out-what-he-thinks-you-know)
 - **Is this book worth my time?** [skim it systematically first](#skim-it-systematically-first), [do a picture walk of a chapter](#do-a-picture-walk-of-a-chapter), [skim a lot, read a few, reread the best](#skim-a-lot-read-a-few-reread-the-best), [skip liberally, and ask why you skipped](#skip-liberally-and-ask-why-you-skipped), [match the effort to the book: the pyramid](#match-the-effort-to-the-book-the-pyramid), [read books that are over your head](#read-books-that-are-over-your-head), [find your favorites and keep rereading them](#find-your-favorites-and-keep-rereading-them)
-- **How do I read it deeply?** [read a hard book straight through first](#read-a-hard-book-straight-through-first), [read the chapter in three steps](#read-the-chapter-in-three-steps), [the fifteen rules on one page](#the-fifteen-rules-on-one-page), [rule 1: know what kind of book it is](#rule-1-know-what-kind-of-book-it-is), [rules 2 and 3: say it in a sentence, then outline the parts](#rules-2-and-3-say-it-in-a-sentence-then-outline-the-parts), [rule 4: find the question behind the book](#rule-4-find-the-question-behind-the-book), [rule 5: come to terms with the author](#rule-5-come-to-terms-with-the-author), [rule 6: find what the author claims](#rule-6-find-what-the-author-claims), [two tests of understanding](#two-tests-of-understanding), [rule 7: find or build the arguments](#rule-7-find-or-build-the-arguments), [rule 8: check which problems got solved](#rule-8-check-which-problems-got-solved), [rule 9: don't criticize until you understand](#rule-9-dont-criticize-until-you-understand), [rules 10 and 11: disagree to learn, and give reasons](#rules-10-and-11-disagree-to-learn-and-give-reasons), [rules 12 to 15: the four ways a book can fail](#rules-12-to-15-the-four-ways-a-book-can-fail), [get outside help only after you've tried](#get-outside-help-only-after-youve-tried)
-- **How do I read different kinds of books?** [practical books: judge the goal, then act](#practical-books-judge-the-goal-then-act), [stories and novels: read fast, and sink in](#stories-and-novels-read-fast-and-sink-in), [plays: direct them in your head](#plays-direct-them-in-your-head), [poems: read it through, then read it aloud](#poems-read-it-through-then-read-it-aloud), [history: read more than one account](#history-read-more-than-one-account), [biography: know who approved it](#biography-know-who-approved-it), [news and current events: ask who is writing](#news-and-current-events-ask-who-is-writing), [science and mathematics: look for the problem](#science-and-mathematics-look-for-the-problem), [philosophy: find the question, then answer it yourself](#philosophy-find-the-question-then-answer-it-yourself), [social science: it's harder than it looks](#social-science-its-harder-than-it-looks)
-- **How do I compare several books?** [what syntopical reading is for](#what-syntopical-reading-is-for), [before you start: inspect every book on your list](#before-you-start-inspect-every-book-on-your-list), [the five steps](#the-five-steps), [look at all sides, take no sides](#look-at-all-sides-take-no-sides)
-- **How do I read code?** [first, name the confusion](#first-name-the-confusion), [activate what you know before you dig in](#activate-what-you-know-before-you-dig-in), [read from a focal point, not from top to bottom](#read-from-a-focal-point-not-from-top-to-bottom), [look for beacons, and read in chunks](#look-for-beacons-and-read-in-chunks), [give each variable a role](#give-each-variable-a-role), [draw a dependency graph when the structure confuses you](#draw-a-dependency-graph-when-the-structure-confuses-you), [fill in a state table when the calculation confuses you](#fill-in-a-state-table-when-the-calculation-confuses-you), [rewrite it so that you can read it](#rewrite-it-so-that-you-can-read-it), [seven reading strategies that work on code too](#seven-reading-strategies-that-work-on-code-too), [practice by writing it from memory](#practice-by-writing-it-from-memory), [read code with other people](#read-code-with-other-people), [leave it easier for the next reader](#leave-it-easier-for-the-next-reader)
+- **How do I read it deeply?** [read a hard book straight through first](#read-a-hard-book-straight-through-first), [get the background before a hard book](#get-the-background-before-a-hard-book), [study on paper if you can](#study-on-paper-if-you-can), [read the chapter in three steps](#read-the-chapter-in-three-steps), [the fifteen rules on one page](#the-fifteen-rules-on-one-page), [many rules, one habit](#many-rules-one-habit), [rule 1: know what kind of book it is](#rule-1-know-what-kind-of-book-it-is), [rules 2 and 3: say it in a sentence, then outline the parts](#rules-2-and-3-say-it-in-a-sentence-then-outline-the-parts), [rule 4: find the question behind the book](#rule-4-find-the-question-behind-the-book), [rule 5: come to terms with the author](#rule-5-come-to-terms-with-the-author), [rule 6: find what the author claims](#rule-6-find-what-the-author-claims), [two tests of understanding](#two-tests-of-understanding), [rule 7: find or build the arguments](#rule-7-find-or-build-the-arguments), [rule 8: check which problems got solved](#rule-8-check-which-problems-got-solved), [rule 9: don't criticize until you understand](#rule-9-dont-criticize-until-you-understand), [rules 10 and 11: disagree to learn, and give reasons](#rules-10-and-11-disagree-to-learn-and-give-reasons), [rules 12 to 15: the four ways a book can fail](#rules-12-to-15-the-four-ways-a-book-can-fail), [get outside help only after you've tried](#get-outside-help-only-after-youve-tried)
+- **How do I read different kinds of books?** [practical books: judge the goal, then act](#practical-books-judge-the-goal-then-act), [stories and novels: read fast, and sink in](#stories-and-novels-read-fast-and-sink-in), [plays: direct them in your head](#plays-direct-them-in-your-head), [poems: read it through, then read it aloud](#poems-read-it-through-then-read-it-aloud), [history: read more than one account](#history-read-more-than-one-account), [biography: know who approved it](#biography-know-who-approved-it), [news and current events: ask who is writing](#news-and-current-events-ask-who-is-writing), [web pages: check who is behind them](#web-pages-check-who-is-behind-them), [science and mathematics: look for the problem](#science-and-mathematics-look-for-the-problem), [philosophy: find the question, then answer it yourself](#philosophy-find-the-question-then-answer-it-yourself), [social science: it's harder than it looks](#social-science-its-harder-than-it-looks)
+- **How do I compare several books?** [what syntopical reading is for](#what-syntopical-reading-is-for), [before you start: inspect every book on your list](#before-you-start-inspect-every-book-on-your-list), [the five steps](#the-five-steps), [start from an index of ideas](#start-from-an-index-of-ideas), [look at all sides, take no sides](#look-at-all-sides-take-no-sides)
+- **How do I read code?** [first, name the confusion](#first-name-the-confusion), [if you can read, you can learn to code](#if-you-can-read-you-can-learn-to-code), [activate what you know before you dig in](#activate-what-you-know-before-you-dig-in), [read from a focal point, not from top to bottom](#read-from-a-focal-point-not-from-top-to-bottom), [look for beacons, and read in chunks](#look-for-beacons-and-read-in-chunks), [give each variable a role](#give-each-variable-a-role), [draw a dependency graph when the structure confuses you](#draw-a-dependency-graph-when-the-structure-confuses-you), [fill in a state table when the calculation confuses you](#fill-in-a-state-table-when-the-calculation-confuses-you), [check the picture in your head](#check-the-picture-in-your-head), [rewrite it so that you can read it](#rewrite-it-so-that-you-can-read-it), [seven reading strategies that work on code too](#seven-reading-strategies-that-work-on-code-too), [practice by writing it from memory](#practice-by-writing-it-from-memory), [read code with other people](#read-code-with-other-people), [leave it easier for the next reader](#leave-it-easier-for-the-next-reader)
 - **What notes should I take?** [decide what you want first: TIP](#decide-what-you-want-first-tip), [mark the book](#mark-the-book), [take different notes at each level](#take-different-notes-at-each-level), [capture and create](#capture-and-create), [the blank sheet](#the-blank-sheet), [conventional notes](#conventional-notes), [audio journal](#audio-journal)
 - **How do I remember what I read?** [recall it, don't reread it](#recall-it-dont-reread-it), [beware the illusion of competence](#beware-the-illusion-of-competence), [space it out](#space-it-out), [connect it to what you know](#connect-it-to-what-you-know), [make flashcards for what you keep looking up](#make-flashcards-for-what-you-keep-looking-up), [sleep on it](#sleep-on-it)
 - **How do I read faster?** [match your speed to the book](#match-your-speed-to-the-book), [use a pacer](#use-a-pacer), [the 4, 3, 2, 1 method](#the-4-3-2-1-method), [three habits that slow you down](#three-habits-that-slow-you-down)
-- **How do I find time to read?** [make it a daily choice](#make-it-a-daily-choice), [read in the gaps](#read-in-the-gaps), [match what you read to the moment](#match-what-you-read-to-the-moment), [read in pomodoros](#read-in-pomodoros)
+- **How do I find time to read?** [make it a daily choice](#make-it-a-daily-choice), [make reading the easy choice](#make-reading-the-easy-choice), [read in the gaps](#read-in-the-gaps), [match what you read to the moment](#match-what-you-read-to-the-moment), [read in pomodoros](#read-in-pomodoros)
+- **How do I help a child become a reader?** [prepare early, because problems show late](#prepare-early-because-problems-show-late), [play with the sounds in words](#play-with-the-sounds-in-words), [listen to them read aloud](#listen-to-them-read-aloud), [fill their heads with words and knowledge](#fill-their-heads-with-words-and-knowledge), [choose apps and videos with care](#choose-apps-and-videos-with-care), [make them want to: feelings, not arguments](#make-them-want-to-feelings-not-arguments)
 
-**Where this comes from:** each section ends with its source. "Original notes" means what was on this page before. They were collected from the books and articles listed in [References](#references). Anything marked *added* comes from neither.
+**Where this comes from:** each section ends with its source. The pictures were drawn for this page, after figures in the books. "Original notes" means what was on this page before. They were collected from the books and articles listed in [References](#references). Anything marked *added* comes from neither.
 
 # Why read?
 
@@ -41,9 +43,10 @@ Few things hold us back more, or take more of our productivity, prosperity, posi
 - The fleeting ping of digital dopamine replaces our ability to sustain the attention that deep relationships, deep learning and deep work need.
 - Overusing digital technology breaks down cognitive abilities. Short-term memory pathways deteriorate from underuse.
 - We let technology do much of our critical thinking and reasoning for us.
+- **Another view:** Willingham doubts that screens have damaged our ability to concentrate. We still sit through three-hour films. What has changed, he suspects, is that **we expect never to be bored**. That's a belief, and a belief can be changed. He says himself that this is a guess.
 - The media package opinions so neatly that you can take one in whole and play it back, without having thought at all.
 
-*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book*
+*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book; Willingham, The Reading Mind*
 
 ## Read for understanding, not only for information
 
@@ -52,7 +55,7 @@ Few things hold us back more, or take more of our productivity, prosperity, posi
 - **Anything easily digested is reading for information.** If a book is clear all the way through, you gained facts, but your understanding is where it was.
 - Many people confuse knowing the name of something with understanding it. Repeating facts exercises your memory, but without understanding and context it gains you little in the real world.
 - Two things must be true before a book can teach you: the author understands something you don't, and you can close that gap.
-- Widely read is not the same as well read.
+- Widely read is not the same as well read. Pope's name for people who read too much and badly is "bookful blockheads, ignorantly read". Montaigne said that there's an ignorance before knowledge, and another one after it.
 
 **Remember:** the effort you feel in a hard book is where the learning is.
 
@@ -68,7 +71,19 @@ Few things hold us back more, or take more of our productivity, prosperity, posi
 - A book is a teacher who isn't there. When you ask it a question, **you have to answer it yourself**.
 - Reading should be a conversation between you and the author.
 
+**If you fall asleep over a good book,** it's rarely for lack of effort. You don't know what to do with the effort. The cure is to [ask questions](#the-four-questions-to-ask-any-book) that you have to answer yourself.
+
 *Source: Adler and Van Doren, How to Read a Book; original notes*
+
+## Learn with a teacher who isn't there
+
+**The idea:** you learn in two ways. *Discovery* is learning by yourself, from the world. *Instruction* is learning from someone who already knows. Adler calls instruction **aided discovery**: the teacher helps, but you still do the learning.
+
+- Reading and listening are both aided discovery. The difference is that a living teacher answers your question, and a book gives it back to you.
+- So a book asks for the same skills as research: noticing, remembering, imagining, and thinking it through.
+- People read for three reasons: **entertainment, information and understanding**. The rules on this page are mostly for the third.
+
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## The four questions to ask any book
 
@@ -92,9 +107,21 @@ Each level includes the ones below it.
 - **Analytical:** what does it mean, and is it true? It's the best reading you can do with unlimited time.
 - **Syntopical:** what do many books say about one question? It's the hardest level, and the most rewarding.
 
+**Remember:** Francis Bacon said it with food: some books are to be tasted, some swallowed, and a few chewed and digested. Analytical reading is the chewing.
+
 **Where to go:** [Is this book worth my time?](#is-this-book-worth-my-time) for inspectional, [How do I read it deeply?](#how-do-i-read-it-deeply) for analytical, [How do I compare several books?](#how-do-i-compare-several-books) for syntopical.
 
 *Source: original notes; Adler and Van Doren, How to Read a Book*
+
+## Your mind can keep growing
+
+- The body stops growing. **The mind doesn't have to, at any age.** But like a muscle, it wastes away when it isn't used.
+- A demanding job, the news and entertainment are *props*. They keep the mind busy from outside. When they stop, what's left is what you can do by yourself.
+- Only books that are better than you can stretch you. That's the point of [reading over your head](#read-books-that-are-over-your-head).
+
+**Added:** the authors also say that this is why many people die soon after they retire. They offer no study for it, so take it as a warning, not a fact.
+
+*Source: Adler and Van Doren, How to Read a Book*
 
 ## Do the work before you have an opinion
 
@@ -104,6 +131,115 @@ Each level includes the ones below it.
 **Goes with:** [rule 9: don't criticize until you understand](#rule-9-dont-criticize-until-you-understand)
 
 *Source: original notes, from Shane Parrish, Farnam Street, [The Work Required to Have an Opinion](https://fs.blog/the-work-required-to-have-an-opinion/)*
+
+# What happens in my mind when I read?
+
+## Print is a code for speech
+
+![How reading works: letters reach a word's meaning through its sound or straight through its spelling, then words become ideas, and ideas become a picture of the whole](./reading-model.png)
+
+**The idea:** writing records what you *say*, not what you think. You already speak a language, grammar included. Reading adds one new piece: turning letters into sounds you know.
+
+- Reading is less than 6,000 years old, too recent for the mind to have evolved for it. It borrows vision, speech and memory.
+- That's why reading and listening go together. Among adults who read fluently, those who understand speech well also understand print well.
+
+**Why not write ideas directly?**
+- **Pictures** are easy to read and easy to misread. A ram carved on a rock could mean "danger" or "good hunting".
+- **A symbol for each word** (a *logograph*) means learning some 50,000 symbols, and there's still no way to write the grammar.
+- **An alphabet** needs only about 44 sounds and 26 letters. We still mix in a few logographs, such as $, & and emoji.
+
+**A test for a hard passage:** have someone read it to you. If it's still unclear, the problem isn't your reading. You're missing knowledge.
+
+*Source: Willingham, The Reading Mind*
+
+## You read by sound and by sight
+
+Experienced readers use two routes to a word at the same time.
+- **By sound:** letters, then sounds, then meaning. It takes attention.
+- **By sight:** letters straight to a stored spelling (an *orthographic representation*), then meaning. It's fast and almost free.
+
+**How we know:** after some rare strokes, a person can read "cake" but not "yacht", because only the sound rules are left. Others can read "yacht" but not a made-up word like "rilf", because only the stored spellings are left.
+
+**What this explains**
+- **You read letters in clumps, not one at a time,** and knowing the word helps you see its letters. This is the *word superiority effect*, and it's why you miss your own typos.
+- **The famous scrambled text is misleading.** "Olny the frist and lsat ltteers mttaer" works because the words are short and easy to guess. With long words it falls apart, and even the easy version slows you down.
+- **Silent reading isn't silent.** Tongue-twisters slow you down even in your head.
+- You learn how words look by sounding them out correctly, many times. Nobody has to memorize them.
+
+**Goes with:** [look for beacons, and read in chunks](#look-for-beacons-and-read-in-chunks), the same thing in code
+
+*Source: Willingham, The Reading Mind*
+
+## Fluency frees your mind for meaning
+
+**The idea:** you can only hold a few things in mind at once. What you spend on working out words, you can't spend on understanding.
+
+- **Fluent** reading is fast, smooth and accurate. The gain isn't the speed. It's the attention you get back.
+- Fluent readers also hear the melody of a sentence, its *prosody*, which print leaves out. "What a great party" can be sincere or sarcastic.
+
+**Try it:** have someone read you a sentence from a hard book at one word per second. That's what slow reading feels like from the inside.
+
+**Goes with:** [name the confusion](#first-name-the-confusion), where working memory fills up in the same way
+
+*Source: Willingham, The Reading Mind*
+
+## A word is known by its connections
+
+**The idea:** a word isn't an entry in a dictionary. It's a point in a web, and the context decides which links light up.
+
+**Example:** "Trisha spilled her coffee, and Dan jumped up..."
+- "...to get a rag." A spill makes a mess.
+- "...to get her more." A spill leaves you with less.
+- "...howling in pain." A spill can burn.
+
+![A web of words around spill. Reading spill and then more brings less to mind, although nobody wrote it](./word-web.png)
+
+Reading a word lights up its neighbors a little, too faintly for you to notice. When a second word reaches the same neighbor, it comes to mind. Researchers call this *spreading activation*. It's how you know that a dying man reciting "Right. Three three. Left twice." is giving the combination of a safe, when nobody mentions a safe.
+
+**What this means**
+- Knowing *many* words helps you understand. So does knowing them *well*, and reaching them *quickly*.
+- You learn words bit by bit, by meeting them in different contexts. A definition is only one context.
+- A word you failed to learn still left something behind. It's quicker to learn the second time.
+
+**What to do:** for a new term, collect three sentences that use it differently, not one definition.
+
+**Goes with:** [rule 5: come to terms with the author](#rule-5-come-to-terms-with-the-author)
+
+*Source: Willingham, The Reading Mind*
+
+## You build a picture, and forget the words
+
+Understanding happens in three steps.
+1. **Take the idea from each sentence.** You keep the idea and drop the wording almost at once.
+2. **Connect the ideas** into an *idea-web*. "It" is the arm from the sentence before.
+3. **Build a picture of the whole,** called a *situation model*. That's what stays years later, after the details are gone.
+
+**Example:** "Three turtles rested on a floating log. A fish swam beneath it." Were the turtles above the fish? You say yes at once. You didn't work it out from the sentences. You looked at the picture.
+
+**Your goal decides what goes into the picture.** In one study, readers missed a contradiction about where a woman was standing, unless they had been told to read from her point of view.
+
+**You often don't notice that you didn't understand.** High school students read a paragraph that contradicted itself, and 40 percent didn't mention it.
+
+**Goes with:** [the four questions to ask any book](#the-four-questions-to-ask-any-book), which give you a goal
+
+*Source: Willingham, The Reading Mind*
+
+## The writer leaves out what he thinks you know
+
+**Example:** "The morning precipitation had left sidewalks icy. Kayla told her children to be careful." That's clear only because you know that ice is slippery, that people fall, and that falling hurts. The writer said none of it.
+
+- **Every text has gaps, and you fill them from what you know.** If you can't, the sentences don't connect.
+- **Knowledge beats reading skill.** Children read a story about soccer. Those who knew soccer but had weak verbal skills remembered 13 to 14 items. Those with strong verbal skills who didn't know soccer remembered about 9.
+![Children who knew soccer remembered about 14 items from a story about it. Children who didn't remembered about 9. Verbal skill made little difference](./soccer-knowledge.png)
+
+- **You may not notice what you're missing.** A paragraph about a wild, stubborn girl named Carol Harris makes sense. Then you hear that it's really about Helen Keller, and it means something else.
+- **Reading strategies help, but only once.** About ten lessons do as much as long practice. They tell you *to* connect the ideas. Only knowledge tells you *how*.
+
+**So:** when a book defeats you, you may need [background](#get-the-background-before-a-hard-book), not better technique.
+
+**Example:** "Revert the cache change, the pods were restarting" is clear to your team and a riddle to a new hire. When you write, fill the gaps for the reader you have.
+
+*Source: Willingham, The Reading Mind. The soccer numbers are read off a chart. The last example is added.*
 
 # Is this book worth my time?
 
@@ -148,8 +284,9 @@ Preview the entire book this way before you read, not just one chapter at a time
 - The number of pages you read is less important than enjoying them.
 - When you lose interest, give it five more pages. Then skim the next chapter. If you're still not interested, put it down. It's the author's job to keep your attention.
 - You don't need to finish what you start.
+- **But check that it's the book, and not your patience.** When something easier is always a tap away, a slow start feels like a bad book. Some things pay off late.
 
-*Source: original notes, partly from Shane Parrish, Farnam Street, [on remembering what you read](https://fs.blog/remembering-what-you-read/)*
+*Source: original notes, partly from Shane Parrish, Farnam Street, [on remembering what you read](https://fs.blog/remembering-what-you-read/); Willingham, The Reading Mind*
 
 ## Skip liberally, and ask why you skipped
 
@@ -177,7 +314,9 @@ Ferriss sees this as a way to shape who you become, not only to find out who you
 - A good hard book rewards you twice: you read better, and you understand the world and yourself better.
 - A bad book is hard too, but there is nothing in it to find.
 
-*Source: Adler and Van Doren, How to Read a Book*
+**How far over your head?** For comfortable reading you need to know about 98 percent of the words, so one or two new ones in a paragraph. Beyond that, expect to work, and [get some background first](#get-the-background-before-a-hard-book).
+
+*Source: Adler and Van Doren, How to Read a Book; Willingham, The Reading Mind*
 
 ## Find your favorites and keep rereading them
 
@@ -205,6 +344,31 @@ This is called *superficial reading*, the second type of inspectional reading.
 **The exception:** in code, one unknown symbol can block everything. There, [look it up before you go back in](#activate-what-you-know-before-you-dig-in).
 
 *Source: original notes; Adler and Van Doren, How to Read a Book; Hermans, The Programmer's Brain*
+
+## Get the background before a hard book
+
+**When to use it:** when you follow the sentences but not the point.
+
+**What to do**
+1. Spend about twenty minutes on something easy about the *subject*: an encyclopedia entry, a timeline, a short video.
+2. Then go back to the book.
+
+**Why it works:** the author assumed you knew these things. Looking them up in the middle of a page is a poor substitute, because it turns reading into problem solving and you lose the thread.
+
+**How this fits with trying alone first:** get background on the *subject*, not someone's reading of the *book*. For that, [try by yourself first](#get-outside-help-only-after-youve-tried).
+
+*Source: Willingham, The Reading Mind. The twenty minutes and the advice on combining it with Adler are added.*
+
+## Study on paper if you can
+
+- Most studies give paper a **small** advantage over screens for understanding or speed.
+- On a screen, turning pages beats scrolling.
+- **A link costs you attention even if you don't click it,** because you have to decide not to.
+- For a novel, use what you like.
+
+**Added:** Willingham expected the gap to close as screens improved. A review of studies from 2000 to 2017 found that it had grown. It held for informational texts, but not in studies that used only stories.
+
+*Source: Willingham, The Reading Mind; Delgado and others, 2018*
 
 ## Read the chapter in three steps
 
@@ -243,6 +407,15 @@ These are the rules of analytical reading. They describe an ideal. **You are a g
 
 *Source: Adler and Van Doren, How to Read a Book. Rules 1 to 4 were in the original notes.*
 
+## Many rules, one habit
+
+**Don't be put off by the number of rules.** Learning to ski, you're told to bend your knees, look down the hill, keep your back straight and lean forward, all at once. It seems impossible. Later you don't think about any of it. You just ski.
+
+- Practice the parts one at a time, and they become one smooth act.
+- **Knowing the rules isn't the same as having the habit.** The habit comes only from doing it.
+
+*Source: Adler and Van Doren, How to Read a Book*
+
 ## Rule 1: know what kind of book it is
 
 **Why:** each kind teaches in its own way, so each must be read in its own way.
@@ -259,6 +432,8 @@ These are the rules of analytical reading. They describe an ideal. **You are a g
 
 ## Rules 2 and 3: say it in a sentence, then outline the parts
 
+**The idea:** every book has a skeleton between its covers, and you read with X-ray eyes to find it. A book is a house, not a heap of bricks: the rooms differ, but doors and stairs connect them.
+
 **What to do**
 - Write what the whole book is about in a sentence, or at most a short paragraph. If you can't say it, you don't have it.
 - Then: "The author does this in so many parts. The first is about this. The second is about that." Treat each part as a smaller whole.
@@ -268,6 +443,8 @@ These are the rules of analytical reading. They describe an ideal. **You are a g
 - There's no single right statement. A good one is brief, accurate and complete.
 - **Don't copy the chapter list.** The author made his outline to write the book. You make yours to read it.
 - You need both. One sentence alone may be a lucky guess.
+
+**For writers:** it's the same skill in reverse. The writer starts with the skeleton and covers it. The reader uncovers it. Good writing has **unity, clarity and coherence**.
 
 **Example:** Aristotle sums up the *Odyssey* in a few lines about a man long away, his house in trouble, and his return. The rest, he says, is episode.
 
@@ -293,6 +470,7 @@ You should be able to state the main question the book tries to answer. If it is
 1. **Find the important words.** The ones that trouble you are probably the ones. Also look for italics, definitions, technical words, and words the author argues about.
 2. **Work out what they mean here,** from the words around them. It is like a jigsaw puzzle: each piece makes the next one easier.
 3. Make two columns: important words, and their important meanings. One word may have several.
+4. Watch for the reverse too: several words or phrases for one meaning. Writers vary their words so as not to bore you.
 
 **Example:** half of the arguments about "microservices" or "unit test" are two people using one word for two things.
 
@@ -315,6 +493,8 @@ Use them on any important claim.
 2. **Give an example** from your own experience.
 
 **Example:** students proudly repeated that "nothing acts except what is actual". Most couldn't rephrase it. One good example: showers that might fall don't make the grass grow.
+
+**The name for failing them** is *verbalism*: using words without the thought or the experience behind them.
 
 **Remember:** the person who says he knows what he thinks but cannot express it usually does not know what he thinks.
 
@@ -346,6 +526,7 @@ Until now you have kept your mind open and your mouth shut. Now you may talk bac
 
 ## Rule 9: don't criticize until you understand
 
+- **Being teachable isn't being obedient.** The most teachable reader is the most critical one, because he works hardest to make up his own mind. But he listens to the end first.
 - You must be able to say "I understand" before you say "I agree", "I disagree" or "I suspend judgment".
 - Agreeing is a judgment too, and you can be just as wrong. **To agree without understanding is empty. To disagree without understanding is rude.**
 - **The test:** can you state the author's position so that he would accept it?
@@ -383,12 +564,14 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 
 ## Get outside help only after you've tried
 
-**The rule:** do your best with the book alone first. You'll need less help over time.
+**The rule:** do your best with the book alone first. You'll need less help over time. The exception is [background on the subject](#get-the-background-before-a-hard-book).
 
 - **Your own experience.** Common experience helps with fiction and philosophy. Special experience, such as a lab, helps with science.
 - **Other books.** Great books answer each other, so read related ones in the order they were written.
 - **Commentaries and summaries.** Read the author's preface *before* the book, and other people's introductions *after* it. Otherwise you see only what they saw. A summary is good for two things: reminding you of a book you've read, and telling you whether one is relevant. That includes AI summaries.
-- **Reference books.** Know what you want to ask, where to look, how the work is organized, and whether it's the kind of thing that can be looked up at all. Use a dictionary for words and an encyclopedia for facts, not to settle opinions.
+- **Reference books.** Know what you want to ask, where to look, how the work is organized, and whether it's the kind of thing that can be looked up at all.
+  - A **dictionary** is about words, not things. Don't look up every word on the first reading. That's how you lose the book.
+  - An **encyclopedia** is about facts. It isn't for settling opinions. Even facts depend a little on when and where they were written down, so for something important, check more than one.
 
 *Source: Adler and Van Doren, How to Read a Book. The remark on AI is added.*
 
@@ -401,7 +584,8 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 - A book can't solve a practical problem. **Only action can.** You must add what you know about your own case.
 - Ask two questions: **What does the author want me to achieve? How does he propose I do it?**
 - Advice is good if it works *and* leads to an end you rightly want. If you don't share the goal, the best method is no use to you.
-- Expect persuasion. That's fine if you notice it. Here the author's life and times matter.
+- Expect persuasion. That's fine if you notice it. **The best protection against propaganda is to recognize it.** What gets to your heart without passing through your mind can work on you without your knowing. Here the author's life and times matter.
+- There are two sorts. A *rule book* gives you rules, like a cookbook. A book of *principles* explains what makes rules work, and you have to work out the rules yourself.
 - **If you agree with the goal and the means, you should act.** If you don't, ask which one you don't really accept.
 
 **Added:** people do sincerely agree and still not act. Turn the advice into one small first step.
@@ -420,6 +604,14 @@ If you disagree, you must be able to say which one it is, exactly where, and why
 - Don't disapprove of a character until you know why he acts.
 - Don't panic at a large cast. It's like moving to a new town: you soon know who matters.
 - Be able to tell the plot in a few sentences.
+
+**The rules still apply, in another form**
+- The *unity* of a story is its plot, not a claim.
+- Its *terms* are the characters and events. Its *propositions* are the world they live in. Get to know both, as if you lived there.
+- Its *argument* is the movement of the plot. Know where the climax is, and what leads to it.
+- Don't criticize until you have really experienced what the author tried to make you experience.
+
+**Why we need stories:** life often seems unjust, and in a good story things come out as they should. That's called *poetic justice*. Stories also meet needs that we don't know we have, so "I like it, but I don't know why" is worth looking into.
 
 **To judge it:** say what you liked and why. Then point to what in the book caused it.
 
@@ -452,6 +644,8 @@ You don't need to know much about the poet. You need to read the poem many times
 - Every historian finds a pattern, or imposes one. What he puts first shows what he thinks is basic.
 - Note what the book covers, and don't blame it for what it never tried to do.
 - Ask: do people really act that way? Did he use his sources well?
+- Ask what moves history for this author: great men, economics, chance, or countless small causes, as Tolstoy thought.
+- **History changes what people do.** Leaders have acted on what they read in it, for better and for worse.
 - **Read it to learn how people act in all times, especially now.**
 
 *Source: Adler and Van Doren, How to Read a Book*
@@ -483,6 +677,22 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 *Source: Adler and Van Doren, How to Read a Book. The example is added.*
 
+## Web pages: check who is behind them
+
+**Example:** a hoax website describes the "Pacific Northwest tree octopus" in perfect textbook prose. Its main predator is the sasquatch. Researchers showed it to 25 seventh graders whom their schools had picked as their best online readers. **All 25 believed it.**
+
+**The mistake:** judging a page by how it looks, or by how high Google ranks it.
+
+**Ask instead**
+1. Who wrote it, and what do they know about this?
+2. Who runs the site, and are they selling something?
+3. When was it updated?
+4. Who else links to it?
+
+**Added:** AI now writes smooth prose about anything, so "it sounds right" is worth even less.
+
+*Source: Willingham, The Reading Mind*
+
 ## Science and mathematics: look for the problem
 
 - You don't read the classics to become an expert. You read them to see **what problem the scientist was trying to solve**.
@@ -490,6 +700,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 - The argument goes from evidence to a general claim, so follow the evidence.
 - **Mathematics is a language.** You can probably read more of it than you think. Start with Euclid.
 - If you read mathematics for itself, read all of it with a pencil. If a science book has mathematics in it, you may skip: read the statements, glance at the proofs, and read the discussion.
+- **Try the experiment, or watch one.** You follow the evidence better when you have seen it.
 - With popular science, you depend on a reporter. Choose good ones.
 
 *Source: Adler and Van Doren, How to Read a Book*
@@ -497,12 +708,20 @@ You depend on a reporter, and no mind is clear glass. Ask:
 ## Philosophy: find the question, then answer it yourself
 
 - Philosophers ask what children ask: why? **Find the question.** It may not be stated.
+- Sort the questions. Some are about **what is** (being, change, cause, freedom). Others are about **what we should do** (good and bad, right and wrong). Many modern books ask *second-order* questions instead: not about the world, but about how we think and talk about it.
 - Look for the **controlling principles**, the ideas underneath everything the author says. That may take years.
 - Watch for ordinary words used in a special sense.
 - Accept the assumptions for a while, to see what follows. Then test them against your own common experience. You need nothing else.
 - **You have to decide for yourself.** Taking an expert's answer only avoids the question.
 - For theology, or any book that rests on faith you don't share, treat its first principles as you would a mathematician's assumptions, and follow the reasoning.
 - Some books are read by a community as having one right reading, such as scripture for believers. The authors call reading the Bible as the Word of God the hardest problem in the whole field.
+
+**Five ways philosophers write**, and how to take each one
+- **Dialogue** (Plato): a play of ideas. You're meant to join in.
+- **Treatise or essay** (Aristotle, Kant): a straight explanation, from problem to solution. Don't skip.
+- **Meeting objections** (Aquinas): question, the wrong answers, the author's answer, then replies. The debate is on the page.
+- **System** (Descartes, Spinoza): philosophy set out like geometry, with definitions and proofs. Test the starting points.
+- **Aphorisms** (Nietzsche, Pascal): short, striking sentences. You have to supply the connections, and the author leaves before you can ask.
 
 *Source: Adler and Van Doren, How to Read a Book*
 
@@ -512,7 +731,7 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 **Why it's hard**
 - You already have strong opinions. Leave them at the door.
-- Its words are familiar and not fixed. What exactly is a "social problem"?
+- Its words are familiar and not fixed. What exactly is a "social problem"? A physicist *stipulates*: he tells you how he'll use a word. Social scientists often can't, so watch for a word that shifts.
 - One book may mix science, philosophy, history and stories. Mark which is which.
 - There's rarely one authoritative book, so read several.
 
@@ -550,9 +769,23 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 *Source: original notes; Adler and Van Doren, How to Read a Book*
 
+## Start from an index of ideas
+
+**The problem:** you need to know the subject to pick the books, and to read the books to know the subject.
+
+**A way in:** use a list that someone made of *passages* by topic. Adler helped to make one, the **Syntopicon**, which indexes the *Great Books of the Western World* under some 3,000 topics. This level of reading takes its name from it.
+
+- It gets you started without choosing whole books first.
+- One passage read beside others on the same topic is clearer than read alone.
+- Before long you'll want to read the whole book.
+
+**Added:** today you can build a small one yourself. Tag your highlights by question, not by book, for example in [Readwise](https://readwise.io). You can ask AI for passages too, but open the source and check that each one exists and says that.
+
+*Source: Adler and Van Doren, How to Read a Book. The advice on today's tools is added.*
+
 ## Look at all sides, take no sides
 
-- You can't fully do it, but try. Bias gets in through emphasis, tone and order.
+- Adler's name for this is **dialectical objectivity**. You can't fully do it, but try. Taking no side is easier than seeing every side. Bias gets in through emphasis, tone and order.
 - **The safeguard:** go back to the texts often, and put the author's own words beside your summary.
 - An apparent disagreement can disappear once you set neutral terms. **Example:** Aristotle says the state is natural, and Rousseau says it rests on an agreement. Read closely, both say both.
 
@@ -562,6 +795,8 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 ## First, name the confusion
 
+![Three kinds of confusion and where they come from: missing information in short-term memory, too little room in working memory, and missing knowledge in long-term memory](./code-memories.png)
+
 "I don't get it" is one of three problems, and each has a different fix.
 - **You don't know something**, such as a symbol or a domain word. This is about *long-term memory*. Fix: learn it, then [make a flashcard](#make-flashcards-for-what-you-keep-looking-up).
 - **You can't find something**, because it's in another file. This is about *short-term memory*, which holds two to six things for about half a minute. Fix: take notes, or [bring the code closer](#rewrite-it-so-that-you-can-read-it).
@@ -569,7 +804,22 @@ You depend on a reporter, and no mind is clear glass. Ask:
 
 **The sign:** if you feel the urge to write down values, your working memory is full. It isn't that you aren't smart enough.
 
+**If there's too much, ask where the load comes from.** Hermans uses John Sweller's three kinds of *cognitive load*:
+- **Intrinsic:** the problem itself is hard. You can't remove it, only take it in smaller pieces.
+- **Extraneous:** the way it's written makes it harder, or you don't know the notation. This is what you can fix.
+- **Germane:** the effort of storing what you learn. If the other two fill your head, nothing is left for it. That's why you can code hard all day and remember nothing.
+
 *Source: Hermans, The Programmer's Brain*
+
+## If you can read, you can learn to code
+
+- In a study of 36 people learning Python, **language ability explained 17 percent of the differences between them, and number skills only 2 percent.** Reasoning and working memory explained the most, 34 percent.
+- Brain scans point the same way: reading code uses areas for language and for working memory.
+- So the habits on the rest of this page help with code too. See [seven reading strategies that work on code](#seven-reading-strategies-that-work-on-code-too).
+
+**One difference:** code is read less in a straight line than prose, and experts jump around more than beginners do.
+
+*Source: Hermans, The Programmer's Brain, after Chantel Prat, Janet Siegmund and Teresa Busjahn. It's one small study, so don't read too much into the percentages.*
 
 ## Activate what you know before you dig in
 
@@ -580,13 +830,13 @@ This is the [picture walk](#do-a-picture-walk-of-a-chapter), for code.
 2. **Scan** it for five or ten minutes. What caught your eye first? Which programming and domain concepts do you see? Which don't you know?
 3. **Look up the unknown ones now**, before you go back in. Learning a concept and reading code at the same time is too much at once.
 
-**Why it works:** experts do it. In one study, reviewers saw over 70 percent of the lines in the first 30 percent of their time.
+**Why it works:** your eye takes in more than you can read. For a moment it holds almost the whole screen (*iconic memory*), and then most of it is gone. A glance catches the shape before you spend effort on the lines. Reviewers do it naturally. In one study, they saw over 70 percent of the lines in the first 30 percent of their time.
 
 *Source: Hermans, The Programmer's Brain*
 
 ## Read from a focal point, not from top to bottom
 
-This is how you get from what the lines do to **what the author intended**.
+This is how you get from what the lines do (*text structure knowledge*) to **what the author intended** (*plan knowledge*).
 
 1. **Find a focal point:** `main()`, the line that crashed, or the line a profiler flagged.
 2. **Expand from it.** Mark everything linked to it, directly or indirectly. That's its *slice*.
@@ -602,6 +852,8 @@ This is how you get from what the lines do to **what the author intended**.
 - **Chunks** are groups you treat as one thing, because you know the pattern. Experts don't have a bigger memory. They have bigger chunks: "a loop over the array", not twelve symbols.
 - **Beacons** are what make you think "aha, that's what this is". In a tree traversal: the names `root`, `left` and `right`, or a comment with the word "tree".
 
+**The evidence:** programmers of three levels studied real programs for two minutes. Experts could write out far more lines than beginners. When the lines were scrambled, there was hardly any difference. What experts have is patterns, not a better memory.
+
 **Practice:** take a function you don't know. Each time you have an "aha", write down what caused it. Was it code or natural language? About the domain, or about what the code does?
 
 *Source: Hermans, The Programmer's Brain*
@@ -609,6 +861,9 @@ This is how you get from what the lines do to **what the author intended**.
 ## Give each variable a role
 
 When you can't see what a variable is for, ask which of these eleven it is.
+
+![A decision tree for the role of a variable: fixed value, container, organizer, temporary, flag, stepper, walker, most recent holder, most wanted holder, gatherer or follower](./variable-roles.png)
+
 - **Fixed value:** never changes after it's set.
 - **Stepper:** goes through a known series, like `i`.
 - **Flag:** says that something has happened, like `is_error`.
@@ -623,6 +878,8 @@ When you can't see what a variable is for, ask which of these eleven it is.
 
 **What you gain:** groups of roles reveal the program. A stepper with a most wanted holder is a search.
 
+**Tip:** on a printout, mark each role with its own small icon. In a team that knows the roles, you can put the role in the name. That was the original point of *Hungarian notation*: to say what a value is *for*, not only its type.
+
 *Source: Hermans, The Programmer's Brain, after Jorma Sajaniemi*
 
 ## Draw a dependency graph when the structure confuses you
@@ -635,6 +892,8 @@ Print the code, or mark it up on screen.
 5. Circle all instances of classes, in a third color.
 6. Link them to their classes.
 
+![A dependency graph: the same variables are circled and linked in blue, and a call is linked to its definition in orange](./dependency-graph.png)
+
 Then start at an entry point and **follow the lines** instead of searching.
 
 *Source: Hermans, The Programmer's Brain*
@@ -646,9 +905,48 @@ Then start at an entry point and **follow the lines** instead of searching.
 3. Add a row for each step, such as each pass through a loop.
 4. Run the code in your head and write down every value. Don't skip any.
 
+**Example:** what does this do with `n = 6`?
+
+```python
+def convert(n):
+    text = ""
+    while n > 0:
+        half = n // 2
+        text = str(n - half * 2) + text
+        n = half
+    return text
+```
+
+| Step | n at the start | half | text |
+|---|---|---|---|
+| before the loop | 6 | | "" |
+| pass 1 | 6 | 3 | "0" |
+| pass 2 | 3 | 1 | "10" |
+| pass 3 | 1 | 0 | "110" |
+
+Now you see it: it writes a number in binary.
+
 On the second read, use the table for the values and think about the whole. [Python Tutor](https://pythontutor.com) can draw it for you, but doing it by hand makes you look closely.
 
 **Goes with:** the dependency graph. One shows how the code is organized, the other what it computes.
+
+*Source: Hermans, The Programmer's Brain. The code is a new version of her example.*
+
+## Check the picture in your head
+
+You read code with a *mental model*, a simplified picture of how it works. It can be incomplete, out of date or wrong, and you won't feel the difference.
+
+**Build it on purpose**
+1. Start small, with a state table or a dependency graph for one part.
+2. List the main objects, and how they relate.
+3. Ask the model a question ("what happens if the order is empty?"). Then **check the answer in the code**, and correct the model.
+
+**Know what your picture leaves out.** We explain a computer with simple pictures, which Hermans calls *notional machines*. "A variable is a box with a value in it" is a good one, until you think that a box can hold two values. "A variable is a label on a value" explains that case better. Learners do well with one, and trip when two get mixed.
+
+**When you're sure it works and it doesn't,** you probably have a *misconception*: a wrong belief, held with confidence, in every situation.
+- Often it comes from another language. What you know helps you there (*positive transfer*) or misleads you (*negative transfer*).
+- Being told that you're wrong isn't enough. You have to replace the old idea with a new one, and it can still come back.
+- **What to do:** run it, or write a test for the belief. Read with someone else. Ask people who moved between the same two languages what tripped them up.
 
 *Source: Hermans, The Programmer's Brain*
 
@@ -689,6 +987,8 @@ Reading code and reading language use some of the same skills.
 
 **Why it works:** you remember what you can chunk. In a famous experiment, chess masters remembered real positions far better than average players, and random ones no better.
 
+**Study worked examples too.** Children who got algebra problems *with* the steps explained solved them five times faster, and did better on new problems as well. For code: read a good solution together with the reasons for it, not only the code.
+
 *Source: Hermans, The Programmer's Brain*
 
 ## Read code with other people
@@ -700,13 +1000,23 @@ Reading code and reading language use some of the same skills.
 
 **Goes with:** in Learning Together, [learning hour](/learning-together#learning-hour-a-short-session-held-often) and [ensemble working](/learning-together#ensemble-working-one-task-one-computer-the-whole-team)
 
+**When you explain code to someone new**
+
+![The semantic wave: start with what it's for, go down to the details, then come back up to the general idea](./semantic-wave.png)
+
+- Start with what it's *for*. Go down to the details. Then **come back up**, and let them say where else it applies. This is called the *semantic wave*. The step most people forget is the last one.
+- Give one kind of task at a time: explore, search, read, copy a plan, or add a feature. A first ticket often asks for all five.
+- "It's easy" is the *curse of expertise*. It was hard for you once. Someone new to a language can't follow the code line by line yet, even with years of experience in another one.
+
 *Source: Hermans, The Programmer's Brain*
 
 ## Leave it easier for the next reader
 
 You're a good judge right after you've understood it.
-- Use names that say what the thing is. **A name that lies is worse than one that says nothing**, such as an `isValid` that isn't true or false.
-- Write a comment that sums up a block, or says why. Skip "increment i by one".
+- Use names that say what the thing is. In a study of professionals, code with whole words was understood better than code with abbreviations or single letters. Very long names are harder to remember, though.
+- **A name that lies is worse than one that says nothing.** Venera Arnaoudova calls these *linguistic antipatterns*. A method does more than it says, less than it says, or the opposite. The same goes for variables: an `isValid` that isn't true or false.
+- **Use one pattern for names.** Pick `max_points` or `points_max`, and stay with it. To choose a name: decide which ideas go in it, pick a word for each, then put them in the usual order.
+- Write a comment that sums up a block, or says why. Beginners read comments the most. Skip "increment i by one".
 - Use known design patterns, and name them. They only help readers who know them.
 - If you had a wrong belief about the code, add a test that would have caught it.
 
@@ -776,9 +1086,9 @@ Handwriting beats typing, because it takes more effort and makes you process the
 
 **Afterward:** keep the maps in a binder and review them periodically.
 
-**Why it works:** the blank sheet primes your brain for what you're about to read, and shows you what you're learning.
+**Why it works:** the blank sheet primes your brain for what you're about to read, and shows you what you're learning. What you already know is also what you'll use to [fill the gaps the writer left](#the-writer-leaves-out-what-he-thinks-you-know).
 
-*Source: original notes, from Shane Parrish, Farnam Street, [The Blank Sheet](https://fs.blog/blank-sheet/)*
+*Source: original notes, from Shane Parrish, Farnam Street, [The Blank Sheet](https://fs.blog/blank-sheet/); Willingham, The Reading Mind*
 
 ## Conventional notes
 
@@ -907,9 +1217,9 @@ A ten-minute exercise.
 
 **When to use these:** on easy material.
 
-**Added:** Adler recommends curing these habits too. But later research suggests that going back and the inner voice often help you understand, and that large gains in speed usually cost comprehension. So on a hard book, let yourself go back.
+**Added:** Adler recommends curing these habits too. But later research suggests that going back and the inner voice often help you understand, and that large gains in speed usually cost comprehension. So on a hard book, let yourself go back. Willingham agrees about the inner voice: [skilled readers use sound all the time](#you-read-by-sound-and-by-sight), and hearing the sentence helps you work out its meaning.
 
-*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book. The caution is from general knowledge and hasn't been checked against studies.*
+*Source: original notes, partly from Kwik, Limitless; Adler and Van Doren, How to Read a Book. On the inner voice: Willingham, The Reading Mind. The rest of the caution is from general knowledge and hasn't been checked against studies.*
 
 # How do I find time to read?
 
@@ -924,6 +1234,20 @@ A ten-minute exercise.
 - watching TV
 
 *Source: original notes, from Shane Parrish, Farnam Street, [The Best Way to Find More Time to Read](https://fs.blog/finding-time-to-read/)*
+
+## Make reading the easy choice
+
+**The idea:** liking to read isn't enough. Reading has to win against everything else within reach, and we mostly take what's in front of us.
+
+**Example:** a teacher praised a book in class. Nobody fetched it from the library, a 30-second walk away. When he brought two copies to class, five students wanted them.
+
+**What to do**
+- Put books where you sit: by the couch, by the bed, in the car, in your bag.
+- Have the next book ready before you finish this one.
+- Move the competition further away. Put the video apps off your first screen, or the phone in another room.
+- **See yourself as a reader.** Then a book comes to mind when you have a free hour. To someone who doesn't, the idea never occurs.
+
+*Source: Willingham, The Reading Mind. The first three tips are partly added.*
 
 ## Read in the gaps
 
@@ -944,9 +1268,125 @@ A ten-minute exercise.
 
 The optimal time for a task is 25 minutes, followed by a 5-minute break. Each 25-minute chunk is called a "pomodoro". The technique is Francesco Cirillo's.
 
-**If someone interrupts:** write one line on what you were thinking before you look up. After an interruption, it took programmers about a quarter of an hour to get back to editing code.
+**If someone interrupts:** write one line on what you were thinking before you look up. For longer work, there are two more ways to find your place again:
+- Leave a note for later where you'll run into it, such as a comment, or a line that breaks the build.
+- Write the steps as comments before you start, then fill them in.
+ 
+After an interruption, it took programmers about a quarter of an hour to get back to editing code.
+
+**Don't read and chat at the same time.** Students who answered messages while they read understood the text just as well, but needed about 50 percent more time.
 
 *Source: original notes; Hermans, The Programmer's Brain*
+
+# How do I help a child become a reader?
+
+## Prepare early, because problems show late
+
+Reading stands on three legs, like a stool. Take one away and it falls.
+- **Reading the words** matters visibly in kindergarten. It's built before that, by rhymes and read-alouds.
+- **Understanding** matters visibly around fourth grade, when texts get harder. It's built by years of talk, words and knowledge.
+- **Wanting to read** matters visibly in middle school, when time gets short. It's built by years of thinking "I'm a reader".
+
+![The reading cycle: reading well leads to enjoyment, good feelings, more reading and more knowledge. Seeing yourself as a reader feeds it](./reading-cycle.png)
+
+**The gap widens by itself.** Those who read well enjoy it, read more and get better. Those who don't, avoid it and fall behind. It's called the *Matthew effect*, after the verse in which those who have are given more.
+
+**The stages of learning to read,** as Adler describes them
+1. **Getting ready,** from birth to about six: seeing, hearing, speaking, and paying attention.
+2. **First words,** in first grade: a few hundred words by sight. Marks on paper start to mean something, which he calls close to magic.
+3. **Building up,** to about fourth grade: many more words, and working out new ones from context.
+4. **Mature reading,** by about ninth grade: reading almost anything, and comparing books. For Adler this is still only the *first* of [the four levels](#the-four-levels-of-reading).
+
+**What to do:** find the weakest leg, and work on that one.
+
+*Source: Willingham, The Reading Mind; Adler and Van Doren, How to Read a Book*
+
+## Play with the sounds in words
+
+**Why:** for most children the hard part isn't seeing the letters. It's **hearing the single sounds inside a word**, called *phonemic awareness*. That's also where trouble usually starts.
+
+**Why it's hard:** speech has no gaps. In a recording of "We're having bacon for breakfast", two words run together and a pause falls inside "bacon". And some sounds can't be said alone. "Puh" is two sounds, not one.
+
+**What to do**
+- Read rhymes and silly wordplay aloud, such as Mother Goose or Dr. Seuss.
+- Ask in the car: "What is *top* with an *s* in front?"
+- When you read together, point at the words. Show that the marks carry the story, and run from left to right.
+- Expect explicit phonics at school. Virtually all children gain from it, and some can't do without it.
+
+**Don't worry too soon**
+- Mixing up "b" and "d" is normal at first. Dyslexia is usually about sounds, not about seeing letters backwards.
+- English spelling makes for a slow start. It doesn't last:
+
+| Country | Simple words read correctly, end of first grade | Reading score at age 10 (PIRLS) |
+|---|---|---|
+| Finland | 98% | 568 |
+| Germany | 98% | 541 |
+| Spain | 93% | 513 |
+| Italy | 92% | 541 |
+| France | 88% | 520 |
+| Portugal | 76% | 541 |
+| Denmark | 62% | 554 |
+| England | 41% | 552 |
+
+- **English is more regular than it looks,** if you look at the letters around it. "Gh" is never an *f* at the start of a word, so "ghoti" can't be *fish*. The worst rule-breakers, such as *gone, give* and *done*, are so common that they can be learned by heart.
+- Starting very early gives an advantage that fades.
+
+**Added:** if a child still struggles to hear or sound out words after good teaching, ask the school for an assessment.
+
+*Source: Willingham, The Reading Mind*
+
+## Listen to them read aloud
+
+- Until they sound out words reliably, **aloud is better than silent**. A child who sees "bear" and thinks "beer" is practicing a mistake.
+- Correct it gently and right away. An adult's correction helps more than another child's.
+- Read to them with expression, so they know what a sentence should sound like.
+- Teach spelling, even though computers check it. It improves reading.
+
+*Source: Willingham, The Reading Mind*
+
+## Fill their heads with words and knowledge
+
+- **History, science, art and trips are reading lessons.** A child who knows about volcanoes can read about volcanoes. A reading test is partly a test of knowledge.
+- Use the exact word, such as "reluctant" or "fragile", and explain it as you go.
+- Books use rarer words than people do. So once they can read, the main source of new words is **a lot of slightly challenging reading**.
+- To choose a book, have them read one page aloud. If they stumble on more than a few words, read it together. (The page test is added.)
+
+*Source: Willingham, The Reading Mind; the page test is added*
+
+## Choose apps and videos with care
+
+- **Reading software helps a little on average.** It moves an average child up by perhaps 5 to 15 places in a hundred. Some programs are good and some are bad, so ask what improved, and compared with what.
+- **Small children learn less from a screen than from a person.** Good programs like *Sesame Street* do teach letters and numbers. "Smart baby" videos teach little.
+- **Looking something up isn't knowing it.** It's slow, and it breaks the thread.
+- **Do texts and game chats count as reading?** They're practice, so they may help fluency. They carry few new words and little knowledge, so don't expect more. Nobody has tested it, as far as Willingham knew.
+- Texting shorthand is nothing to fear at around ten. Children who used more of it spelled *better*, perhaps because you have to know what you can leave out.
+
+*Source: Willingham, The Reading Mind*
+
+## Make them want to: feelings, not arguments
+
+**The idea:** how a child feels about reading is an emotion. "It's good for you" works about as well as it does for broccoli.
+
+**A child picks up a book when** it seems worth it *and* she expects to manage it. Psychologists call this *expectancy-value* theory.
+- **Worth it:** a subject she loves, a book her friends read, something useful to her, such as a recipe or how to look after the pet she wants.
+- **Manageable:** the right level, short chapters, many pictures, or a story she knows from a film.
+
+**What to do**
+- Put books in every room and in the car. Say nothing.
+- Give books for birthdays, and take new ones on trips.
+- **Limit screen time, the amount and not only the content,** and start while they're young. It's easier than changing it later. Have something ready to take its place.
+- Let them be bored sometimes.
+- Show that your family likes to find things out. Around five or six, children start to notice what "people like us" do.
+
+**What not to do**
+- **Don't start with rewards.** Preschoolers who liked drawing with markers were promised a certificate for it. Weeks later they were less interested in the markers than children who had been promised nothing.
+- **Don't turn a happy moment into practice.** If they love the bedtime story, or the same book for the tenth time, leave it alone.
+
+**Added:** Willingham found little sign that screens had replaced reading, mostly because children read so little to begin with. Since then it has dropped further. In US surveys, 27 percent of 13-year-olds read for fun almost every day in 2012, and 14 percent in 2023. That doesn't prove screens are the cause.
+
+**Goes with:** in Effective Learning, [when you're a parent](/effective-learning#when-youre-a-parent)
+
+*Source: Willingham, The Reading Mind; National Assessment of Educational Progress, 2023*
 
 # Quotes
 
@@ -1024,9 +1464,38 @@ to understand is to know what to do — author not traced
 
 you shall receive when you ask questions — author not traced
 
+"When we read too fast or too slowly, we understand nothing." — Blaise Pascal, quoted in *How to Read a Book*
+
+"some books are to be tasted, others to be swallowed, and some few to be chewed and digested" — Francis Bacon, quoted in *How to Read a Book*
+
+"Every book has a skeleton hidden between its covers. Your job as an analytical reader is to find it." — Mortimer J. Adler and Charles Van Doren, *How to Read a Book*
+
+"Programs must be written for people to read and only incidentally for machines to execute." — Abelson, Sussman and Sussman, *Structure and Interpretation of Computer Programs*, quoted in *The Programmer's Brain*
+
+"all of the mental machinery that supports reading is borrowed" — Daniel T. Willingham, *The Reading Mind*
+
+"Word meanings are exquisitely sensitive to context" — Daniel T. Willingham, *The Reading Mind*
+
+"gasp not only at what you read but at the miracle of its being readable" — Vladimir Nabokov, *Pale Fire*, quoted in *The Reading Mind*
+
+"Writing is a code for what you say, not what you think" — Daniel T. Willingham, *The Reading Mind*
+
+"You lose the details, but retain the gist." — Daniel T. Willingham, *The Reading Mind*
+
+"Teaching reading is not just a matter of teaching reading." — Daniel T. Willingham, *The Reading Mind*
+
+"We're not distractible. We just have a very low threshold for boredom." — Daniel T. Willingham, *The Reading Mind*
+
+"let a happy reading child stay happy" — Daniel T. Willingham, *The Reading Mind*
+
+"I think when you're reading in silence you actually hear the poem in your head because the skull is like a little auditorium." — Billy Collins, quoted in *The Reading Mind*
+
 # References
 - Mortimer J. Adler and Charles Van Doren, *How to Read a Book*, revised edition, 1972
 - Felienne Hermans, *The Programmer's Brain*, 2021
+- Daniel T. Willingham, *The Reading Mind: A Cognitive Approach to Understanding How the Mind Reads*, 2017
+- Pablo Delgado and others, Don't Throw Away Your Printed Books, *Educational Research Review*, 2018: https://doi.org/10.1016/j.edurev.2018.09.003
+- National Assessment of Educational Progress, long-term trend for age 13, 2023: https://www.nationsreportcard.gov/highlights/ltt/2023/
 - Jim Kwik, *Limitless*, 2020
 - Tim Ferriss, *Tools of Titans*, 2016
 - Barbara Oakley, Terrence Sejnowski and Alistair McConville, *Learning How to Learn*, 2018 (through a summary)

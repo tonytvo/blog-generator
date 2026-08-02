@@ -31,7 +31,7 @@ tags: ["productivity", "learning"]
 
 # [How to Read](/how-to-read)
 - [How to Read](/how-to-read)
-  - Based on books by Mortimer J. Adler and Charles Van Doren, and Felienne Hermans, with ideas from Shane Parrish, Jim Kwik and Tim Ferriss
+  - Based on books by Mortimer J. Adler and Charles Van Doren; Felienne Hermans; and Daniel T. Willingham, with ideas from Shane Parrish, Jim Kwik and Tim Ferriss
 
 # [Mental Models](/mental-models)
 - [mental models summary](/mental-models)
