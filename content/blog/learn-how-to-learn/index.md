@@ -30,8 +30,11 @@ tags: ["productivity", "learning"]
   - Based on books by Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel; Jim Kwik; and Barbara Oakley and her co-authors
 
 # [How to Read](/how-to-read)
-- [How to Read](/how-to-read)
-  - Based on books by Mortimer J. Adler and Charles Van Doren; Felienne Hermans; and Daniel T. Willingham, with ideas from Shane Parrish, Jim Kwik and Tim Ferriss
+  - Based on books by Mortimer J. Adler and Charles Van Doren, and Felienne Hermans, with ideas from Shane Parrish, Jim Kwik and Tim Ferriss
+  - Core books
+    - *How to Read a Book* – Mortimer J. Adler & Charles Van Doren (method)
+    - *The Reading Mind* – Daniel T. Willingham (science of comprehension)
+    - *The Programmer's Brain* – Felienne Hermans (reading code)
 
 # [Mental Models](/mental-models)
 - [mental models summary](/mental-models)
