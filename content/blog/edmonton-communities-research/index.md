@@ -4137,6 +4137,205 @@ These are scenarios, not forecasts.
 
 
 # Silver Berry
+
+## Silver Berry, Edmonton — investor-focused outline
+
+*Researched January 1, 2027. Covers the southeast Edmonton neighbourhood in The Meadows.*
+
+**Investor grade: B.** Above-average incomes and newer homes, held back by flat population and soft recent house prices.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow, with softening sale prices. The house median fell 7.6% between the two halves of the past year.
+* **Bottom line:** the lowest house prices among Silver Berry, Wild Rose and Summerside, but a standard 20%-down rental still loses money each month.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 8,625 (2021) | V |
+| Median household income | $106,000–$114,000 (2020) | V |
+| Median house sold | $435,000 (Dec 2025–Nov 2026) | D |
+| Median condo apt sold | $206,000 (Dec 2025–Nov 2026) | D |
+| Typical rent | ~$2,318 a month, all types (automated estimate) | D |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.6% house, 4.9% house with a suite | M |
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Bisset (public, K–6), Mary Hanley (Catholic, K–6) and Father Michael Troy (Catholic, 7–9) are within about 1.3 km. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-silver-berry-edmonton.html)) (D)
+* **Recreation:** the Meadows Recreation Centre is the area's main facility. ([Paranych](https://www.paranych.com/blog/community-spotlight-silver-berry-in-southeast-edmonton/print)) (D)
+* **Shopping:** South Edmonton Common and Mill Woods Town Centre are less than 15 minutes away. ([Paranych](https://www.paranych.com/blog/community-spotlight-silver-berry-in-southeast-edmonton/print)) (D)
+* **Transit:** the nearest LRT stop is Mill Woods, about 3.2 km away. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-silver-berry-edmonton.html)) (D)
+* **Walkability:** low, with a Walk Score of 33. Most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Silver_Berry)) (D)
+
+## 2) When homes were commonly built
+
+* The median build year is **2005**, and most homes date from 2002 to 2010. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** original roofs, furnaces, water heaters and windows are at or near replacement age.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 64% |
+| Row houses | 14% |
+| Semi-detached | 12% |
+| Low-rise apartments | 10% |
+
+Share of occupied homes in census tracts 0104.46 and 0104.47, whose combined population matches the neighbourhood, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects part of Silver Berry.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 308 properties here are zoned RS. Most of the rest are RSF, which the order doesn't directly target.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 1,627 | Houses, semis and row houses |
+| RM | 461 | Apartments and condos |
+| RS | 308 | Small-scale homes |
+| RSM | 161 | Small to medium attached homes |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V)
+* **RS today versus the draft:** the draft caps most former low-density lots at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V)
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Lot size limits both:** the median house lot is about 386 m² in RSF and 283 m² in RS. (V) Backyard homes will be tight on many lots.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 8,386 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 8,625 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* On the federal census alone, population **fell 2.3% from 2016 to 2021**, while the city grew 8.3%. (V)
+* The area is built out. Since 2021, permits show one new residential project, with 8 units, in 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Silver Berry | $106,000–$114,000 | $119,800–$127,000 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **313** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/silver-berry/)) (D)
+* **Rate:** about 36 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is roughly half the city rate, but the highest among Silver Berry, Wild Rose and Summerside.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 21% of households, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting schools and a yard, and south-side workers with a car. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Silver Berry | $2,318 | D, automated estimate |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/2516-30-avenue-nw-edmonton-ab), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable Silver Berry breakdown by unit type was found, so the model leans on the citywide lease medians.
+
+## 10) A/B/C/D neighbourhood grade: B
+
+* **Pulls it up:** household income above the city median, mostly detached homes and a nearby recreation centre.
+* **Pulls it down:** a shrinking 2016–2021 population, softer recent house prices, low walkability and rising metro vacancy.
+
+The grade is a judgement, not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for the townhouse and 3% for the condo. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+| | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $435,000 | $465,000 | $253,000 | $206,000 |
+| Monthly rent | $2,300 | $3,100 | $1,800 | $1,500 |
+| Property tax / year | $4,508 | $4,819 | $2,622 | $2,135 |
+| Insurance / year | $2,200 | $2,500 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Gross yield | 6.3% | 8.0% | 8.5% | 8.7% |
+| NOI / year | $15,482 | $22,590 | $11,292 | $7,257 |
+| Cap rate | 3.6% | 4.9% | 4.5% | 3.5% |
+| Cash flow / month | **-$724** | **-$271** | **-$230** | **-$349** |
+| Cash-on-cash | -9.4% | -3.3% | -5.0% | -9.1% |
+
+* **Borrowing hurts here:** the debt constant is about 6.95%, well above every cap rate, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,450 a month in rent, or roughly 30% down.
+* **Stress test for the suited house:** at 5.45% interest, the loss grows to $377 a month.
+* The $30,000 premium for a suited house, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | +$3,000 |
+| 2% a year | +$50,000 |
+| 4% a year | +$100,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses with garages rose from a median of $375,500 in 2012 to $455,500 in 2025, about **1.5% a year**. Most of that gain came after 2021.
+* Condo-titled units (apartments and townhouses) went from $228,000 to $222,750, a change of **-2%** over the same 13 years.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $435,000 | 67 | 34 |
+| Townhouses and other condos | $253,000 | 21 | 49 |
+| Condo apartments | $206,000 | 16 | 24 |
+| All | $369,250 | 104 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-silver-berry-edmonton.html)) (D)
+* **Trend:** the house median fell from $450,000 to $416,000 between the two halves of that year (-7.6%). The mix of homes sold may explain part of it.
+* Use the all-types median carefully, because the mix of houses and condos moves it.
+
+## 13) Real estate strategies for Silver Berry
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor to possible | Good tenant appeal, but needs a large down payment |
+| Legal suite or ADU | Possible | Best cap rate here, but conversion cost must be low |
+| Buy and hold, condo | Poor | Fees absorb the yield, and values have lagged houses |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Flat or mixed prices and few distressed homes |
+| Infill or redevelopment | Poor | Homes are too new to tear down, and RS lots face tighter rules |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Wild Rose
 # Summerside
 # South Terwillegar
