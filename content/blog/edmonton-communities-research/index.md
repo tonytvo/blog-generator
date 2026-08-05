@@ -3941,6 +3941,201 @@ These are scenarios, not forecasts. At 0% growth, mortgage paydown roughly cance
 
 
 # Rutherford
+
+## Rutherford, Edmonton — investor-focused outline
+
+*Researched January 1, 2027. Covers the southwest Edmonton neighbourhood in Heritage Valley, just south of Anthony Henday Drive.*
+
+**Investor grade: B+.** Detached pockets lean A-, and older condo apartments lean B-.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow. All four purchases modelled below lose money each month with 20% down.
+* **Bottom line:** newer homes, solid incomes and steady demand, but today's prices are too high for the rents.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric                    | Figure                                  | Tag |
+| ------------------------- | --------------------------------------- | --- |
+| Population                | 11,620 (2021)                           | V   |
+| Median household income   | $87,000–$122,000 by census tract (2020) | V   |
+| Median house sold         | $510,000 (Dec 2025–Nov 2026)            | D   |
+| Median condo apt sold     | $211,250 (Dec 2025–Nov 2026)            | D   |
+| Typical townhouse rent    | ~$1,800 asking                          | D   |
+| Vacancy, metro Edmonton   | 5.1% (Oct 2026)                         | V   |
+| Cap rate                  | 3.1% house, 4.1% house with a suite     | M   |
+
+Census tract figures combine tracts 0104.63, 0104.64 and 0104.65. They hold about 12,800 people, so they extend slightly past the neighbourhood boundary.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Johnny Bright (public, K–9), Monsignor Fee Otterson (Catholic, K–8 or K–9; sources differ) and Roberta MacAdams (public, K–6). ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-rutherford-edmonton.html)) (D)
+* **Shopping:** local grocery, pharmacy and services, with South Edmonton Common 12–18 minutes away. ([YEG Is Moving](https://www.yegismoving.com/blog/rutherford-neighbourhood-edmonton-guide/)) (D)
+* **Airport:** 15–20 minutes by car. ([YEG Is Moving](https://www.yegismoving.com/blog/rutherford-neighbourhood-edmonton-guide/)) (D)
+* **Transit:** the nearest LRT stop is Century Park, about 4.7 km away. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-rutherford-edmonton.html)) (D)
+* **Future LRT:** the Capital Line extension to just north of Ellerslie Road is due in 2029, according to the builder's parent company. ([Ledcor](https://www.ledcor.com/newsroom/news/ledcor-advances-two-major-transit-projects-in-metro-vancouver-and-edmonton)) (D)
+
+## 2) When homes were commonly built
+
+* The median build year is **2007**, and most homes date from 2002 to 2013. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** original roofs, furnaces, water heaters and windows are at or near replacement age.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type                 | Share |
+| -------------------- | ----- |
+| Detached houses      | 38%   |
+| Low-rise apartments  | 36%   |
+| Semi-detached        | 14%   |
+| Row houses           | 13%   |
+
+Share of occupied homes in the 2021 census tracts. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback doesn't directly target Rutherford.** The province ordered Edmonton to cut back its **RS** zone by January 31, 2027. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) No RS properties appear in the City's Rutherford records ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V):
+
+| Zone | Property records | Typical use                                                |
+| ---- | ---------------: | ---------------------------------------------------------- |
+| RM   | 2,800            | Apartments and condos, including parking and storage units |
+| RSF  | 2,377            | Houses, semis and row houses                               |
+| RSM  | 310              | Small to medium attached homes                             |
+
+* **More units per lot?** Yes, on paper. RSF allows detached, attached and multi-unit housing. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V)
+* **RSF limits:** 12 m height, 3 storeys, 55% site coverage and a 6 m rear setback. (V) No unit cap appeared in the sections reviewed.
+* **Backyard suites:** allowed in RSF under separate rules. (V) The median house lot is about 403 m² (V), so many will be tight.
+* **Basement suites:** confirm the lot's rules and the suite's permits with the City.
+* **Parking:** Edmonton dropped parking minimums in 2020. The rollback restores them for RS lots only. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Still a risk:** the order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 8,407 people in 2012 ([Wikipedia](https://en.wikipedia.org/wiki/Rutherford,_Edmonton)) (D), 11,486 in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) (V) and 11,620 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj) (V). The methods differ, so compare loosely.
+* The census tracts grew **8.1% from 2016 to 2021**, against 8.3% citywide. (V)
+* The area is largely built out. Permits show only 2 new residential projects (8 units) from 2023 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area              | Median           | Average           |
+| ----------------- | ---------------- | ----------------- |
+| Rutherford tracts | $87,000–$122,000 | $101,200–$147,600 |
+| Edmonton          | $90,000          | $110,600          |
+
+## 7) Crime rate
+
+* **The police-reported neighbourhood rate and trend are P.** Check the Edmonton Police Service's Community Safety Data Portal.
+* AreaVibes estimates 5,836 crimes per 100,000 people, about 8% below the city. That is a 2020 estimate, not a police count. ([AreaVibes](https://www.areavibes.com/edmonton-ab/rutherford/crime/)) (D)
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D)
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **New supply:** metro rental apartments built since 2015 grew from about 14,300 in 2021 to 34,000 in 2026. (V)
+* **Renters:** about 32% of households, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting schools, and south-side or airport workers. This is an inference, not a measured figure.
+* **Active rental listings:** P. PadMapper's two-bed median used 18 listings.
+
+## 9) Average rents
+
+| Type                                 | Monthly rent                   | Tag                     |
+| ------------------------------------ | ------------------------------ | ----------------------- |
+| 2-bed apartment, metro average       | $1,641 (Oct 2026)              | V                       |
+| 2-bed apartment, Rutherford asking   | $1,897–$2,300                  | D, sources conflict     |
+| Townhouse                            | $1,595–$1,995, average $1,799  | D, 7 listings           |
+| 3-bed main floor                     | $1,900                         | D, 1 listing            |
+| Basement unit                        | $950–$1,300                    | D, 2 listings           |
+
+Sources: [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Zumper](https://www.zumper.com/rent-research/edmonton-ab/rutherford), [PadMapper](https://www.padmapper.com/apartments/edmonton-ab/rutherford), [RentFaster](https://www.rentfaster.ca/ab/edmonton/rentals/rutherford/), [RentFaster main-floor listing](https://www.rentfaster.ca/properties/1146-112-street-southwest-edmonton-638217).
+
+The CMHC metro average is the most reliable. The Rutherford figures are asking rents from small samples.
+
+## 10) A/B/C/D neighbourhood grade: B+
+
+* **Pulls it up:** homes mostly under 25 years old, solid incomes, schools and steady resale demand.
+* **Pulls it down:** rising vacancy, weak condo values and no confirmed police crime rate.
+
+The grade is a judgement, not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for the townhouse and 3% for the condo. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|                      | House       | House + suite | Townhouse | Condo     |
+| -------------------- | ----------: | ------------: | --------: | --------: |
+| Price                | $510,000    | $540,000      | $327,500  | $211,250  |
+| Monthly rent         | $2,400      | $3,150        | $1,800    | $1,500    |
+| Property tax / year  | $5,285      | $5,596        | $3,394    | $2,189    |
+| Insurance / year     | $2,200      | $2,500        | $500      | $400      |
+| Condo fee / month    | $0          | $0            | $300      | $450      |
+| Gross yield          | 5.7%        | 7.0%          | 6.6%      | 8.5%      |
+| NOI / year           | $15,670     | $22,295       | $10,520   | $7,203    |
+| Cap rate             | 3.1%        | 4.1%          | 3.2%      | 3.4%      |
+| Cash flow / month    | **-$1,056** | **-$642**     | **-$640** | **-$378** |
+| Cash-on-cash         | -11.8%      | -6.8%         | -10.9%    | -9.6%     |
+
+* **Borrowing hurts here:** the debt constant is about 6.95%, well above every cap rate, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,950 a month in rent, or roughly 41% down.
+* **Stress test for the suited house:** at 5.45% interest, the loss grows to $766 a month.
+* The suited house price, rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total    |
+| ------------ | -------: |
+| 0% a year    | -$15,000 |
+| 2% a year    | +$39,000 |
+| 4% a year    | +$97,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses with garages rose from a median of $441,500 in 2012 to $514,000 in 2025, only about **1.2% a year**. Most of that gain came after 2021.
+* Condo units without a recorded garage **fell about 20%**, from $221,500 to $177,500.
+
+## 12) Average house prices
+
+| Type                        | Median sold | Sales | Days on market |
+| --------------------------- | ----------: | ----: | -------------: |
+| Houses                      | $510,000    | 83    | 30             |
+| Townhouses and other condos | $327,500    | 46    | 38             |
+| Condo apartments            | $211,250    | 63    | 27             |
+| All                         | $353,000    | 192   | n/a            |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-rutherford-edmonton.html)) (D)
+* **Trend:** the house median rose 0.9% between the two halves of that year, which is essentially flat.
+* Use the all-types median carefully, because the mix of houses and condos moves it.
+
+## 13) Real estate strategies for Rutherford
+
+| Strategy                | Rating              | Why                                                       |
+| ----------------------- | ------------------- | --------------------------------------------------------- |
+| House hacking           | Possible, best odds | Suite income offsets your own housing cost                |
+| Buy and hold            | Possible            | Good tenant appeal, but needs a large down payment        |
+| Legal suite or ADU      | Possible            | Best cap rate here, but conversion cost must be low       |
+| BRRRR                   | Poor                | Newer homes leave little value to force                   |
+| Flip                    | Poor                | Flat prices and few distressed homes                      |
+| Infill or redevelopment | Poor                | Houses are too new and costly to tear down                |
+| Short-term rental       | Poor                | Every unit needs a licence; no strong visitor draw found  |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. Suite permits and legal status, in writing from the City.
+2. Real rents for three comparable units, since the local figures rest on few listings.
+3. Police crime data for the exact blocks.
+4. For condos: the reserve fund study, special assessments, fees and rental rules.
+5. A mortgage quote for a rental property.
+6. The age of the roof, furnace, water heater and windows.
+7. Title, for restrictive covenants.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Silver Berry
 # Wild Rose
 # Summerside
