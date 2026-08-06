@@ -4337,6 +4337,205 @@ These are scenarios, not forecasts.
 
 
 # Wild Rose
+
+## Wild Rose, Edmonton — investor-focused outline
+
+*Researched January 1, 2027. Covers the southeast Edmonton neighbourhood in The Meadows, just north of Silver Berry.*
+
+**Investor grade: B+.** High incomes and a very low police report count, held back by a shrinking population and weak condo values.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow. House prices are high for the rents, and few local residents rent.
+* **Bottom line:** a safe, stable, owner-occupied area that suits capital preservation more than income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 8,535 (2021) | V |
+| Median household income | $114,000–$125,000 (2020) | V |
+| Median house sold | $482,125 (Dec 2025–Nov 2026) | D |
+| Median condo apt sold | $173,500 (Dec 2025–Nov 2026) | D |
+| Typical rent | ~$2,584–$2,632 a month, all types (automated estimates) | D |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.5% house, 4.5% house with a suite | M |
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Velma E. Baker (public, K–6), A. Blair McPherson (public, K–9), Thelma Chalifoux (public, 7–9) and Father Michael Troy (Catholic, 7–9) are within about 1.3 km. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-wild-rose-edmonton.html)) (D)
+* **Shopping:** there is no commercial space inside the neighbourhood, but a large retail area sits just north of 38 Avenue. ([EdmontonRealEstate.pro](https://www.edmontonrealestate.pro/southeast-edmonton/wild-rose.php)) (D)
+* **Transit:** the Meadows Transit Centre park and ride is just north. ([EdmontonRealEstate.pro](https://www.edmontonrealestate.pro/southeast-edmonton/wild-rose.php)) The nearest LRT stop is Mill Woods, about 3.5 km away. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-wild-rose-edmonton.html)) (D)
+* **Walkability:** low, with a Walk Score of 39. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Wild_Rose)) (D)
+
+## 2) When homes were commonly built
+
+* The median build year is **2003**, and most homes date from 1997 to 2007. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** original roofs, furnaces, water heaters and windows are likely due or already replaced. In homes built before about 1997, ask whether the plumbing is polybutylene, which some insurers dislike.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 77% |
+| Low-rise apartments | 12% |
+| Row houses | 5% |
+| Semi-detached | 4% |
+| Duplex flats | 2% |
+
+Share of occupied homes in census tracts 0104.44 and 0104.45, whose combined population matches the neighbourhood, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects about a third of Wild Rose.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 813 of roughly 2,690 property records here are zoned RS. The larger RSF group isn't directly targeted.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 1,202 | Houses, semis and row houses |
+| RS | 813 | Small-scale homes, mostly detached |
+| RM | 513 | Apartments and condos |
+| RSM | 141 | Small to medium attached homes |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V)
+* **RS today versus the draft:** the draft caps most former low-density lots at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V)
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Lot sizes:** the median house lot is about 517 m² in RS and 409 m² in RSF. (V) The RS lots have more room for a backyard home, but they are also the ones facing new limits.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 8,531 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 8,535 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). (V)
+* On the federal census alone, population **fell 4.6% from 2016 to 2021**, while the city grew 8.3%. (V) Children leaving home in an area with few new houses is a likely reason, but that is an inference.
+* The area is built out. Permits show 6 new residential projects (11 units) from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Wild Rose | $114,000–$125,000 | $126,500–$136,800 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **112** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/wild-rose/)) (D)
+* **Rate:** about 13 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is the lowest among Silver Berry, Wild Rose and Summerside, and roughly a fifth of the city rate.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 16% of households, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting schools and a quiet street, and south-side workers with a car. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Wild Rose | $2,584–$2,632 | D, automated estimates |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/3159-34-a-avenue-nw-edmonton-ab), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable Wild Rose breakdown by unit type was found. The automated estimates reflect large houses, so the model uses a slightly lower rent.
+
+## 10) A/B/C/D neighbourhood grade: B+
+
+* **Pulls it up:** high household income, a low police report count, good school access and mostly detached homes.
+* **Pulls it down:** a shrinking 2016–2021 population, a thin rental market, weak condo values and no shops inside the area.
+
+The grade is a judgement, not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for the townhouse and 3% for the condo. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+| | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $482,125 | $512,125 | $357,500 | $173,500 |
+| Monthly rent | $2,500 | $3,200 | $2,100 | $1,400 |
+| Property tax / year | $4,997 | $5,308 | $3,705 | $1,798 |
+| Insurance / year | $2,200 | $2,500 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Gross yield | 6.2% | 7.5% | 7.0% | 9.7% |
+| NOI / year | $16,923 | $23,066 | $13,212 | $6,581 |
+| Cap rate | 3.5% | 4.5% | 3.7% | 3.8% |
+| Cash flow / month | **-$822** | **-$449** | **-$554** | **-$255** |
+| Cash-on-cash | -9.7% | -5.0% | -8.7% | -7.7% |
+
+* **Borrowing hurts here:** the debt constant is about 6.95%, well above every cap rate, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,750 a month in rent, or roughly 35% down.
+* **Stress test for the suited house:** at 5.45% interest, the loss grows to $567 a month.
+* The $30,000 premium for a suited house, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$5,000 |
+| 2% a year | +$46,000 |
+| 4% a year | +$101,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses with garages rose from a median of $394,000 in 2012 to $485,000 in 2025, about **1.6% a year**. Most of that gain came after 2021.
+* Condo-titled units (apartments and townhouses) went from $190,500 to $159,500, a change of **-16%** over the same 13 years.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $482,125 | 60 | 31 |
+| Townhouses and other condos | $357,500 | 6 | 25 |
+| Condo apartments | $173,500 | 12 | 43 |
+| All | $461,000 | 78 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-wild-rose-edmonton.html)) (D)
+* **Trend:** the house median slipped from $487,500 to $479,950 between the two halves of that year (-1.5%), which is close to flat. Townhouse and condo figures rest on very few sales.
+* Use the all-types median carefully, because the mix of houses and condos moves it.
+
+## 13) Real estate strategies for Wild Rose
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor to possible | Good tenant appeal, but needs a large down payment |
+| Legal suite or ADU | Possible | Best cap rate here, but conversion cost must be low |
+| Buy and hold, condo | Poor | Fees absorb the yield, and values have lagged houses |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Flat or mixed prices and few distressed homes |
+| Infill or redevelopment | Poor | Homes are too new to tear down, and RS lots face tighter rules |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Summerside
 # South Terwillegar
 # Queen Mary Park
