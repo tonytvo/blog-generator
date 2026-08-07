@@ -4537,6 +4537,209 @@ These are scenarios, not forecasts.
 
 
 # Summerside
+
+## Summerside, Edmonton — investor-focused outline
+
+*Researched January 1, 2027. Covers the south Edmonton lake community, also called Lake Summerside.*
+
+**Investor grade: A-.** High incomes, newer homes, strong growth and a private lake, with yields to match a premium area.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite by a buyer who can put far more than 20% down.
+* **Biggest risk:** negative cash flow. Premium prices and a mandatory lake fee outweigh the rents.
+* **Bottom line:** the strongest growth and resale demand among Silver Berry, Wild Rose and Summerside, but an appreciation play, not an income play.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 16,760 (2021) | V |
+| Median household income | $127,000 (2020) | V |
+| Median house sold | $510,500 (Dec 2025–Nov 2026) | D |
+| Median condo apt sold | $245,000 (Dec 2025–Nov 2026) | D |
+| Typical rent | ~$1,600 a month for a 2-bed apartment | D |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.2% house, 4.1% house with a suite | M |
+
+## 1) Nearby amenities & attractions
+
+* **Lake:** a private lake and Beach Club park with tennis, volleyball and playgrounds, reserved for residents. ([My Time Realty](https://mytimerealty.com/blog.html/the-ultimate-neighbourhood-guide-to-summerside-edmonton-my-time-realty-8941214)) (D)
+* **Schools:** Father Michael Mireau (Catholic, K–9), Michael Strembitsky (public, 2–9) and Jan Reimer (public, K–9) are within about 1.3 km. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-summerside-edmonton.html)) (D)
+* **Employment access:** Anthony Henday Drive is at the northern edge, and Edmonton International Airport is about 16 minutes away. ([My Time Realty](https://mytimerealty.com/blog.html/the-ultimate-neighbourhood-guide-to-summerside-edmonton-my-time-realty-8941214)) (D)
+* **Transit:** the nearest LRT stop is Mill Woods, about 5 km away. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-summerside-edmonton.html)) (D)
+* **Walkability:** low, with a Walk Score of 31. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Summerside)) (D)
+* **Annual lake fee, 2026:** $475.67 standard, $665.96 lake access or $1,141.58 lakefront, tax included. ([EdmontonRealEstate.net](https://www.edmontonrealestate.net/blog/living-in-summerside.html)) (D) The [residents association](https://lakesummerside.ca/about-us/membership-information) sets it. Whether tenants get lake access is P.
+
+## 2) When homes were commonly built
+
+* The median build year is **2011**, and most homes date from 2004 to 2016. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** the oldest homes are now reaching replacement age for roofs, furnaces and water heaters. Newer ones should need less in the first five years.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 60% |
+| Low-rise apartments | 14% |
+| Row houses | 13% |
+| Semi-detached | 12% |
+| Duplex flats | <1% |
+
+Share of occupied homes in census tract 0104.58, whose population matches the neighbourhood, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback doesn't directly target Summerside.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) No RS properties appear in the City's Summerside records.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 4,097 | Houses, semis and row houses |
+| RM | 862 | Apartments and condos |
+| RSM | 283 | Small to medium attached homes |
+| EIB | 122 | Ellerslie industrial business |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V)
+* **Lot size:** the median RSF house lot is about 422 m². (V) Backyard homes will be tight on many lots.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** homes belong to the residents association through a charge on title, so the annual fee can't be avoided. Any extra design rules, restrictive covenants and condo rental rules are P.
+
+## 5) Population & growth
+
+* 16,055 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 16,760 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). (V)
+* On the federal census alone, population **grew 14.6% from 2016 to 2021**, against 8.3% citywide. (V)
+* Growth is now slowing as land runs out. Permits show 24 new residential projects (47 units) from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Summerside | $127,000 | $142,400 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **403** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/summerside/)) (D)
+* **Rate:** about 24 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is about a third of the city rate.
+* An older estimate agrees on direction: 4,478 crimes per 100,000 people against 6,372 citywide, using 2020 data. ([AreaVibes](https://www.areavibes.com/edmonton-ab/summerside/crime/)) (D)
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 21% of households, against 36% citywide (2021). (V)
+* **Likely tenants:** families drawn by the lake and schools, and airport, Nisku or south-side workers. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| 1-bed apartment, Summerside | $1,340 | D |
+| 2-bed apartment, Summerside | $1,600–$1,900 | D, sources conflict |
+| House, Summerside | $1,937 | D, small sample |
+| 3-bed townhouse, southeast Edmonton | $1,800–$2,200 | D, landlord's guide |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [Zumper apartments](https://www.zumper.com/apartments-for-rent/edmonton-ab/summerside), [Zumper houses](https://www.zumper.com/houses-for-rent/edmonton-ab/summerside), [PadMapper](https://www.padmapper.com/apartments/edmonton-ab/summerside/pet-friendly), [Rent Cherry Hills](https://rentcherryhills.ca/blog/townhouses-for-rent-southeast-edmonton), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+The model's $2,500 house rent is above Zumper's $1,937 house average, which mixes sizes. If the lower figure is right, losses are larger than shown.
+
+## 10) A/B/C/D neighbourhood grade: A-
+
+* **Pulls it up:** high household income, the private lake, newer homes, population growth and low crime for its size.
+* **Pulls it down:** low yields, a mandatory lake fee, low walkability and rising metro vacancy.
+
+The grade is a judgement, not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for the townhouse and 3% for the condo. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+| | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $510,500 | $540,500 | $299,500 | $245,000 |
+| Monthly rent | $2,500 | $3,200 | $1,900 | $1,600 |
+| Property tax / year | $5,291 | $5,602 | $3,104 | $2,539 |
+| Insurance / year | $2,200 | $2,500 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Lake association fee / year | $476 | $476 | $476 | $476 |
+| Gross yield | 5.9% | 7.1% | 7.6% | 7.8% |
+| NOI / year | $16,153 | $22,296 | $11,335 | $7,390 |
+| Cap rate | 3.2% | 4.1% | 3.8% | 3.0% |
+| Cash flow / month | **-$1,018** | **-$645** | **-$442** | **-$519** |
+| Cash-on-cash | -11.4% | -6.8% | -8.2% | -11.5% |
+
+* **Borrowing hurts here:** the debt constant is about 6.95%, well above every cap rate, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $4,000 a month in rent, or roughly 41% down.
+* **Stress test for the suited house:** at 5.45% interest, the loss grows to $769 a month.
+* The $30,000 premium for a suited house, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$15,000 |
+| 2% a year | +$39,000 |
+| 4% a year | +$97,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses with garages rose from a median of $468,000 in 2012 to $553,000 in 2025, about **1.3% a year**. Most of that gain came after 2021.
+* Condo-titled units (apartments and townhouses) went from $266,000 to $275,500, a change of **+4%** over the same 13 years.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $510,500 | 170 | 28 |
+| Townhouses and other condos | $299,500 | 48 | 36 |
+| Condo apartments | $245,000 | 13 | 41 |
+| All | $460,000 | 231 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-summerside-edmonton.html)) (D)
+* **Trend:** the house median rose from $495,000 to $520,000 between the two halves of that year (+5.1%). The mix of homes sold may explain part of it.
+* Use the all-types median carefully, because the mix of houses and condos moves it.
+
+## 13) Real estate strategies for Summerside
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor to possible | Good tenant appeal, but needs a large down payment |
+| Legal suite or ADU | Possible | Best cap rate here, but conversion cost must be low |
+| Buy and hold, condo | Poor | Fees absorb the yield, and values have lagged houses |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Flat or mixed prices and few distressed homes |
+| Infill or redevelopment | Poor | Homes are too new and costly to tear down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lake fee tier, any arrears, and whether tenants get lake access.
+2. Suite permits and legal status, in writing from the City.
+3. Real rents for three comparable units, since local rent data is thin.
+4. Police incidents on the specific block.
+5. For condos: the reserve fund study, special assessments, fees and rental rules.
+6. A mortgage quote for a rental property.
+7. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # South Terwillegar
 # Queen Mary Park
 # Kiniski Gardens
