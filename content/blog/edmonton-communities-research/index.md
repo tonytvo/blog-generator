@@ -4026,9 +4026,10 @@ Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.
 
 ## 7) Crime rate
 
-* **The police-reported neighbourhood rate and trend are P.** Check the Edmonton Police Service's Community Safety Data Portal.
-* AreaVibes estimates 5,836 crimes per 100,000 people, about 8% below the city. That is a 2020 estimate, not a police count. ([AreaVibes](https://www.areavibes.com/edmonton-ab/rutherford/crime/)) (D)
-* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D)
+* Police reports total **138** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/rutherford/)) (D)
+* **Rate:** about 12 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* An older AreaVibes estimate puts Rutherford only about 8% below the city (5,836 crimes per 100,000 people). It is modelled from 2020 data, so the police counts are more reliable. ([AreaVibes](https://www.areavibes.com/edmonton-ab/rutherford/crime/)) (D)
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
 
 ## 8) Rental supply/demand
 
@@ -4054,8 +4055,8 @@ The CMHC metro average is the most reliable. The Rutherford figures are asking r
 
 ## 10) A/B/C/D neighbourhood grade: B+
 
-* **Pulls it up:** homes mostly under 25 years old, solid incomes, schools and steady resale demand.
-* **Pulls it down:** rising vacancy, weak condo values and no confirmed police crime rate.
+* **Pulls it up:** homes mostly under 25 years old, solid incomes, schools, a low police report count and steady resale demand.
+* **Pulls it down:** rising metro vacancy, weak condo values and low yields.
 
 The grade is a judgement, not an official rating.
 
