@@ -10965,6 +10965,216 @@ These are scenarios, not forecasts.
 
 # Belmead
 # Pollard Meadows
+
+## Pollard Meadows, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: B-.** A low rate of police reports, held back by household income below the city median and car dependence.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** zoning. Council votes in January 2027 on a provincially ordered rollback of infill rules, and most lots here are affected.
+* **Bottom line:** at current prices, even a house with a suite loses about $414 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 4,360 (2021) | V |
+| Median household income | $78,000 (2020, census tracts) | V |
+| Median house | $421,000 (sold, last 12 months) | D |
+| Median townhouse | $229,450 (sold, last 12 months) | D |
+| Median condo unit | $107,175 (sold, last 12 months) | D |
+| Typical house rent | ~$2,200 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.4% house, 4.5% house with a suite | M |
+
+Census figures use tract 0090.12, whose population matches the neighbourhood.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Pollard Meadows (Public, K–6), T. D. Baker (Public, 7–9), Holy Family (Catholic, K–9), Daly Grove (Public, K–6) and Meyokumin (Public, K–6) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-pollard-meadows-edmonton.html)) (D)
+* **LRT:** the nearest stop is Mill Woods, about 1.5 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-pollard-meadows-edmonton.html)) (D)
+* **Walkability:** Walk Score of 38, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Pollard_Meadows)) (D)
+* **Groceries:** All India Grocerers (0.8 km), Sobeys (0.8 km) and No Frills (1.5 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Mill Woods Town Centre (1.3 km) and South Edmonton Common (4.7 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Mill Woods Recreation Centre (2.2 km) and Meadows Community Recreation Centre (3.1 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 12 km away, and Grey Nuns Community Hospital is about 1.8 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1981**, and most homes date from 1979 to 1992. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** wiring, plumbing, windows, attic insulation and possible asbestos in older finishes. Roofs and furnaces have usually been replaced at least once.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 42% |
+| Low-rise apartments | 25% |
+| Row houses | 23% |
+| Semi-detached | 6% |
+| Duplex flats | 3% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects most of Pollard Meadows.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 763 of 1,383 property records here (55%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RS | 763 | Small-scale homes |
+| RM | 368 | Apartments and condos |
+| RSM | 207 | Small to medium attached homes |
+| DC2 | 39 | Site-specific direct control |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 548 m² (V), which allows roughly 7 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 4,553 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 4,360 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract fell **5.6% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 16 homes across 7 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Pollard Meadows | $78,000 | $87,000 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **118** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/pollard-meadows/)) (D)
+* **Rate:** about 27 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is well below the city rate.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 43% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** a mix of families and smaller households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Pollard Meadows | $2,071 | D, automated estimate |
+| House, sampled homes | $2,070–$2,150 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,220 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/4404-18-avenue-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: B-
+
+* **Pulls it up:** a low rate of police reports.
+* **Pulls it down:** household income below the city median, car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 8% of rent for houses, 4% for townhouses, 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $421,000 | $471,000 | $229,450 | $107,175 |
+| Monthly rent | $2,200 | $3,000 | $1,750 | $1,300 |
+| Property tax / year | $4,363 | $4,881 | $2,378 | $1,111 |
+| Insurance / year | $2,200 | $2,500 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Gross yield | 6.3% | 7.6% | 9.2% | 14.6% |
+| NOI / year | $14,398 | $21,203 | $11,036 | $6,256 |
+| Cap rate | 3.4% | 4.5% | 4.8% | 5.8% |
+| Cash flow / month | **-$749** | **-$414** | **-$143** | **$25** |
+| Cash-on-cash | -10.1% | -5.0% | -3.4% | 1.1% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,500 a month in rent, or roughly 35% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$522 a month.
+* The $50,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$5,000 |
+| 2% a year | +$42,000 |
+| 4% a year | +$93,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $309,000 in 2012 to $383,500 in 2025, about **+1.7% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $185,500 in 2012 to $191,000 in 2025, about **+0.2% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $421,000 | 22 | 19 |
+| Townhouses and other condos | $229,450 | 20 | 38 |
+| Condo apartments | $107,175 | 8 | 90 |
+| All | $298,000 | 50 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-pollard-meadows-edmonton.html)) (D)
+* **2026 assessments:** the median is $417,250 for houses (758) and $217,500 for condo units (532). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $425,000 to $418,000 between the two halves of that year (-1.6%). The mix of homes sold may explain part of it.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Pollard Meadows
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor to possible | About -$749 a month with 20% down |
+| Legal suite or ADU | Possible | 4.5% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Possible | About -$143 a month with 20% down |
+| Buy and hold, condo | Possible | Fees absorb much of the yield; special assessment risk |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor for now | Lots are large enough, but wait for the January 2027 vote |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Blue Quill
 # Duggan
 # Ozerna
