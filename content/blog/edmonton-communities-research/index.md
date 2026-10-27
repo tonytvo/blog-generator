@@ -19664,6 +19664,211 @@ These are scenarios, not forecasts.
 
 
 # Ramsay Heights
+
+## Ramsay Heights, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: B+.** Household income well above the city median and high house prices, held back by car dependence and rising metro vacancy.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** zoning. Council votes in January 2027 on a provincially ordered rollback of infill rules, and most lots here are affected.
+* **Bottom line:** at current prices, even a house with a suite loses about $1,124 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 3,280 (2021) | V |
+| Median household income | $85,000–$172,000 (2020, census tracts) | V |
+| Median house | $680,000 (sold, last 12 months) | D |
+| Median townhouse | $310,000 (sold, last 12 months) | D |
+| Median condo unit | $162,500 (sold, last 12 months) | D |
+| Typical house rent | ~$3,300 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.2% house, 3.7% house with a suite | M |
+
+Census figures use tracts 0005.02, 0005.08, 0005.07, which hold about 10,581 people against 3,280 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Riverbend (Public, 7–9), St. Monica (Catholic, Pre-K), St. Mary (Catholic, K–6), Earl Buxton (Public, K–6) and Brander Gardens (Public, K–6) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-ramsay-heights-edmonton.html)) (D)
+* **LRT:** the nearest stop is South Campus Ft Edmonton Station, about 4 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-ramsay-heights-edmonton.html)) (D)
+* **Walkability:** Walk Score of 25, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Ramsay_Heights)) (D)
+* **Groceries:** M&M Meat Shops (1.8 km) and Safeway (1.9 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Meadowlark Health and Shopping Centre (4.3 km) and Southgate Centre (4.3 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Terwillegar Community Recreation Centre (2.8 km) and Confederation Leisure Centre (3.9 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 9 km away, and Misericordia Community Hospital is about 4.7 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1982**, and most homes date from 1977 to 1986. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** wiring, plumbing, windows, attic insulation and possible asbestos in older finishes. Roofs and furnaces have usually been replaced at least once.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 63% |
+| Low-rise apartments | 20% |
+| Row houses | 14% |
+| Semi-detached | 3% |
+
+Share of occupied homes in the census tracts, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects most of Ramsay Heights.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 765 of 1,227 property records here (62%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RS | 765 | Small-scale homes |
+| RSM | 286 | Small to medium attached homes |
+| RM | 166 | Apartments and condos |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 719 m² (V), which allows roughly 8 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 3,362 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 3,280 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tracts fell **5.9% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 3 homes across 3 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Ramsay Heights (census tracts) | $85,000–$172,000 | $123,300–$270,000 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* The police-reported count is P. Check the Edmonton Police Service's Community Safety Data Portal.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 22% of households in the census tracts, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting a house and schools. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Ramsay Heights | $3,199 | D, automated estimate |
+| House, sampled homes | $3,000–$3,200 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,250–$1,580 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/14718-46-avenue-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: B+
+
+* **Pulls it up:** household income well above the city median and high house prices.
+* **Pulls it down:** car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 8% of rent for houses, 4% for townhouses, 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $680,000 | $730,000 | $310,000 | $162,500 |
+| Monthly rent | $3,300 | $3,950 | $1,950 | $1,400 |
+| Property tax / year | $7,047 | $7,566 | $3,213 | $1,684 |
+| Insurance / year | $2,700 | $3,000 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Gross yield | 5.8% | 6.5% | 7.5% | 10.3% |
+| NOI / year | $21,695 | $27,070 | $12,203 | $6,695 |
+| Cap rate | 3.2% | 3.7% | 3.9% | 4.1% |
+| Cash flow / month | **-$1,341** | **-$1,124** | **-$418** | **-$194** |
+| Cash-on-cash | -11.4% | -8.9% | -7.5% | -6.2% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $5,350 a month in rent, or roughly 47% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$1,292 a month.
+* The $50,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$34,000 |
+| 2% a year | +$39,000 |
+| 4% a year | +$118,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $478,750 in 2012 to $579,500 in 2025, about **+1.5% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $170,500 in 2012 to $148,000 in 2025, about **-1.1% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $680,000 | 17 | 13 |
+| Townhouses and other condos | $310,000 | 14 | 32 |
+| Condo apartments | $162,500 | 6 | 44 |
+| All | $455,000 | 37 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-ramsay-heights-edmonton.html)) (D)
+* **2026 assessments:** the median is $619,500 for houses (734) and $162,000 for condo units (229). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Ramsay Heights
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$1,341 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 3.7% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Poor | About -$418 a month with 20% down |
+| Buy and hold, condo | Poor | Fees absorb much of the yield; special assessment risk |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor for now | Lots are large enough, but wait for the January 2027 vote |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Rundle Heights
 # Parkview
 # Holyrood
