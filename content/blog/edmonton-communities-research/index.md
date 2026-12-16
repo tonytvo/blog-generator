@@ -29708,6 +29708,208 @@ These are scenarios, not forecasts.
 
 
 # Lauderdale
+
+## Lauderdale, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: C+.** Entry prices below the newest suburbs, held back by household income below the city median and ageing homes.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** zoning. Council votes in January 2027 on a provincially ordered rollback of infill rules, and most lots here are affected.
+* **Bottom line:** at current prices, even a house with a suite loses about $497 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 2,955 (2021) | V |
+| Median household income | $74,500 (2020, census tracts) | V |
+| Median house | $353,000 (sold, last 12 months) | D |
+| Typical house rent | ~$1,850 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.2% house, 4.2% house with a suite | M |
+
+Census figures use tract 0067.02, whose population matches the neighbourhood.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Lauderdale (Public, K–6), Rosecrest (Public, K–12), Rosslyn (Public, 7–9), Scott Robertson (Public, K–6) and Queen Elizabeth (Public, 10–12) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-lauderdale-edmonton.html)) (D)
+* **LRT:** the nearest stop is Kingsway RAH Station, about 3.4 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-lauderdale-edmonton.html)) (D)
+* **Walkability:** Walk Score of 48, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Lauderdale)) (D)
+* **Groceries:** Safeway (1.2 km), Glengarry Food Store (1.3 km) and Walmart Supercentre (1.3 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Northgate Centre (1.3 km) and Kingsway Mall (3.0 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Grand Trunk Fitness and Leisure Centre (0.8 km) and O'Leary Fitness and Leisure Centre (1.6 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 5 km away, and Royal Alexandra Hospital is about 3.5 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1960**, and most homes date from 1955 to 1979. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** sewer line, foundation, wiring, plumbing, asbestos and insulation.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 48% |
+| Low-rise apartments | 21% |
+| Row houses | 12% |
+| Duplex flats | 10% |
+| Semi-detached | 10% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects most of Lauderdale.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 737 of 936 property records here (79%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RS | 737 | Small-scale homes |
+| RSM | 93 | Small to medium attached homes |
+| RM | 42 | Apartments and condos |
+| MU | 32 | Mixed use |
+| CG | 14 | General commercial |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 644 m² (V), which allows roughly 8 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 2,821 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 2,955 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract fell **0.9% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 117 homes across 19 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Lauderdale | $74,500 | $83,600 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **194** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/lauderdale/)) (D)
+* **Rate:** about 66 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is close to the city rate.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 49% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** a mix of families and smaller households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Lauderdale | $1,937 | D, automated estimate |
+| House, sampled homes | $1,770–$2,190 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,200 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/10412-128-avenue-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: C+
+
+* **Pulls it up:** entry prices below the newest suburbs.
+* **Pulls it down:** household income below the city median, ageing homes, car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 10% of rent for houses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite |
+| --- | ---: | ---: |
+| Price | $353,000 | $433,000 |
+| Monthly rent | $1,850 | $2,700 |
+| Property tax / year | $3,658 | $4,487 |
+| Insurance / year | $2,200 | $2,500 |
+| Condo fee / month | $0 | $0 |
+| Gross yield | 6.3% | 7.5% |
+| NOI / year | $11,324 | $18,090 |
+| Cap rate | 3.2% | 4.2% |
+| Cash flow / month | **-$691** | **-$497** |
+| Cash-on-cash | -11.0% | -6.5% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,350 a month in rent, or roughly 40% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$597 a month.
+* The $80,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+* Houses this old can need large repairs that the maintenance allowance doesn't cover.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$12,000 |
+| 2% a year | +$31,000 |
+| 4% a year | +$78,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $268,500 in 2012 to $303,500 in 2025, about **+0.9% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $175,000 in 2012 to $143,000 in 2025, about **-1.5% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $353,000 | 25 | 19 |
+| All | $345,000 | 27 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-lauderdale-edmonton.html)) (D)
+* **2026 assessments:** the median is $347,500 for houses (707) and $158,250 for condo units (18). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $328,000 to $355,250 between the two halves of that year (+8.3%). The mix of homes sold may explain part of it.
+
+## 13) Real estate strategies for Lauderdale
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor to possible | About -$691 a month with 20% down |
+| Legal suite or ADU | Possible | 4.2% cap rate, if the suite costs little to add |
+| BRRRR | Poor | Older homes leave room to add value, but the refinance must still cash flow |
+| Flip | Possible | Dated homes offer margin, but old-house cost risk is real |
+| Infill or redevelopment | Poor for now | Lots are large enough, but wait for the January 2027 vote |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. A mortgage quote for a rental property.
+7. Sewer scope, foundation, wiring and asbestos.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Kildare
 # Allendale
 # Capilano
