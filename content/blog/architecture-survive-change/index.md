@@ -13,8 +13,6 @@ tags: ["book", "software-architecture", "fitness-functions"]
 - ***Fundamentals of Software Architecture: A Modern Engineering Approach***, second edition — Mark Richards and Neal Ford (2025). Called *Fundamentals* below.
 - ***Building Evolutionary Architectures***, second edition — Neal Ford, Rebecca Parsons, Patrick Kua and Pramod Sadalage (2023). Called *Evolutionary* below.
 
-**Language:** English · source: PDF text and figures of both books
-
 **How to read it:**
 - Ideas covered by both books are explained once and marked *Both books*. Everything else names its source, either under the chapter title or under the section heading. "The book" always means that source.
 - *Note:* marks a reaction to the authors. Applied examples are marked as not from the books.
