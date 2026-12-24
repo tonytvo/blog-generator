@@ -7037,4 +7037,4 @@ Teams, leadership and the organisation around them, which decide whether any of 
 - **Thomas McCabe Sr.** — cyclomatic complexity
 - **Zhamak Dehghani** — data mesh
 
-*Sources: Fundamentals of Software Architecture (2nd edition, PDF) and Building Evolutionary Architectures, 2nd Edition (PDF) — notes written from the full text of both.*
+*Sources: Fundamentals of Software Architecture (2nd edition) and Building Evolutionary Architectures, 2nd Edition — notes written from the full text of both.*
