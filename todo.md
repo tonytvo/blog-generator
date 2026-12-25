@@ -24,7 +24,6 @@
 - write summary for Four Pillars of investing: lessons for building a winning portfolio
 - write summary for Hacking : The Art of Exploitation + The Hacker Playbook 3: Practical Guide To Penetration Testing
 - write summary for patterns of enterprise application architecture
-- write summary for fundamentals of software architecture + building evolutionary architectures
 - write summary for Adventure Capitalist: The Ultimate Road Trip + Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel
 - write summary for Fortune's Formula: The Untold Story of the Scientific Betting System That Beat the Casinos and Wall Street + A Man for All Markets: From Las Vegas to Wall Street, How I Beat the Dealer and the Market
 - write tests for this site
