@@ -52749,6 +52749,200 @@ Recent sale prices for this neighbourhood are P.
 # River Valley Capitol Hill
 # River Valley Cameron
 # Rapperswill
+
+## Rapperswil, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data. City records list this area as Rapperswil.*
+
+**Investor grade: B+.** Household income well above the city median and newer homes, held back by rising metro vacancy.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow with a standard 20% down payment.
+* **Bottom line:** at current prices, even a house with a suite loses about $501 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | Not in the 2021 neighbourhood data | P |
+| Median household income | $124,000 (2020, census tracts) | V |
+| Median house | $513,500 (median 2026 assessment) | V |
+| Typical house rent | ~$2,600 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.4% house, 4.5% house with a suite | M |
+
+Census figures use tract 0121.12, which holds about 6,885 people, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** P. Check the designated schools for the address with the school boards.
+* **LRT:** the nearest station is Blatchford Gate, about 6.5 km away in a straight line. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Walkability:** P.
+* **Groceries:** Sobeys (0.5 km), Walmart Supercentre (0.7 km) and Bulk Barn (1.0 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Northgate Centre (5.0 km) and Londonderry Mall (6.8 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Castle Downs YMCA (2.3 km) and Grand Trunk Fitness and Leisure Centre (5.1 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 10 km away, and Royal Alexandra Hospital is about 8.9 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **2014**, and most homes date from 2012 to 2018. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** builder deficiencies, grading and any remaining new home warranty.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 78% |
+| Semi-detached | 17% |
+| Row houses | 5% |
+| Duplex flats | <1% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects part of Rapperswil.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 345 of 1,141 property records here (30%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 648 | Houses, semis and row houses |
+| RS | 345 | Small-scale homes |
+| DC1 | 74 | Site-specific direct control |
+| RSM | 53 | Small to medium attached homes |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 265 m² (V), which allows roughly 3 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V) The median RSF house lot is about 379 m². (V)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* No neighbourhood count was found in the 2021 federal data (P). City records show about 1,120 homes at the end of 2026. ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* Population in the census tract grew **23.4% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* No building permits adding homes were found from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Rapperswil (census tracts) | $124,000 | $136,000 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* The police-reported count is P. Check the Edmonton Police Service's Community Safety Data Portal.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 7% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting a house and schools. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Rapperswil | $2,552 | D, automated estimate |
+| House, sampled homes | $2,460–$2,540 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,920 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/12424-171-avenue-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: B+
+
+* **Pulls it up:** household income well above the city median and newer homes.
+* **Pulls it down:** rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite |
+| --- | ---: | ---: |
+| Price | $513,500 | $543,500 |
+| Monthly rent | $2,600 | $3,350 |
+| Property tax / year | $5,322 | $5,633 |
+| Insurance / year | $2,200 | $2,500 |
+| Condo fee / month | $0 | $0 |
+| Gross yield | 6.1% | 7.4% |
+| NOI / year | $17,563 | $24,188 |
+| Cap rate | 3.4% | 4.5% |
+| Cash flow / month | **-$914** | **-$501** |
+| Cash-on-cash | -10.2% | -5.3% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,950 a month in rent, or roughly 36% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$626 a month.
+* The $30,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$7,000 |
+| 2% a year | +$48,000 |
+| 4% a year | +$107,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $392,000 in 2021 to $478,500 in 2025, about **+5.1% a year**.
+
+## 12) Average house prices
+
+Recent sale prices for this neighbourhood are P.
+
+* **2026 assessments:** the median is $513,500 for houses (1,066). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+
+## 13) Real estate strategies for Rapperswil
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$914 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 4.5% cap rate, if the suite costs little to add |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor | Homes are too new or lots too small to justify tearing down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. A mortgage quote for a rental property.
+7. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Rampart Industrial
 # Pylypow Industrial
 # Poundmaker Industrial
