@@ -53771,6 +53771,205 @@ These are scenarios, not forecasts.
 
 
 # Hawks Ridge
+
+## Hawks Ridge, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: A-.** Household income well above the city median, high house prices and newer homes, held back by rising metro vacancy.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** softening sale prices on top of negative cash flow. The house median fell 9.0% between the two halves of the past year.
+* **Bottom line:** at current prices, even a house with a suite loses about $785 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 930 (2021) | V |
+| Median household income | $142,000 (2020, census tracts) | V |
+| Median house | $619,250 (sold, last 12 months) | D |
+| Median townhouse | $348,941 (sold, last 12 months) | D |
+| Typical house rent | ~$3,050 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.3% house, 4.1% house with a suite | M |
+
+Census figures use tract 0079.11, which holds about 5,220 people against 930 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** P. Check the designated schools for the address with the school boards.
+* **LRT:** the nearest stop is Kingsway RAH Station, about 13.7 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-hawks-ridge-edmonton.html)) (D)
+* **Walkability:** P.
+* **Groceries:** no mapped supermarket within 3 km. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** mistahaya wîkihk Community Recreation Centre (6.8 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 14 km away, and Misericordia Community Hospital is about 9.0 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **2018**, and most homes date from 2013 to 2024. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** builder deficiencies, grading and any remaining new home warranty.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 64% |
+| Semi-detached | 21% |
+| Row houses | 9% |
+| Low-rise apartments | 4% |
+| Duplex flats | 1% |
+| High-rise apartments | <1% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback doesn't directly target Hawks Ridge.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) No RS properties appear in the City's records for this area.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 565 | Houses, semis and row houses |
+| RSM | 120 | Small to medium attached homes |
+| A | 21 | River valley |
+| PU | 13 | Public utility |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V) The median RSF house lot is about 390 m². (V)
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 742 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 930 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract grew **115.9% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 455 homes across 188 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Hawks Ridge (census tracts) | $142,000 | $156,400 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* The police-reported count is P. Check the Edmonton Police Service's Community Safety Data Portal.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 5% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting a house and schools. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Hawks Ridge | $2,897 | D, automated estimate |
+| House, sampled homes | $2,890–$2,900 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,840 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/2044-redtail-common-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: A-
+
+* **Pulls it up:** household income well above the city median, high house prices and newer homes.
+* **Pulls it down:** rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for townhouses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse |
+| --- | ---: | ---: | ---: |
+| Price | $619,250 | $649,250 | $348,941 |
+| Monthly rent | $3,050 | $3,750 | $2,000 |
+| Property tax / year | $6,418 | $6,729 | $3,616 |
+| Insurance / year | $2,500 | $2,800 | $500 |
+| Condo fee / month | $0 | $0 | $300 |
+| Gross yield | 5.9% | 6.9% | 6.9% |
+| NOI / year | $20,509 | $26,651 | $12,300 |
+| Cap rate | 3.3% | 4.1% | 3.5% |
+| Cash flow / month | **-$1,158** | **-$785** | **-$591** |
+| Cash-on-cash | -10.8% | -7.0% | -9.5% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $4,750 a month in rent, or roughly 41% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$934 a month.
+* The $30,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$18,000 |
+| 2% a year | +$47,000 |
+| 4% a year | +$117,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $456,500 in 2021 to $553,500 in 2025, about **+4.9% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $619,250 | 40 | 33 |
+| Townhouses and other condos | $348,941 | 5 | 76 |
+| All | $540,000 | 5 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-hawks-ridge-edmonton.html)) (D)
+* **2026 assessments:** the median is $607,000 for houses (504) and $527,000 for condo units (110). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $645,000 to $587,000 between the two halves of that year (-9.0%). The mix of homes sold may explain part of it.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Hawks Ridge
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$1,158 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 4.1% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Poor | About -$591 a month with 20% down |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor | Homes are too new or lots too small to justify tearing down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone, using the City's maps.
+2. Suite permits and legal status, in writing from the City.
+3. Real rents for three comparable units, since local rent data is thin.
+4. Police incidents on the specific block.
+5. For condos: the reserve fund study, special assessments, fees and rental rules.
+6. A mortgage quote for a rental property.
+7. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Hawin Park Estate Industrial
 # Hagmann Estate Industrial
 # Gorman
