@@ -43587,6 +43587,207 @@ These are scenarios, not forecasts.
 
 
 # Blackburne
+
+## Blackburne, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: B.** Household income well above the city median, held back by car dependence and rising metro vacancy.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow with a standard 20% down payment.
+* **Bottom line:** at current prices, even a house with a suite loses about $435 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 1,430 (2021) | V |
+| Median household income | $115,000 (2020, census tracts) | V |
+| Median house | $494,250 (sold, last 12 months) | D |
+| Median townhouse | $342,230 (sold, last 12 months) | D |
+| Typical house rent | ~$2,500 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.4% house, 4.6% house with a suite | M |
+
+Census figures use tract 0104.60, which holds about 2,285 people against 1,430 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** P. Check the designated schools for the address with the school boards.
+* **LRT:** the nearest stop is Century Park Station, about 3.4 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-blackburne-edmonton.html)) (D)
+* **Walkability:** Walk Score of 15, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Blackburne)) (D)
+* **Groceries:** Sobeys (1.2 km), Save-On-Foods (1.3 km) and Nofrills (1.3 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** South Edmonton Common (2.2 km) and Mill Woods Town Centre (5.5 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** William Lutsky YMCA (2.4 km) and Mill Woods Recreation Centre (4.7 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 13 km away, and Grey Nuns Community Hospital is about 5.9 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1997**, and most homes date from 1993 to 2001. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** roofs, furnaces, water heaters and windows that are due or recently replaced. In homes built before about 1997, ask about polybutylene plumbing.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 61% |
+| Semi-detached | 12% |
+| High-rise apartments | 12% |
+| Low-rise apartments | 9% |
+| Row houses | 6% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback doesn't directly target Blackburne.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) No RS properties appear in the City's records for this area.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 396 | Houses, semis and row houses |
+| DC2 | 236 | Site-specific direct control |
+| RM | 25 | Apartments and condos |
+| A | 7 | River valley |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V) The median RSF house lot is about 557 m². (V)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 1,424 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 1,430 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract grew **6.9% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* No building permits adding homes were found from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Blackburne (census tracts) | $115,000 | $138,000 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* The police-reported count is P. Check the Edmonton Police Service's Community Safety Data Portal.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 11% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting a house and schools. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Blackburne | $2,711 | D, automated estimate |
+| House, sampled homes | $2,500–$2,690 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,350 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/809-blacklock-way-sw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: B
+
+* **Pulls it up:** household income well above the city median.
+* **Pulls it down:** car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for townhouses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse |
+| --- | ---: | ---: | ---: |
+| Price | $494,250 | $524,250 | $342,230 |
+| Monthly rent | $2,500 | $3,300 | $2,000 |
+| Property tax / year | $5,122 | $5,433 | $3,547 |
+| Insurance / year | $2,200 | $2,500 | $500 |
+| Condo fee / month | $0 | $0 | $300 |
+| Gross yield | 6.1% | 7.6% | 7.0% |
+| NOI / year | $16,798 | $23,905 | $12,369 |
+| Cap rate | 3.4% | 4.6% | 3.6% |
+| Cash flow / month | **-$889** | **-$435** | **-$554** |
+| Cash-on-cash | -10.3% | -4.8% | -9.0% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,850 a month in rent, or roughly 34% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$556 a month.
+* The $30,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$4,000 |
+| 2% a year | +$49,000 |
+| 4% a year | +$105,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $429,750 in 2012 to $490,500 in 2025, about **+1.0% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $322,250 in 2012 to $365,000 in 2025, about **+1.0% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $494,250 | 12 | 53 |
+| Townhouses and other condos | $342,230 | 8 | 44 |
+| All | $450,000 | 23 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-blackburne-edmonton.html)) (D)
+* **2026 assessments:** the median is $533,500 for houses (389) and $401,500 for condo units (198). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Blackburne
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$889 a month with 20% down |
+| Legal suite or ADU | Possible | 4.6% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Poor | About -$554 a month with 20% down |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor | Homes are too new or lots too small to justify tearing down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone, using the City's maps.
+2. Suite permits and legal status, in writing from the City.
+3. Real rents for three comparable units, since local rent data is thin.
+4. Police incidents on the specific block.
+5. For condos: the reserve fund study, special assessments, fees and rental rules.
+6. A mortgage quote for a rental property.
+7. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Wedgewood Heights
 # Bergman
 # Evergreen
