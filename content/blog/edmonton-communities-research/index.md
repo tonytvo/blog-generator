@@ -45389,6 +45389,207 @@ These are scenarios, not forecasts.
 
 
 # Windsor Park
+
+## Windsor Park, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: B.** A very low rate of police reports, high house prices and an LRT stop within about 1 km, held back by household income below the city median and ageing homes.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** zoning. Council votes in January 2027 on a provincially ordered rollback of infill rules, and most lots here are affected.
+* **Bottom line:** at current prices, even a house with a suite loses about $3,199 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 1,340 (2021) | V |
+| Median household income | $52,000 (2020, census tracts) | V |
+| Median house | $1,126,900 (sold, last 12 months) | D |
+| Typical house rent | ~$4,450 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 2.2% house, 2.4% house with a suite | M |
+
+Census figures use tract 0023.00, which holds about 4,847 people against 1,340 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Windsor Park (Public, K–6) is within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-windsor-park-edmonton.html)) (D)
+* **LRT:** the nearest stop is Health Sciences Jubilee Station, about 0.8 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-windsor-park-edmonton.html)) (D)
+* **Walkability:** Walk Score of 27, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Windsor_Park)) (D)
+* **Groceries:** H Mart (1.0 km), Safeway (1.5 km) and L'Oca (2.2 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Edmonton City Centre (3.4 km) and Meadowlark Health and Shopping Centre (4.0 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Kinsmen Sports Centre (1.8 km) and Don Wheaton Family YMCA (3.2 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 4 km away, and University of Alberta Hospital is about 0.8 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1963**, and most homes date from 1949 to 2019. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** sewer line, foundation, wiring, plumbing, asbestos and insulation.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| High-rise apartments | 61% |
+| Detached houses | 21% |
+| Low-rise apartments | 12% |
+| Duplex flats | 5% |
+| Row houses | <1% |
+| Semi-detached | <1% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects most of Windsor Park.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 516 of 615 property records here (84%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RS | 516 | Small-scale homes |
+| DC2 | 88 | Site-specific direct control |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 821 m² (V), which allows roughly 8 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 1,483 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 1,340 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract fell **19.8% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 630 homes across 80 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Windsor Park (census tracts) | $52,000 | $98,300 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **52** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/windsor-park/)) (D)
+* **Rate:** about 18 reports per 1,000 residents, against about 69 citywide. This area has grown quickly, so the rate uses an estimate of 2,900 residents today (2021 population plus 2.5 people per home permitted since). The city figure uses the 2021 population. (M)
+* That is less than a third of the city rate.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 75% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** singles, couples and small households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Windsor Park | $5,266 | D, automated estimate |
+| House, sampled homes | $4,770–$4,840 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,280 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/11711-84-avenue-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: B
+
+* **Pulls it up:** a very low rate of police reports, high house prices and an LRT stop within about 1 km.
+* **Pulls it down:** household income below the city median, ageing homes, car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 10% of rent for houses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite |
+| --- | ---: | ---: |
+| Price | $1,126,900 | $1,206,900 |
+| Monthly rent | $4,450 | $4,950 |
+| Property tax / year | $11,679 | $12,508 |
+| Insurance / year | $4,500 | $4,800 |
+| Condo fee / month | $0 | $0 |
+| Gross yield | 4.7% | 4.9% |
+| NOI / year | $25,153 | $28,668 |
+| Cap rate | 2.2% | 2.4% |
+| Cash flow / month | **-$3,122** | **-$3,199** |
+| Cash-on-cash | -16.3% | -15.6% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $9,100 a month in rent, or roughly 66% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$3,476 a month.
+* The $80,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+* Houses this old can need large repairs that the maintenance allowance doesn't cover.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$134,000 |
+| 2% a year | -$13,000 |
+| 4% a year | +$117,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $703,750 in 2012 to $1,089,000 in 2025, about **+3.4% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $535,000 in 2021 to $631,000 in 2025, about **+4.2% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $1,126,900 | 28 | 20 |
+| All | $1,075,000 | 31 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-windsor-park-edmonton.html)) (D)
+* **2026 assessments:** the median is $1,177,500 for houses (493) and $651,250 for condo units (38). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $1,110,000 to $1,150,000 between the two halves of that year (+3.6%). The mix of homes sold may explain part of it.
+
+## 13) Real estate strategies for Windsor Park
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$3,122 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 2.4% cap rate, if the suite costs little to add |
+| BRRRR | Poor | Older homes leave room to add value, but the refinance must still cash flow |
+| Flip | Possible | Dated homes offer margin, but old-house cost risk is real |
+| Infill or redevelopment | Poor for now | Lots are large enough, but wait for the January 2027 vote |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. A mortgage quote for a rental property.
+7. Sewer scope, foundation, wiring and asbestos.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Sherwood
 # Donsdale
 # Westbrook Estates
