@@ -33786,6 +33786,212 @@ Recent sale prices for this neighbourhood are P.
 
 # Grovenor
 # Tamarack
+
+## Tamarack, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: B.** Household income well above the city median and newer homes, held back by a high rate of police reports and car dependence.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** tenant turnover, damage and security costs, given the high rate of police reports.
+* **Bottom line:** at current prices, even a house with a suite loses about $336 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 6,860 (2021) | V |
+| Median household income | $111,000–$114,000 (2020, census tracts) | V |
+| Median house | $447,000 (sold, last 12 months) | D |
+| Median townhouse | $291,500 (sold, last 12 months) | D |
+| Typical house rent | ~$2,300 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.4% house, 4.7% house with a suite | M |
+
+Census figures use tracts 0104.41, 0104.48, whose population matches the neighbourhood.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** A. Blair McPherson (Public, K–9) is within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-tamarack-edmonton.html)) (D)
+* **LRT:** the nearest stop is Mill Woods, about 4.7 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-tamarack-edmonton.html)) (D)
+* **Walkability:** Walk Score of 38, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Tamarack)) (D)
+* **Groceries:** Walmart Supercentre (1.1 km), Real Canadian Superstore (1.5 km) and FreshCo (1.6 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Mill Woods Town Centre (4.6 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Meadows Community Recreation Centre (1.3 km) and Mill Woods Recreation Centre (5.5 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 12 km away, and Grey Nuns Community Hospital is about 4.4 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **2012**, and most homes date from 2007 to 2020. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** builder deficiencies, grading and any remaining new home warranty.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 56% |
+| Low-rise apartments | 18% |
+| Semi-detached | 16% |
+| Row houses | 10% |
+| Duplex flats | <1% |
+
+Share of occupied homes in the census tracts, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects part of Tamarack.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 211 of 2,194 property records here (10%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RSF | 1,196 | Houses, semis and row houses |
+| RM | 605 | Apartments and condos |
+| RS | 211 | Small-scale homes |
+| RSM | 156 | Small to medium attached homes |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 315 m² (V), which allows roughly 4 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V) The median RSF house lot is about 369 m². (V)
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 6,417 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 6,860 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tracts grew **28.7% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 1,106 homes across 93 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Tamarack | $111,000–$114,000 | $115,300–$116,000 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **1,065** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/tamarack/)) (D)
+* **Rate:** about 111 reports per 1,000 residents, against about 69 citywide. This area has grown quickly, so the rate uses an estimate of 9,600 residents today (2021 population plus 2.5 people per home permitted since). The city figure uses the 2021 population. (M)
+* That is above the city rate. Shops, transit stations and visitors can raise the count, so check where incidents cluster.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 25% of households in the census tracts, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting a house and schools. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Tamarack | $2,429 | D, automated estimate |
+| House, sampled homes | $2,330–$2,390 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,410–$1,840 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/3711-12-street-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: B
+
+* **Pulls it up:** household income well above the city median and newer homes.
+* **Pulls it down:** a high rate of police reports, car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for townhouses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse |
+| --- | ---: | ---: | ---: |
+| Price | $447,000 | $477,000 | $291,500 |
+| Monthly rent | $2,300 | $3,100 | $1,900 |
+| Property tax / year | $4,633 | $4,943 | $3,021 |
+| Insurance / year | $2,200 | $2,500 | $500 |
+| Condo fee / month | $0 | $0 | $300 |
+| Gross yield | 6.2% | 7.8% | 7.8% |
+| NOI / year | $15,358 | $22,465 | $11,894 |
+| Cap rate | 3.4% | 4.7% | 4.1% |
+| Cash flow / month | **-$790** | **-$336** | **-$358** |
+| Cash-on-cash | -10.0% | -4.0% | -6.8% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,500 a month in rent, or roughly 32% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$446 a month.
+* The $30,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | $0 |
+| 2% a year | +$48,000 |
+| 4% a year | +$99,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $371,000 in 2021 to $471,500 in 2025, about **+6.2% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $238,000 in 2021 to $273,500 in 2025, about **+3.5% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $447,000 | 55 | 30 |
+| Townhouses and other condos | $291,500 | 18 | 39 |
+| All | $365,000 | 8 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-tamarack-edmonton.html)) (D)
+* **2026 assessments:** the median is $496,000 for houses (1,310) and $307,750 for condo units (528). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $435,000 to $465,000 between the two halves of that year (+6.9%). The mix of homes sold may explain part of it.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Tamarack
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor to possible | About -$790 a month with 20% down |
+| Legal suite or ADU | Possible | 4.7% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Poor | About -$358 a month with 20% down |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor | Homes are too new or lots too small to justify tearing down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Ambleside
 # McLeod
 # Terrace Heights
