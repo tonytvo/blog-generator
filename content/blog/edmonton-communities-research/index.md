@@ -44184,6 +44184,205 @@ These are scenarios, not forecasts.
 
 # Evergreen
 # High Park
+
+## High Park, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: C.** Entry prices below the newest suburbs, held back by household income below the city median and a high rate of police reports.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** zoning. Council votes in January 2027 on a provincially ordered rollback of infill rules, and most lots here are affected.
+* **Bottom line:** at current prices, even a house with a suite loses about $650 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 1,535 (2021) | V |
+| Median household income | $74,500 (2020, census tracts) | V |
+| Median house | $416,000 (sold, last 12 months) | D |
+| Typical house rent | ~$2,150 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.2% house, 4.0% house with a suite | M |
+
+Census figures use tract 0050.00, which holds about 4,345 people against 1,535 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Aspen Program (Public, 2–12), Brightview (Public, K–6), Our Lady of Peace (Catholic, K–6), Mayfield (Public, K–6) and Holy Cross (Catholic, K–9) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-high-park-edmonton.html)) (D)
+* **LRT:** the nearest stop is University Station, about 5.3 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-high-park-edmonton.html)) (D)
+* **Walkability:** Walk Score of 28, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/High_Park)) (D)
+* **Groceries:** Wholesale Club (0.8 km), Freson Bros. (1.2 km) and No Frills (1.4 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Westmount Shopping Centre (2.1 km) and Meadowlark Health and Shopping Centre (3.8 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Peter Hemmingway Fitness and Leisure Centre (1.7 km) and Coronation Park Sports and Recreation Centre (1.7 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 6 km away, and Misericordia Community Hospital is about 4.1 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1962**, and most homes date from 1953 to 2018. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** sewer line, foundation, wiring, plumbing, asbestos and insulation.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 46% |
+| Low-rise apartments | 24% |
+| Semi-detached | 21% |
+| Duplex flats | 8% |
+| Row houses | <1% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects most of High Park.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 656 of 684 property records here (96%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RS | 656 | Small-scale homes |
+| CN | 11 | Neighbourhood commercial |
+| CB | 10 | Business commercial |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 662 m² (V), which allows roughly 8 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 1,474 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 1,535 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract grew **1.8% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 313 homes across 73 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| High Park (census tracts) | $74,500 | $85,200 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **229** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/high-park/)) (D)
+* **Rate:** about 99 reports per 1,000 residents, against about 69 citywide. This area has grown quickly, so the rate uses an estimate of 2,300 residents today (2021 population plus 2.5 people per home permitted since). The city figure uses the 2021 population. (M)
+* That is above the city rate. Shops, transit stations and visitors can raise the count, so check where incidents cluster.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 45% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** a mix of families and smaller households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, High Park | $2,175 | D, automated estimate |
+| House, sampled homes | $2,090–$2,200 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,140 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/15415-108-avenue-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: C
+
+* **Pulls it up:** entry prices below the newest suburbs.
+* **Pulls it down:** household income below the city median, a high rate of police reports, ageing homes, car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 10% of rent for houses. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite |
+| --- | ---: | ---: |
+| Price | $416,000 | $496,000 |
+| Monthly rent | $2,150 | $2,950 |
+| Property tax / year | $4,311 | $5,140 |
+| Insurance / year | $2,200 | $2,500 |
+| Condo fee / month | $0 | $0 |
+| Gross yield | 6.2% | 7.1% |
+| NOI / year | $13,458 | $19,759 |
+| Cap rate | 3.2% | 4.0% |
+| Cash flow / month | **-$805** | **-$650** |
+| Cash-on-cash | -10.9% | -7.5% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $3,800 a month in rent, or roughly 43% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$764 a month.
+* The $80,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+* Houses this old can need large repairs that the maintenance allowance doesn't cover.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$18,000 |
+| 2% a year | +$32,000 |
+| 4% a year | +$85,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $285,500 in 2012 to $336,000 in 2025, about **+1.3% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $416,000 | 27 | 28 |
+| All | $395,500 | 30 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-high-park-edmonton.html)) (D)
+* **2026 assessments:** the median is $384,500 for houses (637). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $423,500 to $377,500 between the two halves of that year (-10.9%). The mix of homes sold may explain part of it.
+
+## 13) Real estate strategies for High Park
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$805 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 4.0% cap rate, if the suite costs little to add |
+| BRRRR | Poor | Older homes leave room to add value, but the refinance must still cash flow |
+| Flip | Possible | Dated homes offer margin, but old-house cost risk is real |
+| Infill or redevelopment | Poor for now | Lots are large enough, but wait for the January 2027 vote |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. A mortgage quote for a rental property.
+7. Sewer scope, foundation, wiring and asbestos.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Westridge
 # Prince Rupert
 # Rio Terrace
