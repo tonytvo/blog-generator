@@ -33993,6 +33993,214 @@ These are scenarios, not forecasts.
 
 
 # Ambleside
+
+## Ambleside, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: A-.** Household income well above the city median, a low rate of police reports and high house prices, held back by car dependence and rising metro vacancy.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow with a standard 20% down payment.
+* **Bottom line:** at current prices, even a house with a suite loses about $797 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 6,700 (2021) | V |
+| Median household income | $110,000 (2020, census tracts) | V |
+| Median house | $601,000 (sold, last 12 months) | D |
+| Median townhouse | $316,900 (sold, last 12 months) | D |
+| Median condo unit | $217,750 (sold, last 12 months) | D |
+| Typical house rent | ~$2,900 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.2% house, 4.0% house with a suite | M |
+
+Census figures use tract 0104.73, whose population matches the neighbourhood.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Dr. M. A. Armour (Public, K–9) is within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-ambleside-edmonton.html)) (D)
+* **LRT:** the nearest stop is Century Park Station, about 6.4 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-ambleside-edmonton.html)) (D)
+* **Walkability:** Walk Score of 28, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Ambleside)) (D)
+* **Groceries:** Safeway (0.6 km), Walmart Supercentre (0.9 km) and Real Canadian Superstore (1.0 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Terwillegar Community Recreation Centre (3.4 km) and William Lutsky YMCA (6.5 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 15 km away, and Misericordia Community Hospital is about 10.1 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **2011**, and most homes date from 2009 to 2015. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** original roofs, furnaces, water heaters and windows at or near replacement age.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 46% |
+| Low-rise apartments | 29% |
+| Semi-detached | 9% |
+| High-rise apartments | 8% |
+| Row houses | 7% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback doesn't directly target Ambleside.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) No RS properties appear in the City's records for this area.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| ALA | 1,608 | Special area or other zone |
+| RSF | 1,401 | Houses, semis and row houses |
+| RL | 529 | Large-scale (high-rise) homes |
+| DC1 | 174 | Site-specific direct control |
+| RSM | 91 | Small to medium attached homes |
+| RM | 49 | Apartments and condos |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V) The median RSF house lot is about 401 m². (V)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 6,173 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 6,700 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract grew **28.0% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 135 homes across 23 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Ambleside | $110,000 | $126,700 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **277** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/ambleside/)) (D)
+* **Rate:** about 41 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is well below the city rate.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 27% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** a mix of families and smaller households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Ambleside | $2,927 | D, automated estimate |
+| House, sampled homes | $2,920–$3,180 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,500 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/1608-ainslie-lane-sw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: A-
+
+* **Pulls it up:** household income well above the city median, a low rate of police reports, high house prices and newer homes.
+* **Pulls it down:** car dependence and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for townhouses, 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $601,000 | $631,000 | $316,900 | $217,750 |
+| Monthly rent | $2,900 | $3,600 | $1,950 | $1,500 |
+| Property tax / year | $6,229 | $6,539 | $3,284 | $2,257 |
+| Insurance / year | $2,400 | $2,700 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Gross yield | 5.8% | 6.8% | 7.4% | 8.3% |
+| NOI / year | $19,351 | $25,493 | $12,131 | $7,135 |
+| Cap rate | 3.2% | 4.0% | 3.8% | 3.3% |
+| Cash flow / month | **-$1,170** | **-$797** | **-$456** | **-$414** |
+| Cash-on-cash | -11.2% | -7.3% | -8.0% | -10.2% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $4,600 a month in rent, or roughly 42% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$942 a month.
+* The $30,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$20,000 |
+| 2% a year | +$43,000 |
+| 4% a year | +$112,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $495,500 in 2021 to $608,250 in 2025, about **+5.3% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $201,000 in 2021 to $210,000 in 2025, about **+1.1% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $601,000 | 70 | 25 |
+| Townhouses and other condos | $316,900 | 8 | 60 |
+| Condo apartments | $217,750 | 64 | 41 |
+| All | $196,000 | 8 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-ambleside-edmonton.html)) (D)
+* **2026 assessments:** the median is $641,500 for houses (1,508) and $225,500 for condo units (999). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** the house median went from $549,000 to $652,500 between the two halves of that year (+18.9%). The mix of homes sold may explain part of it.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Ambleside
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$1,170 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 4.0% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Poor | About -$456 a month with 20% down |
+| Buy and hold, condo | Poor | Fees absorb much of the yield; special assessment risk |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor | Homes are too new or lots too small to justify tearing down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone, using the City's maps.
+2. Suite permits and legal status, in writing from the City.
+3. Real rents for three comparable units, since local rent data is thin.
+4. Police incidents on the specific block.
+5. For condos: the reserve fund study, special assessments, fees and rental rules.
+6. A mortgage quote for a rental property.
+7. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # McLeod
 # Terrace Heights
 # Sifton Park
