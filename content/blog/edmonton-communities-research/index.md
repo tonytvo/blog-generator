@@ -39712,6 +39712,213 @@ These are scenarios, not forecasts.
 
 
 # Cromdale
+
+## Cromdale, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: C+.** An LRT stop within about 1 km, held back by household income below the city median and a high rate of police reports.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** tenant turnover, damage and security costs, given the high rate of police reports.
+* **Bottom line:** at current prices, even a house with a suite loses about $678 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 1,795 (2021) | V |
+| Median household income | $53,200–$93,000 (2020, census tracts) | V |
+| Median house | $512,500 (median 2026 assessment) | V |
+| Median condo unit | $134,750 (sold, last 12 months) | D |
+| Typical house rent | ~$2,550 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.3% house, 4.1% house with a suite | M |
+
+Census figures use tracts 0043.00, 0044.00, 0057.00, which hold about 11,453 people against 1,795 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** St. Teresa of Calcutta (Catholic, K–6), St. Alphonsus (Catholic, K–9) and Norwood (Public, K–6) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-cromdale-edmonton.html)) (D)
+* **LRT:** the nearest stop is Stadium Station, about 0.2 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-cromdale-edmonton.html)) (D)
+* **Walkability:** Walk Score of 61, so some errands can be done on foot. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Cromdale)) (D)
+* **Groceries:** Save-On-Foods (0.5 km), Italian Centre Shop (1.1 km) and Productos Latinos (1.2 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Edmonton City Centre (2.3 km) and Kingsway Mall (2.5 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Commonwealth Community Recreation Centre (0.6 km) and Eastglen Leisure Centure (1.8 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 2 km away, and Royal Alexandra Hospital is about 1.9 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1979**, and most homes date from 1945 to 2005. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** wiring, plumbing, windows, attic insulation and possible asbestos in older finishes. Roofs and furnaces have usually been replaced at least once.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Low-rise apartments | 39% |
+| Detached houses | 38% |
+| High-rise apartments | 19% |
+| Duplex flats | 4% |
+| Semi-detached | <1% |
+| Row houses | <1% |
+
+Share of occupied homes in the census tracts, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects part of Cromdale.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 76 of 879 property records here (9%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RM | 372 | Apartments and condos |
+| RL | 332 | Large-scale (high-rise) homes |
+| RS | 76 | Small-scale homes |
+| DC1 | 73 | Site-specific direct control |
+| A | 12 | River valley |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 460 m² (V), which allows roughly 6 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 2,006 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 1,795 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tracts fell **0.1% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 18 homes across 14 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Cromdale (census tracts) | $53,200–$93,000 | $65,000–$113,500 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **211** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/cromdale/)) (D)
+* **Rate:** about 118 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is above the city rate. Shops, transit stations and visitors can raise the count, so check where incidents cluster.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 60% of households in the census tracts, against 36% citywide (2021). (V)
+* **Likely tenants:** singles, couples and small households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Cromdale | $2,612 | D, automated estimate |
+| House, sampled homes | $2,700–$2,740 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,000–$1,260 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/10928-81-street-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: C+
+
+* **Pulls it up:** an LRT stop within about 1 km.
+* **Pulls it down:** household income below the city median, a high rate of police reports and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 8% of rent for houses, 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Condo |
+| --- | ---: | ---: | ---: |
+| Price | $512,500 | $562,500 | $134,750 |
+| Monthly rent | $2,550 | $3,300 | $1,350 |
+| Property tax / year | $5,311 | $5,830 | $1,397 |
+| Insurance / year | $2,200 | $2,500 | $400 |
+| Condo fee / month | $0 | $0 | $450 |
+| Gross yield | 6.0% | 7.0% | 12.0% |
+| NOI / year | $16,785 | $23,113 | $6,476 |
+| Cap rate | 3.3% | 4.1% | 4.8% |
+| Cash flow / month | **-$974** | **-$678** | **-$84** |
+| Cash-on-cash | -10.9% | -6.9% | -3.2% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $4,150 a month in rent, or roughly 41% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$808 a month.
+* The $50,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$16,000 |
+| 2% a year | +$40,000 |
+| 4% a year | +$101,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $364,000 in 2012 to $484,500 in 2025, about **+2.2% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $164,000 in 2012 to $114,500 in 2025, about **-2.7% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Condo apartments | $134,750 | 22 | 40 |
+| All | $142,950 | 26 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-cromdale-edmonton.html)) (D)
+* **2026 assessments:** the median is $512,500 for houses (143) and $116,000 for condo units (503). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+
+## 13) Real estate strategies for Cromdale
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$974 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 4.1% cap rate, if the suite costs little to add |
+| Buy and hold, condo | Poor | Fees absorb much of the yield; special assessment risk |
+| BRRRR | Poor | Older homes leave room to add value, but the refinance must still cash flow |
+| Flip | Possible | Dated homes offer margin, but old-house cost risk is real |
+| Infill or redevelopment | Poor for now | Lots are large enough, but wait for the January 2027 vote |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Tawa
 # Henderson Estates
 # Lendrum Place
