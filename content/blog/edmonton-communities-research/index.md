@@ -46991,6 +46991,191 @@ These are scenarios, not forecasts.
 
 
 # Mill Woods Town Centre
+
+## Mill Woods Town Centre, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: C.** An LRT stop within about 1 km and good walkability, held back by household income below the city median and a high rate of police reports.
+
+* **Best strategy:** buy only at a discount, and only after checking the condo documents. The numbers below don't support a standard rental purchase.
+* **Biggest risk:** tenant turnover, damage and security costs, given the high rate of police reports.
+* **Bottom line:** close to break-even for a condo (about -$214 a month with 20% down), so the purchase price decides the outcome.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 1,185 (2021) | V |
+| Median household income | $70,500 (2020, census tracts) | V |
+| Median condo unit | $166,000 (median 2026 assessment) | V |
+| Typical condo rent | ~$1,400 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 4.0% condo | M |
+
+Census figures use tract 0090.15, which holds about 6,659 people against 1,185 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Weinlos (Public, K–6), Kate Chegwin (Public, 7–9), Meyokumin (Public, K–6), Hillview (Public, K–6) and Kameyosek (Public, K–6) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-mill-woods-town-centre-edmonton.html)) (D)
+* **LRT:** the nearest stop is Mill Woods Stop, about 0.4 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-mill-woods-town-centre-edmonton.html)) (D)
+* **Walkability:** Walk Score of 72, so many errands can be done on foot. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Mill_Woods_Town_Centre)) (D)
+* **Groceries:** Sobeys (0.4 km), No Frills (0.6 km) and All India Grocerers (1.2 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Mill Woods Town Centre (0.5 km) and South Edmonton Common (4.2 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Mill Woods Recreation Centre (1.4 km) and Meadows Community Recreation Centre (3.5 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 11 km away, and Grey Nuns Community Hospital is about 0.5 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **1995**, and most homes date from 1992 to 2005. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** roofs, furnaces, water heaters and windows that are due or recently replaced. In homes built before about 1997, ask about polybutylene plumbing.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Low-rise apartments | 35% |
+| Detached houses | 25% |
+| Row houses | 25% |
+| High-rise apartments | 8% |
+| Semi-detached | 6% |
+| Duplex flats | <1% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback doesn't directly target Mill Woods Town Centre.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) No RS properties appear in the City's records for this area.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RM | 661 | Apartments and condos |
+| DC2 | 197 | Site-specific direct control |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 1,188 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 1,185 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract fell **5.2% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* No building permits adding homes were found from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Mill Woods Town Centre (census tracts) | $70,500 | $83,800 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **582** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/mill-woods-town-centre/)) (D)
+* **Rate:** about 491 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is about 7.1 times the city rate. Shops, transit stations and visitors can raise the count, so check where incidents cluster.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 38% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** a mix of families and smaller households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| Median renter shelter cost, census tracts | $1,260 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: C
+
+* **Pulls it up:** an LRT stop within about 1 km and good walkability.
+* **Pulls it down:** household income below the city median, a high rate of police reports, a market made up almost entirely of condos and townhouses and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | Condo |
+| --- | ---: |
+| Price | $166,000 |
+| Monthly rent | $1,400 |
+| Property tax / year | $1,720 |
+| Insurance / year | $400 |
+| Condo fee / month | $450 |
+| Gross yield | 10.1% |
+| NOI / year | $6,659 |
+| Cap rate | 4.0% |
+| Cash flow / month | **-$214** |
+| Cash-on-cash | -6.7% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the condo:** about $1,650 a month in rent, or roughly 42% down.
+* **Stress test for the condo:** at 5.45% interest, cash flow is -$252 a month.
+* The rent, insurance and condo fee are placeholders. Replace them with real quotes.
+
+**Five-year total for the condo** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$9,000 |
+| 2% a year | +$7,000 |
+| 4% a year | +$25,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Condo-titled units (apartments and townhouses) went from a median of $213,500 in 2012 to $151,000 in 2025, about **-2.6% a year**.
+
+## 12) Average house prices
+
+Recent sale prices for this neighbourhood are P.
+
+* **2026 assessments:** the median is $166,000 for condo units (475). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+
+## 13) Real estate strategies for Mill Woods Town Centre
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| Buy and hold, condo | Poor | Fees absorb much of the yield; special assessment risk |
+| Short-term rental | Poor to possible | Walkable, but every unit needs a licence and many condos ban it |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone, using the City's maps.
+2. Real rents for three comparable units, since local rent data is thin.
+3. Police incidents on the specific block.
+4. For condos: the reserve fund study, special assessments, fees and rental rules.
+5. A mortgage quote for a rental property.
+6. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Elmwood Park
 # Ogilvie Ridge
 # Grandview Heights
