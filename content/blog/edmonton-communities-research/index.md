@@ -46591,6 +46591,206 @@ These are scenarios, not forecasts.
 
 
 # Baranow
+
+## Baranow, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: C+.** Newer homes, held back by a high rate of police reports and car dependence.
+
+* **Best strategy:** buy only at a discount, and only after checking the condo documents. The numbers below don't support a standard rental purchase.
+* **Biggest risk:** tenant turnover, damage and security costs, given the high rate of police reports.
+* **Bottom line:** at current prices, a typical condo loses about $342 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 2,370 (2021) | V |
+| Median household income | $81,000–$82,000 (2020, census tracts) | V |
+| Median townhouse | $339,900 (sold, last 12 months) | D |
+| Median condo unit | $204,750 (sold, last 12 months) | D |
+| Typical condo rent | ~$1,500 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 3.6% condo | M |
+
+Census figures use tracts 0078.06, 0078.02, which hold about 10,581 people against 2,370 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** St. Timothy (Catholic, K–6), Caernarvon (Public, K–6), Katherine Therrien (Catholic, K–6) and Kensington (Public, K–9) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-baranow-edmonton.html)) (D)
+* **LRT:** the nearest stop is Kingsway RAH Station, about 5.7 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-baranow-edmonton.html)) (D)
+* **Walkability:** Walk Score of 31, so most tenants will want a car. ([Walk Score](https://www.walkscore.com/CA-AB/Edmonton/Baranow)) (D)
+* **Groceries:** Lucky Supermarket (0.8 km), Real Canadian Superstore (0.8 km) and Save-On-Foods (0.8 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** Northgate Centre (3.5 km) and Westmount Shopping Centre (5.4 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Castle Downs YMCA (1.4 km) and Grand Trunk Fitness and Leisure Centre (2.7 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 8 km away, and Royal Alexandra Hospital is about 6.4 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **2009**, and most homes date from 2003 to 2014. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** original roofs, furnaces, water heaters and windows at or near replacement age.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 42% |
+| Low-rise apartments | 26% |
+| Row houses | 22% |
+| Semi-detached | 10% |
+| Duplex flats | <1% |
+
+Share of occupied homes in the census tracts, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects part of Baranow.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 62 of 1,438 property records here (4%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RM | 1,276 | Apartments and condos |
+| RS | 62 | Small-scale homes |
+| RSM | 41 | Small to medium attached homes |
+| DC2 | 36 | Site-specific direct control |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 2,455 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 2,370 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tracts grew **3.3% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 116 homes across 2 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Baranow (census tracts) | $81,000–$82,000 | $91,500–$91,900 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **968** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/baranow/)) (D)
+* **Rate:** about 408 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is about 5.9 times the city rate. Shops, transit stations and visitors can raise the count, so check where incidents cluster.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 39% of households in the census tracts, against 36% citywide (2021). (V)
+* **Likely tenants:** a mix of families and smaller households. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Baranow | $1,018 | D, automated estimate |
+| House, sampled homes | $2,180 | D, automated estimate |
+| Median renter shelter cost, census tracts | $1,280–$1,470 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/14717-125-street-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: C+
+
+* **Pulls it up:** newer homes.
+* **Pulls it down:** a high rate of police reports, car dependence, a market made up almost entirely of condos and townhouses and rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 4% for townhouses, 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | Townhouse | Condo |
+| --- | ---: | ---: |
+| Price | $339,900 | $204,750 |
+| Monthly rent | $2,000 | $1,500 |
+| Property tax / year | $3,523 | $2,122 |
+| Insurance / year | $500 | $400 |
+| Condo fee / month | $300 | $450 |
+| Gross yield | 7.1% | 8.8% |
+| NOI / year | $12,393 | $7,270 |
+| Cap rate | 3.6% | 3.6% |
+| Cash flow / month | **-$541** | **-$342** |
+| Cash-on-cash | -8.9% | -8.9% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the condo:** about $1,900 a month in rent, or roughly 49% down.
+* **Stress test for the condo:** at 5.45% interest, cash flow is -$389 a month.
+* The rent, insurance and condo fee are placeholders. Replace them with real quotes.
+
+**Five-year total for the condo** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$15,000 |
+| 2% a year | +$6,000 |
+| 4% a year | +$28,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Condo-titled units (apartments and townhouses) went from a median of $236,500 in 2012 to $198,000 in 2025, about **-1.4% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Townhouses and other condos | $339,900 | 7 | 28 |
+| Condo apartments | $204,750 | 36 | 47 |
+| All | $210,000 | 43 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-baranow-edmonton.html)) (D)
+* **2026 assessments:** the median is $202,500 for condo units (651). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Baranow
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| Buy and hold, townhouse | Poor | About -$541 a month with 20% down |
+| Buy and hold, condo | Poor | Fees absorb much of the yield; special assessment risk |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Real rents for three comparable units, since local rent data is thin.
+4. Police incidents on the specific block.
+5. For condos: the reserve fund study, special assessments, fees and rental rules.
+6. A mortgage quote for a rental property.
+7. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # Cameron Heights
 # Mill Woods Town Centre
 # Elmwood Park
