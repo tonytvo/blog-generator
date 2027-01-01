@@ -42561,6 +42561,218 @@ These are scenarios, not forecasts.
 
 # Maple Ridge
 # Mactaggart
+
+## Mactaggart, Edmonton — investor-focused outline
+
+*Researched January 1, 2027, mainly from City, census, police and sales data.*
+
+**Investor grade: A.** Household income well above the city median, a low rate of police reports and high house prices, held back by rising metro vacancy.
+
+* **Best strategy:** house hack, or a long-term hold of a house with a **legal** suite, bought below market or with a large down payment.
+* **Biggest risk:** negative cash flow with a standard 20% down payment.
+* **Bottom line:** at current prices, even a house with a suite loses about $1,771 a month with 20% down. It relies on appreciation, not income.
+
+*Tags: **V** = verified (primary source), **M** = modelled, **D** = directional (secondary source), **P** = pending.*
+
+| Metric | Figure | Tag |
+| --- | --- | --- |
+| Population | 3,515 (2021) | V |
+| Median household income | $138,000 (2020, census tracts) | V |
+| Median house | $906,400 (sold, last 12 months) | D |
+| Median townhouse | $341,000 (sold, last 12 months) | D |
+| Median condo unit | $219,000 (sold, last 12 months) | D |
+| Typical house rent | ~$4,050 a month (estimate) | M |
+| Vacancy, metro Edmonton | 5.1% (Oct 2026) | V |
+| Cap rate | 2.9% house, 3.3% house with a suite | M |
+
+Census figures use tract 0104.40, which holds about 7,331 people against 3,515 in the neighbourhood, so the boundaries don't match exactly.
+
+## 1) Nearby amenities & attractions
+
+* **Schools:** Nellie Carlson (Public, K–9) and Esther Starkman (Public, K–9) are within about 1.3 km. Attendance areas change, so confirm with the school boards. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-mactaggart-edmonton.html)) (D)
+* **LRT:** the nearest stop is Century Park Station, about 3.7 km from the centre. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-mactaggart-edmonton.html)) (D)
+* **Walkability:** P.
+* **Groceries:** Freson Bros. (0.9 km), Save-On-Foods (1.6 km) and Walmart Supercentre (2.3 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Shopping centres:** South Edmonton Common (5.4 km) and Southgate Centre (6.2 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Recreation:** Terwillegar Community Recreation Centre (2.5 km) and William Lutsky YMCA (3.6 km). ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* **Major employers:** downtown is about 13 km away, and Grey Nuns Community Hospital is about 9.3 km away. ([OpenStreetMap](https://www.openstreetmap.org/)) (D)
+* Distances are straight lines from the middle of the neighbourhood, so drives are longer.
+
+## 2) When homes were commonly built
+
+* The median build year is **2011**, and most homes date from 2007 to 2016. ([City property data](https://data.edmonton.ca/d/dkk9-cj3x)) (V)
+* **What to inspect:** original roofs, furnaces, water heaters and windows at or near replacement age.
+* In condos, the reserve fund matters more than the finishes.
+
+## 3) Common building types
+
+| Type | Share |
+| --- | --- |
+| Detached houses | 54% |
+| Low-rise apartments | 27% |
+| Semi-detached | 10% |
+| Row houses | 8% |
+| Duplex flats | <1% |
+
+Share of occupied homes in the census tract, 2021. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+## 4) Zoning & more units per lot
+
+**Alberta's infill rollback affects part of Mactaggart.** The province ordered Edmonton to return its **RS** zone to pre-2024 rules by January 31, 2027, with hearings starting January 21. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) About 96 of 1,905 property records here (5%) are zoned RS.
+
+| Zone | Property records | Typical use |
+| --- | ---: | --- |
+| RM | 1,109 | Apartments and condos |
+| RSF | 509 | Houses, semis and row houses |
+| RS | 96 | Small-scale homes |
+| DC2 | 94 | Site-specific direct control |
+| RSM | 77 | Small to medium attached homes |
+
+Counts come from [City property data](https://data.edmonton.ca/d/dkk9-cj3x). (V) They can include parking and storage units.
+
+* **RS today:** up to 8 homes on an interior lot, at one per 75 m² of land. ([Azure Design Studio](https://www.azuredesignstudio.ca/guides/edmonton-infill-rollback)) (D) The median RS house lot is about 828 m² (V), which allows roughly 8 on land area alone. (M)
+* **RS under the draft:** most former low-density lots would be capped at six homes, including suites and backyard homes. Row and multi-unit housing would stay only on former RF3 sites. ([City of Edmonton](https://www.edmonton.ca/city_government/urban_planning_and_design/zoning-bylaw-text-amendments)) (V) Each lot's former zone is P.
+* **Parking on RS lots:** minimums return, at one stall for each suite or backyard home on most lots. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **RSF:** allows detached, attached and multi-unit housing up to 12 m and 3 storeys, with 55% site coverage. ([RSF zone](https://zoningbylaw.edmonton.ca/part-2-standard-zones-and-overlays/residential-zones/220-rsf-small-scale-flex-residential-zone)) (V) The median RSF house lot is about 573 m². (V)
+* **Direct control (DC) sites:** rules are specific to each site, so read the bylaw for the address.
+* **Suites:** confirm the lot's rules and any existing suite's permits with the City.
+* **Still a risk:** the provincial order also requires a review of the whole bylaw within 18 months. ([Situate](https://www.situateinc.ca/resource/edmonton-infill-provincial-directive)) (D)
+* **Private limits:** restrictive covenants, any homeowners association fee and condo rental rules are P. Check title and bylaws.
+
+## 5) Population & growth
+
+* 3,381 people in the [2019 city census](https://data.edmonton.ca/d/a6zx-dzqn) and 3,515 in the [2021 federal census](https://data.edmonton.ca/d/eg3i-f4bj). The methods differ, so compare loosely. (V)
+* Population in the census tract grew **12.6% from 2016 to 2021**, against 8.3% growth citywide. (V)
+* Building permits added about 220 homes across 7 permits from 2021 to 2026. ([City building permits](https://data.edmonton.ca/d/24uj-dj8v)) (V)
+
+## 6) Average income
+
+Household income before tax in 2020. ([Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E)) (V)
+
+| Area | Median | Average |
+| --- | --- | --- |
+| Mactaggart (census tracts) | $138,000 | $186,200 |
+| Edmonton | $90,000 | $110,600 |
+
+## 7) Crime rate
+
+* Police reports total **119** in the past year (to late Dec 2026). ([BreakMap, from Edmonton Police data](https://breakmap.ca/ab/edmonton/mactaggart/)) (D)
+* **Rate:** about 34 reports per 1,000 residents, against about 69 citywide. Both use 2021 populations, so they overstate today's rates. (M)
+* That is well below the city rate.
+* **Citywide trend:** total crime rose 3.2% in 2025, while severity fell 6.5%. ([Global News](https://globalnews.ca/news/12001990/edmonton-2025-crime-data/)) (D) The neighbourhood trend is P.
+
+## 8) Rental supply/demand
+
+* **Vacancy is rising:** metro Edmonton reached 5.1% in October 2026, up from 3.8% a year earlier and the third straight annual increase. Rented condos sit at 4.1%. ([CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres)) (V)
+* **Incentives are common:** one property manager offered a move-in incentive on 41% of its recent Edmonton leases. ([Stevera](https://steverapm.com/market-brief/2026-10)) (D)
+* **Renters:** about 23% of households in the census tract, against 36% citywide (2021). (V)
+* **Likely tenants:** families wanting a house and schools. This is an inference, not a measured figure.
+* **Active rental listings and neighbourhood vacancy:** P.
+
+## 9) Average rents
+
+| Type | Monthly rent | Tag |
+| --- | --- | --- |
+| All types, Mactaggart | $3,982 | D, automated estimate |
+| House, sampled homes | $3,840–$3,910 | D, automated estimates |
+| Median renter shelter cost, census tracts | $1,410 (2021) | V, now dated |
+| 2-bed apartment, metro average | $1,641 (Oct 2026) | V |
+| 3-bed main floor or townhouse, citywide leases | $2,108 median | D, 31 leases |
+| 1-bed basement suite, citywide leases | $1,125 median | D, 18 leases |
+| 2-bed basement suite, citywide leases | $1,075 median | D, 10 leases |
+
+Sources: [HonestDoor](https://www.honestdoor.com/property/5711-mcluhan-bay-nw-edmonton-ab), [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/index.cfm?Lang=E), [CMHC](https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres), [Stevera leases, May–Nov 2026](https://steverapm.com/market-brief/2026-10).
+
+No reliable local breakdown of current rents by unit type was found, so the model below leans on estimates and citywide figures.
+
+## 10) A/B/C/D neighbourhood grade: A
+
+* **Pulls it up:** household income well above the city median, a low rate of police reports, high house prices and newer homes.
+* **Pulls it down:** rising metro vacancy.
+
+The grade is a judgement based on income, police reports, prices, housing age and transit. It is not an official rating.
+
+## 11) Long-term appreciation vs cashflow
+
+**Assumptions (M):** 20% down, 4.95% five-year fixed, 25 years, $5,000 closing costs, 5% vacancy and 8% management. Maintenance is 7% of rent for houses, 4% for townhouses, 3% for condos. The rate sits slightly above uninsured offers from [nesto](https://www.nesto.ca/mortgage-rates/) and [Forbes Advisor](https://www.forbes.com/advisor/ca/mortgages/best-5-year-fixed-rate-mortgages/). Tax uses the [City's 2026 rates](https://data.edmonton.ca/d/pwis-wc4c), about 1.036% in total.
+
+|  | House | House + suite | Townhouse | Condo |
+| --- | ---: | ---: | ---: | ---: |
+| Price | $906,400 | $936,400 | $341,000 | $219,000 |
+| Monthly rent | $4,050 | $4,600 | $2,000 | $1,500 |
+| Property tax / year | $9,394 | $9,705 | $3,534 | $2,270 |
+| Insurance / year | $3,600 | $3,900 | $500 | $400 |
+| Condo fee / month | $0 | $0 | $300 | $450 |
+| Gross yield | 5.4% | 5.9% | 7.0% | 8.2% |
+| NOI / year | $26,081 | $30,776 | $12,382 | $7,122 |
+| Cap rate | 2.9% | 3.3% | 3.6% | 3.3% |
+| Cash flow / month | **-$2,023** | **-$1,771** | **-$547** | **-$420** |
+| Cash-on-cash | -13.0% | -11.1% | -9.0% | -10.3% |
+
+* **Borrowing:** the debt constant is about 6.95%, above every cap rate here, so leverage reduces cash flow.
+* **Break-even for the suited house:** about $6,800 a month in rent, or roughly 53% down.
+* **Stress test for the suited house:** at 5.45% interest, cash flow is -$1,986 a month.
+* The $30,000 allowance for adding or buying a suite, the rents, insurance and condo fees are placeholders. Replace them with real quotes.
+
+**Five-year total for the suited house** (price gain + mortgage paydown + cash flow, after 4% selling costs and closing costs, before income tax)
+
+| Appreciation | Total |
+| --- | ---: |
+| 0% a year | -$62,000 |
+| 2% a year | +$31,000 |
+| 4% a year | +$133,000 |
+
+These are scenarios, not forecasts.
+
+**What assessments show** ([City historical assessments](https://data.edmonton.ca/d/qi6a-xuwt)) (V)
+
+* Houses went from a median of $656,000 in 2012 to $827,250 in 2025, about **+1.8% a year**.
+* Condo-titled units (apartments and townhouses) went from a median of $226,750 in 2021 to $242,000 in 2025, about **+1.6% a year**.
+
+## 12) Average house prices
+
+| Type | Median sold | Sales | Days on market |
+| --- | ---: | ---: | ---: |
+| Houses | $906,400 | 14 | 40 |
+| Townhouses and other condos | $341,000 | 8 | 19 |
+| Condo apartments | $219,000 | 37 | 41 |
+| All | $316,000 | 59 | n/a |
+
+* These cover December 2025 to November 2026, from board data compiled by a brokerage. ([EdmontonRealtor.ca](https://www.edmontonrealtor.ca/sold-homes-in-mactaggart-edmonton.html)) (D)
+* **2026 assessments:** the median is $884,000 for houses (597) and $255,500 for condo units (590). ([City assessments](https://data.edmonton.ca/d/q7d6-ambg)) (V)
+* **Trend:** P, because too few comparable house sales were found.
+* Medians based on fewer than 15 sales can move a lot, so treat them as rough.
+
+## 13) Real estate strategies for Mactaggart
+
+| Strategy | Rating | Why |
+| --- | --- | --- |
+| House hacking | Possible, best odds | Suite income offsets your own housing cost |
+| Buy and hold, house | Poor | About -$2,023 a month with 20% down |
+| Legal suite or ADU | Poor to possible | 3.3% cap rate, if the suite costs little to add |
+| Buy and hold, townhouse | Poor | About -$547 a month with 20% down |
+| Buy and hold, condo | Poor | Fees absorb much of the yield; special assessment risk |
+| BRRRR | Poor | Newer homes leave little value to force |
+| Flip | Poor | Few homes need enough work to create a margin |
+| Infill or redevelopment | Poor | Homes are too new or lots too small to justify tearing down |
+| Short-term rental | Poor | Every unit needs a licence; no strong visitor draw found |
+
+**Short-term rental rules:** each dwelling needs a City business licence, whether or not the host lives there. ([City of Edmonton](https://www.edmonton.ca/residential_neighbourhoods/short-term-home-rentals)) (V)
+
+### What to verify before an offer
+
+1. The lot's current zone and, for RS lots, its zone before 2024, using the City's maps.
+2. The final RS rules after the January 2027 hearings.
+3. Suite permits and legal status, in writing from the City.
+4. Real rents for three comparable units, since local rent data is thin.
+5. Police incidents on the specific block.
+6. For condos: the reserve fund study, special assessments, fees and rental rules.
+7. A mortgage quote for a rental property.
+8. The age of the roof, furnace, water heater and windows.
+
+*General information, not personalized financial or legal advice.*
+
+
 # McQueen
 # Aspen Gardens
 # Laurel
