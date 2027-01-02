@@ -1,12 +1,12 @@
 ---
-title: system performance summary - wip
+title: learning system performance and reliability
 date: "2024-12-27T22:12:03.284Z"
 description: "system performance summary"
 tags: ["evolutionarydesign", "systemperformance"]
 ---
 
-# system performance and design data intensive applications summary
-- [system performance and design data intensive applications](/data-intensive-system-perf)
+# Designing and Diagnosing Data-Intensive Systems
+- [Designing and Diagnosing Data-Intensive Systems](/designing-and-diagnosing-data-intensive-systems)
 
 # site reliability and devops handbook summary
 - [site reliability and devops handbook summary](/site-reliability-engineer-summary)
